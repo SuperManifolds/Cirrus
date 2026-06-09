@@ -38,6 +38,12 @@
             "state" : "machine_translated",
             "value" : ""
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
         }
       }
     },
@@ -78,6 +84,12 @@
             "state" : "machine_translated",
             "value" : " "
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " "
+          }
         }
       }
     },
@@ -114,6 +126,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " · "
+          }
+        },
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : " · "
@@ -164,6 +182,12 @@
             "state" : "machine_translated",
             "value" : "%1$@ %2$@"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ %2$@"
+          }
         }
       }
     },
@@ -209,6 +233,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@ продолжится после %2$@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ 将持续到 %2$@ 之后"
           }
         }
       }
@@ -256,6 +286,12 @@
             "state" : "machine_translated",
             "value" : "%1$@ ожидается около %2$@"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "预计 %2$@ 左右有%1$@"
+          }
         }
       }
     },
@@ -301,6 +337,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@ примерно до %2$@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@将持续到%2$@左右"
           }
         }
       }
@@ -348,6 +390,12 @@
             "state" : "machine_translated",
             "value" : "%1$@, %2$@"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@，%2$@"
+          }
         }
       }
     },
@@ -393,6 +441,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@, %2$@, ощущается как %3$@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@，%2$@，体感 %3$@"
           }
         }
       }
@@ -440,6 +494,12 @@
             "state" : "machine_translated",
             "value" : "%1$@: %2$@"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@：%2$@"
+          }
         }
       }
     },
@@ -485,6 +545,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@: %2$@, %3$@. Ощущается как %4$@."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@：%2$@，%3$@。体感 %4$@。"
           }
         }
       }
@@ -532,6 +598,12 @@
             "state" : "machine_translated",
             "value" : "%1$@: %2$@, максимум %3$@, минимум %4$@.%5$@"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@：%2$@，最高 %3$@，最低 %4$@。%5$@"
+          }
         }
       }
     },
@@ -578,6 +650,12 @@
             "state" : "machine_translated",
             "value" : "%1$@: Сейчас %2$@."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@：当前 %2$@。"
+          }
         }
       }
     },
@@ -614,6 +692,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld%%"
+          }
+        },
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%lld%%"
@@ -658,6 +742,12 @@
             "state" : "machine_translated",
             "value" : "5 минут"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "5 分钟"
+          }
         }
       }
     },
@@ -697,6 +787,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "10 минут"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "10 分钟"
           }
         }
       }
@@ -738,6 +834,12 @@
             "state" : "machine_translated",
             "value" : "15 минут"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "15 分钟"
+          }
         }
       }
     },
@@ -777,6 +879,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "30 минут"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "30 分钟"
           }
         }
       }
@@ -818,6 +926,12 @@
             "state" : "machine_translated",
             "value" : "Добавить в избранное"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "添加到收藏"
+          }
         }
       }
     },
@@ -857,6 +971,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Сводка погоды от ИИ"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AI 天气摘要"
           }
         }
       }
@@ -898,6 +1018,12 @@
             "state" : "machine_translated",
             "value" : "Качество воздуха"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "空气质量"
+          }
         }
       }
     },
@@ -937,6 +1063,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ольха"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "桤木"
           }
         }
       }
@@ -978,6 +1110,12 @@
             "state" : "machine_translated",
             "value" : "Пыльца ольхи"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "桤木花粉"
+          }
         }
       }
     },
@@ -1018,6 +1156,12 @@
             "state" : "machine_translated",
             "value" : "Предупреждение"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "警报"
+          }
         }
       }
     },
@@ -1054,6 +1198,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit"
+          }
+        },
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit"
@@ -1097,6 +1247,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit требует членства в Apple Developer. Предоставляет до 500 000 вызовов API в месяц."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit 需要 Apple Developer 会员资格。每月最多提供 500,000 次 API 调用。"
           }
         }
       }
@@ -1146,6 +1302,12 @@
             "state" : "machine_translated",
             "value" : "Умеренное"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "中等"
+          }
         }
       }
     },
@@ -1185,6 +1347,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Берёза"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "桦树"
           }
         }
       }
@@ -1226,6 +1394,12 @@
             "state" : "machine_translated",
             "value" : "Пыльца берёзы"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "桦树花粉"
+          }
         }
       }
     },
@@ -1265,6 +1439,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Карточки"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "卡片"
           }
         }
       }
@@ -1306,6 +1486,12 @@
             "state" : "machine_translated",
             "value" : "Цельсий (°C)"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "摄氏度（°C）"
+          }
         }
       }
     },
@@ -1345,6 +1531,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Проверить наличие обновлений…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "检查更新…"
           }
         }
       }
@@ -1386,6 +1578,12 @@
             "state" : "machine_translated",
             "value" : "Проверить, ожидается ли дождь."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "检查是否会下雨。"
+          }
         }
       }
     },
@@ -1422,6 +1620,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus"
@@ -1466,6 +1670,12 @@
             "state" : "machine_translated",
             "value" : "Cirrus не запущен."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus 未在运行。"
+          }
         }
       }
     },
@@ -1505,6 +1715,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus Погода"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus 天气"
           }
         }
       }
@@ -1546,6 +1762,12 @@
             "state" : "machine_translated",
             "value" : "Название города…"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "城市名称…"
+          }
         }
       }
     },
@@ -1585,6 +1807,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ясно"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "晴"
           }
         }
       }
@@ -1626,6 +1854,12 @@
             "state" : "machine_translated",
             "value" : "Облачность"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "云量"
+          }
         }
       }
     },
@@ -1665,6 +1899,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Облачно"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "多云"
           }
         }
       }
@@ -1706,6 +1946,12 @@
             "state" : "machine_translated",
             "value" : "Цветной значок в строке меню"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "彩色菜单栏图标"
+          }
         }
       }
     },
@@ -1745,6 +1991,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Текущее местоположение"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "当前位置"
           }
         }
       }
@@ -1786,6 +2038,12 @@
             "state" : "machine_translated",
             "value" : "Текущая погода"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "当前天气"
+          }
         }
       }
     },
@@ -1825,6 +2083,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Точка росы"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "露点"
           }
         }
       }
@@ -1866,6 +2130,12 @@
             "state" : "machine_translated",
             "value" : "Дважды коснитесь, чтобы развернуть или свернуть"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "双击以展开或收起"
+          }
         }
       }
     },
@@ -1905,6 +2175,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Дважды коснитесь, чтобы найти местоположение"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "双击以搜索位置"
           }
         }
       }
@@ -1946,6 +2222,12 @@
             "state" : "machine_translated",
             "value" : "Морось"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "毛毛雨"
+          }
         }
       }
     },
@@ -1985,6 +2267,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "В"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "东"
           }
         }
       }
@@ -2026,6 +2314,12 @@
             "state" : "machine_translated",
             "value" : "Включите его в Настройках системы или найдите город выше."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "在「系统设置」中启用，或在上方搜索城市。"
+          }
         }
       }
     },
@@ -2065,6 +2359,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Экстремальный"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "极端"
           }
         }
       }
@@ -2106,6 +2406,12 @@
             "state" : "machine_translated",
             "value" : "Фаренгейт (°F)"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "华氏度（°F）"
+          }
         }
       }
     },
@@ -2145,6 +2451,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Не удалось обработать данные о погоде."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "无法解析天气数据。"
           }
         }
       }
@@ -2186,6 +2498,12 @@
             "state" : "machine_translated",
             "value" : "Удовлетворительное"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "尚可"
+          }
         }
       }
     },
@@ -2225,6 +2543,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ощущается как %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "体感 %@"
           }
         }
       }
@@ -2266,6 +2590,12 @@
             "state" : "machine_translated",
             "value" : "Туман"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "有雾"
+          }
         }
       }
     },
@@ -2305,6 +2635,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Прогноз"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "预报"
           }
         }
       }
@@ -2346,6 +2682,12 @@
             "state" : "machine_translated",
             "value" : "Ледяная морось"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "冻毛毛雨"
+          }
         }
       }
     },
@@ -2385,6 +2727,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ледяной дождь"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "冻雨"
           }
         }
       }
@@ -2426,6 +2774,12 @@
             "state" : "machine_translated",
             "value" : "Основные"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "通用"
+          }
         }
       }
     },
@@ -2465,6 +2819,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Узнать текущую погоду"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "获取当前天气"
           }
         }
       }
@@ -2506,6 +2866,12 @@
             "state" : "machine_translated",
             "value" : "Узнать прогноз"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "获取预报"
+          }
         }
       }
     },
@@ -2545,6 +2911,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Узнать температуру"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "获取温度"
           }
         }
       }
@@ -2586,6 +2958,12 @@
             "state" : "machine_translated",
             "value" : "Узнать текущую температуру."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "获取当前温度。"
+          }
         }
       }
     },
@@ -2625,6 +3003,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Узнать текущие погодные условия."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "获取当前天气状况。"
           }
         }
       }
@@ -2666,6 +3050,12 @@
             "state" : "machine_translated",
             "value" : "Узнать прогноз погоды на сегодня."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "获取今天的天气预报。"
+          }
         }
       }
     },
@@ -2705,6 +3095,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Определение местоположения…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "正在获取您的位置…"
           }
         }
       }
@@ -2746,6 +3142,12 @@
             "state" : "machine_translated",
             "value" : "Хорошее"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "良好"
+          }
         }
       }
     },
@@ -2785,6 +3187,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Разрешить доступ к геопозиции"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "授予位置访问权限"
           }
         }
       }
@@ -2826,6 +3234,12 @@
             "state" : "machine_translated",
             "value" : "Злаки"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "禾草"
+          }
         }
       }
     },
@@ -2865,6 +3279,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Пыльца злаков"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "禾草花粉"
           }
         }
       }
@@ -2906,6 +3326,12 @@
             "state" : "machine_translated",
             "value" : "Опасное"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "有害"
+          }
         }
       }
     },
@@ -2945,6 +3371,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Сильный дождь"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "大雨"
           }
         }
       }
@@ -2986,6 +3418,12 @@
             "state" : "machine_translated",
             "value" : "Сильные ливни"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "强阵雨"
+          }
         }
       }
     },
@@ -3025,6 +3463,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Сильный снег"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "大雪"
           }
         }
       }
@@ -3066,6 +3510,12 @@
             "state" : "machine_translated",
             "value" : "Скрытые карточки не отображаются, даже если данные доступны. Карточки также скрываются автоматически, когда они неактуальны."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "即使有数据，已隐藏的卡片也不会显示。当卡片不相关时，仍会自动隐藏。"
+          }
         }
       }
     },
@@ -3105,6 +3555,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Высокий"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "高"
           }
         }
       }
@@ -3146,6 +3602,12 @@
             "state" : "machine_translated",
             "value" : "Почасовой:"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "每小时："
+          }
         }
       }
     },
@@ -3185,6 +3647,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Влажность"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "湿度"
           }
         }
       }
@@ -3226,6 +3694,12 @@
             "state" : "machine_translated",
             "value" : "Значок и ощущаемая температура"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "图标和体感温度"
+          }
         }
       }
     },
@@ -3265,6 +3739,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Значок и температура"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "图标和温度"
           }
         }
       }
@@ -3306,6 +3786,12 @@
             "state" : "machine_translated",
             "value" : "Только значок"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "仅图标"
+          }
         }
       }
     },
@@ -3345,6 +3831,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Значок, температура и состояние"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "图标、温度和天气状况"
           }
         }
       }
@@ -3386,6 +3878,12 @@
             "state" : "machine_translated",
             "value" : "Индекс"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "指数"
+          }
         }
       }
     },
@@ -3425,6 +3923,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Интенсивность"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "强度"
           }
         }
       }
@@ -3472,6 +3976,12 @@
             "state" : "machine_translated",
             "value" : "Сейчас %1$@ в %2$@."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%2$@ 当前气温为 %1$@。"
+          }
         }
       }
     },
@@ -3511,6 +4021,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Запускать при входе"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "登录时启动"
           }
         }
       }
@@ -3552,6 +4068,12 @@
             "state" : "machine_translated",
             "value" : "Определение…"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "正在定位…"
+          }
         }
       }
     },
@@ -3591,6 +4113,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Местоположение"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "位置"
           }
         }
       }
@@ -3632,6 +4160,12 @@
             "state" : "machine_translated",
             "value" : "Доступ к геопозиции запрещён"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "位置访问被拒绝"
+          }
         }
       }
     },
@@ -3671,6 +4205,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Доступ к геопозиции запрещён. Включите его в разделе «Настройки системы > Конфиденциальность и безопасность > Службы геолокации»."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "位置访问被拒绝。请在「系统设置 > 隐私与安全性 > 定位服务」中启用。"
           }
         }
       }
@@ -3712,6 +4252,12 @@
             "state" : "machine_translated",
             "value" : "Местоположение недоступно."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "位置不可用。"
+          }
         }
       }
     },
@@ -3751,6 +4297,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Местоположение: %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "位置：%@"
           }
         }
       }
@@ -3792,6 +4344,12 @@
             "state" : "machine_translated",
             "value" : "Низкий"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "低"
+          }
         }
       }
     },
@@ -3831,6 +4389,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Преимущественно ясно"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "大致晴朗"
           }
         }
       }
@@ -3872,6 +4436,12 @@
             "state" : "machine_translated",
             "value" : "Отображение в строке меню"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "菜单栏显示"
+          }
         }
       }
     },
@@ -3911,6 +4481,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Незначительный"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "轻微"
           }
         }
       }
@@ -3952,6 +4528,12 @@
             "state" : "machine_translated",
             "value" : "Умеренный"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "中等"
+          }
         }
       }
     },
@@ -3991,6 +4573,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Полынь"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "艾蒿"
           }
         }
       }
@@ -4032,6 +4620,12 @@
             "state" : "machine_translated",
             "value" : "Пыльца полыни"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "艾蒿花粉"
+          }
         }
       }
     },
@@ -4071,6 +4665,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "С"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "北"
           }
         }
       }
@@ -4112,6 +4712,12 @@
             "state" : "machine_translated",
             "value" : "СВ"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "东北"
+          }
         }
       }
     },
@@ -4151,6 +4757,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ошибка сети: %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "网络错误：%@"
           }
         }
       }
@@ -4192,6 +4804,12 @@
             "state" : "machine_translated",
             "value" : "Осадков не ожидается"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "预计无降水"
+          }
         }
       }
     },
@@ -4231,6 +4849,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "В ближайшие часы дождь не ожидается."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "未来几小时内预计无降雨。"
           }
         }
       }
@@ -4272,6 +4896,12 @@
             "state" : "machine_translated",
             "value" : "Ничего не найдено"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "未找到结果"
+          }
         }
       }
     },
@@ -4311,6 +4941,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Нет данных о погоде. Сначала откройте Cirrus."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "暂无天气数据。请先打开 Cirrus。"
           }
         }
       }
@@ -4352,6 +4988,12 @@
             "state" : "machine_translated",
             "value" : "Уведомления"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "通知"
+          }
         }
       }
     },
@@ -4391,6 +5033,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Сейчас"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "现在"
           }
         }
       }
@@ -4432,6 +5080,12 @@
             "state" : "machine_translated",
             "value" : "СЗ"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "西北"
+          }
         }
       }
     },
@@ -4471,6 +5125,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Олива"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "橄榄"
           }
         }
       }
@@ -4512,6 +5172,12 @@
             "state" : "machine_translated",
             "value" : "Пыльца оливы"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "橄榄花粉"
+          }
         }
       }
     },
@@ -4548,6 +5214,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo"
+          }
+        },
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Open-Meteo"
@@ -4592,6 +5264,12 @@
             "state" : "machine_translated",
             "value" : "Open-Meteo предоставляет бесплатные данные о погоде без необходимости в ключе API. Данные поступают из национальных метеорологических служб."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo 提供免费的天气数据，无需 API 密钥。数据来源于各国国家气象服务机构。"
+          }
         }
       }
     },
@@ -4631,6 +5309,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Озон"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "臭氧"
           }
         }
       }
@@ -4672,6 +5356,12 @@
             "state" : "machine_translated",
             "value" : "Переменная облачность"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "局部多云"
+          }
         }
       }
     },
@@ -4712,6 +5402,12 @@
             "state" : "machine_translated",
             "value" : "Закреплённое местоположение"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "固定位置"
+          }
         }
       }
     },
@@ -4748,6 +5444,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM2.5"
+          }
+        },
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "PM2.5"
@@ -4792,6 +5494,12 @@
             "state" : "machine_translated",
             "value" : "PM10"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM10"
+          }
         }
       }
     },
@@ -4831,6 +5539,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Пыльца"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "花粉"
           }
         }
       }
@@ -4872,6 +5586,12 @@
             "state" : "machine_translated",
             "value" : "Предупреждение о пыльце"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "花粉警报"
+          }
         }
       }
     },
@@ -4911,6 +5631,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Плохое"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "较差"
           }
         }
       }
@@ -4952,6 +5678,12 @@
             "state" : "machine_translated",
             "value" : "Осадки в течение часа (мм/ч)"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "未来一小时降水量（毫米/小时）"
+          }
         }
       }
     },
@@ -4991,6 +5723,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Давление"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "气压"
           }
         }
       }
@@ -5032,6 +5770,12 @@
             "state" : "machine_translated",
             "value" : "Источник"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "数据源"
+          }
         }
       }
     },
@@ -5071,6 +5815,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Завершить Cirrus"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "退出 Cirrus"
           }
         }
       }
@@ -5112,6 +5862,12 @@
             "state" : "machine_translated",
             "value" : "Амброзия"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "豚草"
+          }
         }
       }
     },
@@ -5151,6 +5907,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Пыльца амброзии"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "豚草花粉"
           }
         }
       }
@@ -5192,6 +5954,12 @@
             "state" : "machine_translated",
             "value" : "дождь"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雨"
+          }
         }
       }
     },
@@ -5231,6 +5999,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Дождь"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雨"
           }
         }
       }
@@ -5272,6 +6046,12 @@
             "state" : "machine_translated",
             "value" : "Ожидается дождь"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "预计有雨"
+          }
         }
       }
     },
@@ -5311,6 +6091,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Дождь ожидается около %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "预计 %@ 左右有雨"
           }
         }
       }
@@ -5352,6 +6138,12 @@
             "state" : "machine_translated",
             "value" : "Ожидается дождь около %@."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "预计 %@ 左右有雨。"
+          }
         }
       }
     },
@@ -5391,6 +6183,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Интервал обновления"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "刷新间隔"
           }
         }
       }
@@ -5432,6 +6230,12 @@
             "state" : "machine_translated",
             "value" : "Обновить погоду"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "刷新天气"
+          }
         }
       }
     },
@@ -5471,6 +6275,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Удалить"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "移除"
           }
         }
       }
@@ -5512,6 +6322,12 @@
             "state" : "machine_translated",
             "value" : "Удалить %@ из избранного"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "从收藏中移除 %@"
+          }
         }
       }
     },
@@ -5551,6 +6367,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Удалить из избранного"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "从收藏中移除"
           }
         }
       }
@@ -5592,6 +6414,12 @@
             "state" : "machine_translated",
             "value" : "Повторить"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "重试"
+          }
         }
       }
     },
@@ -5631,6 +6459,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ю"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "南"
           }
         }
       }
@@ -5672,6 +6506,12 @@
             "state" : "machine_translated",
             "value" : "ЮВ"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "东南"
+          }
         }
       }
     },
@@ -5711,6 +6551,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Поиск города…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "搜索城市…"
           }
         }
       }
@@ -5752,6 +6598,12 @@
             "state" : "machine_translated",
             "value" : "Поиск местоположения"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "搜索位置"
+          }
         }
       }
     },
@@ -5791,6 +6643,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Настройки…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "设置…"
           }
         }
       }
@@ -5832,6 +6690,12 @@
             "state" : "machine_translated",
             "value" : "Серьёзный"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "严重"
+          }
         }
       }
     },
@@ -5871,6 +6735,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Показывать качество воздуха"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "显示空气质量"
           }
         }
       }
@@ -5912,6 +6782,12 @@
             "state" : "machine_translated",
             "value" : "Ливни"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "阵雨"
+          }
         }
       }
     },
@@ -5951,6 +6827,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Мокрый снег"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雨夹雪"
           }
         }
       }
@@ -5992,6 +6874,12 @@
             "state" : "machine_translated",
             "value" : "снег"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雪"
+          }
         }
       }
     },
@@ -6031,6 +6919,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Снег"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雪"
           }
         }
       }
@@ -6072,6 +6966,12 @@
             "state" : "machine_translated",
             "value" : "Высота снега"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "积雪深度"
+          }
         }
       }
     },
@@ -6111,6 +7011,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Снегопад"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "阵雪"
           }
         }
       }
@@ -6152,6 +7058,12 @@
             "state" : "machine_translated",
             "value" : "Восход"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "日出"
+          }
         }
       }
     },
@@ -6191,6 +7103,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Закат"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "日落"
           }
         }
       }
@@ -6232,6 +7150,12 @@
             "state" : "machine_translated",
             "value" : "ЮЗ"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "西南"
+          }
         }
       }
     },
@@ -6271,6 +7195,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Температура"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "温度"
           }
         }
       }
@@ -6438,6 +7368,24 @@
               }
             }
           }
+        },
+        "zh-Hans" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%2$@ 左右有 %1$lld%% 的降雨概率。"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%2$@ 左右有 %1$lld%% 的降雨概率。"
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -6477,6 +7425,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Гроза"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雷暴"
           }
         }
       }
@@ -6518,6 +7472,12 @@
             "state" : "machine_translated",
             "value" : "Гроза с градом"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雷暴伴冰雹"
+          }
         }
       }
     },
@@ -6557,6 +7517,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Время"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "时间"
           }
         }
       }
@@ -6598,6 +7564,12 @@
             "state" : "machine_translated",
             "value" : "Сегодня"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "今天"
+          }
         }
       }
     },
@@ -6637,6 +7609,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Слишком много запросов. Подождите немного."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "请求过多。请稍候。"
           }
         }
       }
@@ -6678,6 +7656,12 @@
             "state" : "machine_translated",
             "value" : "До %@"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "直到 %@"
+          }
         }
       }
     },
@@ -6717,6 +7701,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Использовать текущее местоположение"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "使用当前位置"
           }
         }
       }
@@ -6758,6 +7748,12 @@
             "state" : "machine_translated",
             "value" : "УФ-индекс"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "紫外线指数"
+          }
         }
       }
     },
@@ -6797,6 +7793,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Значение"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "数值"
           }
         }
       }
@@ -6838,6 +7840,12 @@
             "state" : "machine_translated",
             "value" : "Очень высокий"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "很高"
+          }
         }
       }
     },
@@ -6877,6 +7885,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Очень плохое"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "很差"
           }
         }
       }
@@ -6918,6 +7932,12 @@
             "state" : "machine_translated",
             "value" : "Видимость"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "能见度"
+          }
         }
       }
     },
@@ -6957,6 +7977,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "З"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "西"
           }
         }
       }
@@ -6998,6 +8024,12 @@
             "state" : "machine_translated",
             "value" : "Погода"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "天气"
+          }
         }
       }
     },
@@ -7037,6 +8069,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Источник погоды"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "天气数据源"
           }
         }
       }
@@ -7078,6 +8116,12 @@
             "state" : "machine_translated",
             "value" : "Будет ли дождь"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "是否会下雨"
+          }
         }
       }
     },
@@ -7117,6 +8161,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ветер"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "风"
           }
         }
       }
@@ -7158,6 +8208,12 @@
             "state" : "machine_translated",
             "value" : "Да, сейчас идёт дождь."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "是的，现在正在下雨。"
+          }
         }
       }
     },
@@ -7197,6 +8253,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Вы пишете краткие сводки погоды для приложения в строке меню. Пишите на русском языке. Не упоминайте название местоположения. Описывайте условия естественно, например «Облачно, прояснение около 15:00» или «Дождь в первой половине дня, прекратится к вечеру». Сосредоточьтесь на том, что меняется и когда. Одно предложение. Без эмодзи. Без процентов. Упоминайте пыльцу или качество воздуха только при плохих показателях."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "你为菜单栏 App 撰写简短的天气摘要。请用简体中文撰写。不要提及地点名称。用自然的语言描述天气状况，例如「多云，15:00 左右转晴」或「上午有雨，午后转晴」。重点说明天气如何变化以及何时变化。只写一句话。不要使用表情符号。不要使用百分比。只有在花粉或空气质量较差时才提及。"
           }
         }
       }
