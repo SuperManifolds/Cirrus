@@ -4,8 +4,6 @@ import OSLog
 
 @MainActor
 final class WeatherSummaryService {
-    private var session: LanguageModelSession?
-
     var isAvailable: Bool {
         SystemLanguageModel.default.availability == .available
     }
@@ -25,16 +23,15 @@ final class WeatherSummaryService {
         Log.weather.debug("AI summary prompt length: \(prompt.count) chars")
 
         do {
-            let session = LanguageModelSession {
-                """
+            let instructions = String(localized: """
                 You write brief weather summaries for a menubar app. \
                 Do not mention the location name. \
                 Describe conditions naturally like "Cloudy, clearing around 15:00" \
                 or "Rain throughout the morning, drying up by afternoon". \
                 Focus on what changes and when. One sentence. No emoji. \
                 No percentages. Mention pollen or air quality only if poor.
-                """
-            }
+                """)
+            let session = LanguageModelSession { instructions }
 
             let response = try await session.respond(
                 to: prompt,
@@ -60,19 +57,23 @@ final class WeatherSummaryService {
         unit: TemperatureUnit
     ) -> String {
         var lines: [String] = []
-        lines.append("Location: \(snapshot.location.name)")
+        let locationLabel = String(localized: "Location")
+        lines.append("\(locationLabel): \(snapshot.location.name)")
 
         let current = snapshot.current
         let temp = current.temperature.formatted(as: unit)
         let wind = current.windSpeed.formattedWindSpeed
-        lines.append("Now: \(temp), \(current.condition.displayName), Wind \(wind)")
+        let nowLabel = String(localized: "Now")
+        let windLabel = String(localized: "Wind")
+        lines.append("\(nowLabel): \(temp), \(current.condition.displayName), \(windLabel) \(wind)")
 
-        lines.append("Hourly:")
+        lines.append(String(localized: "Hourly:"))
         for hour in snapshot.hourly {
             let hr = hour.date.formatted(.dateTime.hour())
             let tm = hour.temperature.formatted(as: unit)
             let precip = Int(hour.precipitationProbability)
-            lines.append("\(hr): \(tm) \(hour.condition.displayName) \(precip)%rain")
+            let rainLabel = String(localized: "rain")
+            lines.append("\(hr): \(tm) \(hour.condition.displayName) \(precip)% \(rainLabel)")
         }
 
         if let minutely = snapshot.minutely,
@@ -82,25 +83,31 @@ final class WeatherSummaryService {
                     .number.precision(.fractionLength(1))
                 )
             }.joined(separator: ",")
-            lines.append("Precip next hour (mm/h): \(rates)")
+            let precipLabel = String(localized: "Precipitation next hour (mm/h)")
+            lines.append("\(precipLabel): \(rates)")
         }
 
         if let aq = airQuality, aq.aqi > 40 {
-            lines.append("Air Quality: AQI \(aq.aqi) (\(aq.aqiCategory.displayName))")
+            let aqLabel = String(localized: "Air Quality")
+            lines.append("\(aqLabel): AQI \(aq.aqi) (\(aq.aqiCategory.displayName))")
         }
 
         if let pollen {
             let notable: [(String, Double?)] = [
-                ("Birch", pollen.birch), ("Grass", pollen.grass),
-                ("Alder", pollen.alder), ("Mugwort", pollen.mugwort),
-                ("Olive", pollen.olive), ("Ragweed", pollen.ragweed)
+                (String(localized: "Birch"), pollen.birch),
+                (String(localized: "Grass"), pollen.grass),
+                (String(localized: "Alder"), pollen.alder),
+                (String(localized: "Mugwort"), pollen.mugwort),
+                (String(localized: "Olive"), pollen.olive),
+                (String(localized: "Ragweed"), pollen.ragweed)
             ]
             let active = notable.compactMap { name, val -> String? in
                 guard let amount = val, amount >= 10 else { return nil }
                 return "\(name) \(Int(amount))"
             }
             if !active.isEmpty {
-                lines.append("Pollen: \(active.joined(separator: ", "))")
+                let pollenLabel = String(localized: "Pollen")
+                lines.append("\(pollenLabel): \(active.joined(separator: ", "))")
             }
         }
 

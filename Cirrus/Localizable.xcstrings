@@ -1,0 +1,582 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+
+    },
+    " " : {
+
+    },
+    " · " : {
+
+    },
+    "%@ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@"
+          }
+        }
+      }
+    },
+    "%@ continuing past %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ continuing past %2$@"
+          }
+        }
+      }
+    },
+    "%@ expected around %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ expected around %2$@"
+          }
+        }
+      }
+    },
+    "%@ until around %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ until around %2$@"
+          }
+        }
+      }
+    },
+    "%@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@"
+          }
+        }
+      }
+    },
+    "%@, %@, feels like %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@, feels like %3$@"
+          }
+        }
+      }
+    },
+    "%@: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$@"
+          }
+        }
+      }
+    },
+    "%@: %@, %@. Feels like %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$@, %3$@. Feels like %4$@."
+          }
+        }
+      }
+    },
+    "%@: %@, high of %@, low of %@.%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$@, high of %3$@, low of %4$@.%5$@"
+          }
+        }
+      }
+    },
+    "%@: Currently %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: Currently %2$@."
+          }
+        }
+      }
+    },
+    "%lld%%" : {
+
+    },
+    "5 minutes" : {
+
+    },
+    "10 minutes" : {
+
+    },
+    "15 minutes" : {
+
+    },
+    "30 minutes" : {
+
+    },
+    "Add to favorites" : {
+
+    },
+    "AI Weather Summary" : {
+
+    },
+    "Air Quality" : {
+
+    },
+    "Alder Pollen" : {
+
+    },
+    "Alert" : {
+
+    },
+    "Apple WeatherKit" : {
+
+    },
+    "Apple WeatherKit requires an Apple Developer membership. Provides up to 500,000 API calls per month." : {
+
+    },
+    "Birch Pollen" : {
+
+    },
+    "Cards" : {
+
+    },
+    "Celsius (°C)" : {
+
+    },
+    "Check for Updates..." : {
+
+    },
+    "Check if rain is expected." : {
+
+    },
+    "Cirrus" : {
+
+    },
+    "Cirrus is not running." : {
+
+    },
+    "Cirrus Weather" : {
+
+    },
+    "City name..." : {
+
+    },
+    "Clear" : {
+
+    },
+    "Cloud Cover" : {
+
+    },
+    "Cloudy" : {
+
+    },
+    "Colored Menu Bar Icon" : {
+
+    },
+    "Current Location" : {
+
+    },
+    "Current Weather" : {
+
+    },
+    "Dew Point" : {
+
+    },
+    "Double-tap to expand or collapse" : {
+
+    },
+    "Double-tap to search for a location" : {
+
+    },
+    "Drizzle" : {
+
+    },
+    "E" : {
+
+    },
+    "Enable in System Settings or search for a city above." : {
+
+    },
+    "Extreme" : {
+
+    },
+    "Fahrenheit (°F)" : {
+
+    },
+    "Failed to parse weather data." : {
+
+    },
+    "Fair" : {
+
+    },
+    "Feels like %@" : {
+
+    },
+    "Foggy" : {
+
+    },
+    "Forecast" : {
+
+    },
+    "Freezing Drizzle" : {
+
+    },
+    "Freezing Rain" : {
+
+    },
+    "General" : {
+
+    },
+    "Get Current Weather" : {
+
+    },
+    "Get Forecast" : {
+
+    },
+    "Get Temperature" : {
+
+    },
+    "Get the current temperature." : {
+
+    },
+    "Get the current weather conditions." : {
+
+    },
+    "Get today's weather forecast." : {
+
+    },
+    "Getting your location..." : {
+
+    },
+    "Good" : {
+
+    },
+    "Grant Location Access" : {
+
+    },
+    "Grass Pollen" : {
+
+    },
+    "Hazardous" : {
+
+    },
+    "Heavy Rain" : {
+
+    },
+    "Heavy Showers" : {
+
+    },
+    "Heavy Snow" : {
+
+    },
+    "Hidden cards won't show even when data is available. Cards still auto-hide when not relevant." : {
+
+    },
+    "High" : {
+
+    },
+    "Humidity" : {
+
+    },
+    "Icon & Feels Like" : {
+
+    },
+    "Icon & Temperature" : {
+
+    },
+    "Icon Only" : {
+
+    },
+    "Icon, Temperature & Condition" : {
+
+    },
+    "Index" : {
+
+    },
+    "Intensity" : {
+
+    },
+    "It's %@ in %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "It's %1$@ in %2$@."
+          }
+        }
+      }
+    },
+    "Launch at Login" : {
+
+    },
+    "Locating..." : {
+
+    },
+    "Location" : {
+
+    },
+    "Location access denied" : {
+
+    },
+    "Location access denied. Enable in System Settings > Privacy & Security > Location Services." : {
+
+    },
+    "Location not available." : {
+
+    },
+    "Location: %@" : {
+
+    },
+    "Low" : {
+
+    },
+    "Mainly Clear" : {
+
+    },
+    "Menu Bar Display" : {
+
+    },
+    "Minor" : {
+
+    },
+    "Moderate" : {
+
+    },
+    "Mugwort Pollen" : {
+
+    },
+    "N" : {
+
+    },
+    "NE" : {
+
+    },
+    "Network error: %@" : {
+
+    },
+    "No precipitation expected" : {
+
+    },
+    "No rain is expected in the coming hours." : {
+
+    },
+    "No results found" : {
+
+    },
+    "No weather data available. Open Cirrus first." : {
+
+    },
+    "Notifications" : {
+
+    },
+    "Now" : {
+
+    },
+    "NW" : {
+
+    },
+    "Olive Pollen" : {
+
+    },
+    "Open-Meteo" : {
+
+    },
+    "Open-Meteo provides free weather data with no API key required. Data is sourced from national weather services." : {
+
+    },
+    "Ozone" : {
+
+    },
+    "Partly Cloudy" : {
+
+    },
+    "Pinned Location" : {
+
+    },
+    "PM2.5" : {
+
+    },
+    "PM10" : {
+
+    },
+    "Pollen Alert" : {
+
+    },
+    "Poor" : {
+
+    },
+    "Pressure" : {
+
+    },
+    "Provider" : {
+
+    },
+    "Quit Cirrus" : {
+
+    },
+    "Ragweed Pollen" : {
+
+    },
+    "rain" : {
+
+    },
+    "Rain" : {
+
+    },
+    "Rain Expected" : {
+
+    },
+    "Rain expected around %@" : {
+
+    },
+    "Rain is expected around %@." : {
+
+    },
+    "Refresh Interval" : {
+
+    },
+    "Refresh weather" : {
+
+    },
+    "Remove" : {
+
+    },
+    "Remove %@ from favorites" : {
+
+    },
+    "Remove from favorites" : {
+
+    },
+    "Retry" : {
+
+    },
+    "S" : {
+
+    },
+    "SE" : {
+
+    },
+    "Search city..." : {
+
+    },
+    "Search Location" : {
+
+    },
+    "Settings..." : {
+
+    },
+    "Severe" : {
+
+    },
+    "Show Air Quality" : {
+
+    },
+    "Showers" : {
+
+    },
+    "Sleet" : {
+
+    },
+    "snow" : {
+
+    },
+    "Snow" : {
+
+    },
+    "Snow Depth" : {
+
+    },
+    "Snow Showers" : {
+
+    },
+    "Sunrise" : {
+
+    },
+    "Sunset" : {
+
+    },
+    "SW" : {
+
+    },
+    "Temperature" : {
+
+    },
+    "There's a %lld%% chance of rain around %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "There's a %1$lld%% chance of rain around %2$@."
+          }
+        }
+      }
+    },
+    "Thunderstorm" : {
+
+    },
+    "Thunderstorm with Hail" : {
+
+    },
+    "Time" : {
+
+    },
+    "Today" : {
+
+    },
+    "Too many requests. Please wait a moment." : {
+
+    },
+    "Until %@" : {
+
+    },
+    "Use Current Location" : {
+
+    },
+    "UV Index" : {
+
+    },
+    "Value" : {
+
+    },
+    "Very High" : {
+
+    },
+    "Very Poor" : {
+
+    },
+    "Visibility" : {
+
+    },
+    "W" : {
+
+    },
+    "Weather" : {
+
+    },
+    "Weather Provider" : {
+
+    },
+    "Will It Rain" : {
+
+    },
+    "Wind" : {
+
+    },
+    "Yes, it's raining now." : {
+
+    }
+  },
+  "version" : "1.3"
+}

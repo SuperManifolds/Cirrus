@@ -1,0 +1,66 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "What's the forecast in ${applicationName}" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringSet" : {
+            "state" : "new",
+            "values" : [
+              "What's the forecast in ${applicationName}",
+              "Today's weather in ${applicationName}",
+              "Weather forecast ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "What's the temperature in ${applicationName}" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringSet" : {
+            "state" : "new",
+            "values" : [
+              "What's the temperature in ${applicationName}",
+              "How hot is it ${applicationName}",
+              "How cold is it ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "What's the weather in ${applicationName}" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringSet" : {
+            "state" : "new",
+            "values" : [
+              "What's the weather in ${applicationName}",
+              "Current weather in ${applicationName}",
+              "How's the weather ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Will it rain ${applicationName}" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringSet" : {
+            "state" : "new",
+            "values" : [
+              "Will it rain ${applicationName}",
+              "Is it going to rain ${applicationName}",
+              "Do I need an umbrella ${applicationName}"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.3"
+}
