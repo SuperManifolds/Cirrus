@@ -64,6 +64,16 @@
             ]
           }
         },
+        "ko" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "${applicationName}에서 일기예보 알려줘",
+              "${applicationName}에서 오늘 날씨 어때",
+              "${applicationName}에서 날씨 예보 보여줘"
+            ]
+          }
+        },
         "pt" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -156,6 +166,16 @@
               "${applicationName}で今の気温は",
               "${applicationName}で今はどれくらい暑い",
               "${applicationName}で今はどれくらい寒い"
+            ]
+          }
+        },
+        "ko" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "${applicationName}에서 기온 알려줘",
+              "${applicationName}에서 지금 얼마나 더워",
+              "${applicationName}에서 지금 얼마나 추워"
             ]
           }
         },
@@ -254,6 +274,16 @@
             ]
           }
         },
+        "ko" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "${applicationName}에서 날씨 어때",
+              "${applicationName}에서 현재 날씨 알려줘",
+              "${applicationName}에서 지금 날씨 어때"
+            ]
+          }
+        },
         "pt" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -346,6 +376,16 @@
               "${applicationName}で雨は降る",
               "${applicationName}で今日は雨が降る",
               "${applicationName}で傘は必要"
+            ]
+          }
+        },
+        "ko" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "${applicationName}에서 비 와",
+              "${applicationName}에서 오늘 비 와",
+              "${applicationName}에서 우산 필요해"
             ]
           }
         },
