@@ -43,6 +43,16 @@
               "Prévisions météo dans ${applicationName}"
             ]
           }
+        },
+        "pt" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Qual é a previsão no ${applicationName}",
+              "Previsão meteorológica no ${applicationName}",
+              "O tempo de hoje no ${applicationName}"
+            ]
+          }
         }
       }
     },
@@ -86,6 +96,16 @@
               "Quelle est la température dans ${applicationName}",
               "Fait-il chaud dans ${applicationName}",
               "Fait-il froid dans ${applicationName}"
+            ]
+          }
+        },
+        "pt" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Qual é a temperatura no ${applicationName}",
+              "Está calor no ${applicationName}",
+              "Está frio no ${applicationName}"
             ]
           }
         }
@@ -133,6 +153,16 @@
               "Quelle est la météo dans ${applicationName}"
             ]
           }
+        },
+        "pt" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Como está o tempo no ${applicationName}",
+              "Tempo atual no ${applicationName}",
+              "Que tempo faz no ${applicationName}"
+            ]
+          }
         }
       }
     },
@@ -176,6 +206,16 @@
               "Va-t-il pleuvoir dans ${applicationName}",
               "Est-ce qu’il va pleuvoir dans ${applicationName}",
               "Ai-je besoin d’un parapluie dans ${applicationName}"
+            ]
+          }
+        },
+        "pt" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Vai chover no ${applicationName}",
+              "Vai chover hoje no ${applicationName}",
+              "Preciso de guarda-chuva no ${applicationName}"
             ]
           }
         }
