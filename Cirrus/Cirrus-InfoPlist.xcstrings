@@ -35,6 +35,12 @@
             "value" : "Cirrus"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -72,6 +78,12 @@
           }
         },
         "it" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : ""
@@ -129,6 +141,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus usa la tua posizione per mostrare le condizioni meteo locali."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus は現在地の天気を表示するために位置情報を使用します。"
           }
         },
         "pt" : {

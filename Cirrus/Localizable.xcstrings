@@ -27,6 +27,12 @@
             "value" : ""
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -73,6 +79,12 @@
             "value" : " "
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " "
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -114,6 +126,12 @@
           }
         },
         "it" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " · "
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : " · "
@@ -171,6 +189,12 @@
             "value" : "%1$@ %2$@"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ %2$@"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -221,6 +245,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@ prosegue oltre le %2$@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%2$@以降も%1$@が続く"
           }
         },
         "pt" : {
@@ -275,6 +305,12 @@
             "value" : "%1$@ prevista verso le %2$@"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%2$@頃に%1$@の予報"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -325,6 +361,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@ fino a circa le %2$@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%2$@頃まで%1$@"
           }
         },
         "pt" : {
@@ -379,6 +421,12 @@
             "value" : "%1$@, %2$@"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@、%2$@"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -429,6 +477,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@, %2$@, percepita %3$@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@、%2$@、体感 %3$@"
           }
         },
         "pt" : {
@@ -483,6 +537,12 @@
             "value" : "%1$@: %2$@"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@：%2$@"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -533,6 +593,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@: %2$@, %3$@. Percepita %4$@."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@：%2$@、%3$@。体感 %4$@。"
           }
         },
         "pt" : {
@@ -587,6 +653,12 @@
             "value" : "%1$@: %2$@, massima di %3$@, minima di %4$@.%5$@"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@：%2$@、最高%3$@、最低%4$@。%5$@"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -639,6 +711,12 @@
             "value" : "%1$@: Attualmente %2$@."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@：現在%2$@。"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -680,6 +758,12 @@
           }
         },
         "it" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld%%"
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%lld%%"
@@ -731,6 +815,12 @@
             "value" : "5 minuti"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "5分"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -775,6 +865,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "10 minuti"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "10分"
           }
         },
         "pt" : {
@@ -823,6 +919,12 @@
             "value" : "15 minuti"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "15分"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -867,6 +969,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "30 minuti"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "30分"
           }
         },
         "pt" : {
@@ -915,6 +1023,12 @@
             "value" : "Aggiungi ai preferiti"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "お気に入りに追加"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -959,6 +1073,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Riepilogo meteo con IA"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AI天気サマリー"
           }
         },
         "pt" : {
@@ -1007,6 +1127,12 @@
             "value" : "Qualità dell’aria"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "大気質"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1051,6 +1177,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ontano"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ハンノキ"
           }
         },
         "pt" : {
@@ -1099,6 +1231,12 @@
             "value" : "Polline di ontano"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ハンノキ花粉"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1145,6 +1283,12 @@
             "value" : "Avviso"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "アラート"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1186,6 +1330,12 @@
           }
         },
         "it" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit"
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit"
@@ -1235,6 +1385,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit richiede un abbonamento Apple Developer. Fornisce fino a 500.000 chiamate API al mese."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple Developer メンバーシップが必要です。月間最大500,000回のAPI呼び出しを提供します。"
           }
         },
         "pt" : {
@@ -1291,6 +1447,12 @@
             "value" : "Moderata"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "中程度"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1335,6 +1497,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Betulla"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "シラカバ"
           }
         },
         "pt" : {
@@ -1383,6 +1551,12 @@
             "value" : "Polline di betulla"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "シラカバ花粉"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1427,6 +1601,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Schede"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "カード"
           }
         },
         "pt" : {
@@ -1475,6 +1655,12 @@
             "value" : "Celsius (°C)"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "摂氏（°C）"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1519,6 +1705,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cerca aggiornamenti…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "アップデートを確認…"
           }
         },
         "pt" : {
@@ -1567,6 +1759,12 @@
             "value" : "Verificare se è prevista pioggia."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雨が予想されるか確認します。"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1608,6 +1806,12 @@
           }
         },
         "it" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus"
@@ -1659,6 +1863,12 @@
             "value" : "Cirrus non è in esecuzione."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus が実行されていません。"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1703,6 +1913,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus Meteo"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus 天気"
           }
         },
         "pt" : {
@@ -1751,6 +1967,12 @@
             "value" : "Nome città…"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "都市名…"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1795,6 +2017,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Sereno"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "晴れ"
           }
         },
         "pt" : {
@@ -1843,6 +2071,12 @@
             "value" : "Copertura nuvolosa"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雲量"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1887,6 +2121,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Nuvoloso"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "曇り"
           }
         },
         "pt" : {
@@ -1935,6 +2175,12 @@
             "value" : "Icona colorata nella barra dei menu"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "カラーのメニューバーアイコン"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1979,6 +2225,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Posizione attuale"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "現在地"
           }
         },
         "pt" : {
@@ -2027,6 +2279,12 @@
             "value" : "Meteo attuale"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "現在の天気"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2071,6 +2329,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Punto di rugiada"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "露点"
           }
         },
         "pt" : {
@@ -2119,6 +2383,12 @@
             "value" : "Tocca due volte per espandere o comprimere"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ダブルタップして展開または折りたたみます"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2163,6 +2433,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Tocca due volte per cercare una posizione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ダブルタップして場所を検索します"
           }
         },
         "pt" : {
@@ -2211,6 +2487,12 @@
             "value" : "Pioviggine"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "霧雨"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2255,6 +2537,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "E"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "東"
           }
         },
         "pt" : {
@@ -2303,6 +2591,12 @@
             "value" : "Attivalo in Impostazioni di Sistema o cerca una città qui sopra."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "システム設定で有効にするか、上で都市を検索してください。"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2347,6 +2641,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Estremo"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "極端"
           }
         },
         "pt" : {
@@ -2395,6 +2695,12 @@
             "value" : "Fahrenheit (°F)"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "華氏（°F）"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2439,6 +2745,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Impossibile analizzare i dati meteo."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "天気データの解析に失敗しました。"
           }
         },
         "pt" : {
@@ -2487,6 +2799,12 @@
             "value" : "Discreta"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "まずまず"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2531,6 +2849,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Percepita %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "体感 %@"
           }
         },
         "pt" : {
@@ -2579,6 +2903,12 @@
             "value" : "Nebbia"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "霧"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2623,6 +2953,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Previsioni"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "予報"
           }
         },
         "pt" : {
@@ -2671,6 +3007,12 @@
             "value" : "Pioviggine gelata"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "着氷性の霧雨"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2715,6 +3057,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pioggia gelata"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "着氷性の雨"
           }
         },
         "pt" : {
@@ -2763,6 +3111,12 @@
             "value" : "Generali"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "一般"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2807,6 +3161,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ottieni meteo attuale"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "現在の天気を取得"
           }
         },
         "pt" : {
@@ -2855,6 +3215,12 @@
             "value" : "Ottieni previsioni"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "予報を取得"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2899,6 +3265,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ottieni temperatura"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "気温を取得"
           }
         },
         "pt" : {
@@ -2947,6 +3319,12 @@
             "value" : "Ottieni la temperatura attuale."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "現在の気温を取得します。"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2991,6 +3369,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ottenere le condizioni meteo attuali."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "現在の気象状況を取得します。"
           }
         },
         "pt" : {
@@ -3039,6 +3423,12 @@
             "value" : "Ottenere le previsioni meteo di oggi."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "今日の天気予報を取得します。"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3083,6 +3473,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Recupero della posizione…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "現在地を取得中…"
           }
         },
         "pt" : {
@@ -3131,6 +3527,12 @@
             "value" : "Buona"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "良好"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3175,6 +3577,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Consenti accesso alla posizione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "位置情報アクセスを許可"
           }
         },
         "pt" : {
@@ -3223,6 +3631,12 @@
             "value" : "Graminacee"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "イネ科"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3267,6 +3681,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Polline di graminacee"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "イネ科花粉"
           }
         },
         "pt" : {
@@ -3315,6 +3735,12 @@
             "value" : "Pericolosa"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "危険"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3359,6 +3785,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pioggia intensa"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "大雨"
           }
         },
         "pt" : {
@@ -3407,6 +3839,12 @@
             "value" : "Rovesci intensi"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "強いにわか雨"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3451,6 +3889,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Neve intensa"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "大雪"
           }
         },
         "pt" : {
@@ -3499,6 +3943,12 @@
             "value" : "Le schede nascoste non vengono mostrate anche quando i dati sono disponibili. Le schede continuano a nascondersi automaticamente quando non sono pertinenti."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "非表示にしたカードは、データがある場合でも表示されません。カードは関連性がない場合、引き続き自動的に非表示になります。"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3543,6 +3993,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Alto"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "高い"
           }
         },
         "pt" : {
@@ -3591,6 +4047,12 @@
             "value" : "Ogni ora:"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "1時間ごと:"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3635,6 +4097,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Umidità"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "湿度"
           }
         },
         "pt" : {
@@ -3683,6 +4151,12 @@
             "value" : "Icona e percepita"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "アイコンと体感温度"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3727,6 +4201,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Icona e temperatura"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "アイコンと気温"
           }
         },
         "pt" : {
@@ -3775,6 +4255,12 @@
             "value" : "Solo icona"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "アイコンのみ"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3819,6 +4305,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Icona, temperatura e condizione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "アイコン、気温、天気"
           }
         },
         "pt" : {
@@ -3867,6 +4359,12 @@
             "value" : "Indice"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "指数"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3911,6 +4409,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Intensità"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "強度"
           }
         },
         "pt" : {
@@ -3965,6 +4469,12 @@
             "value" : "A %2$@ ci sono %1$@."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%2$@は%1$@です。"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4009,6 +4519,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apri all’accesso"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ログイン時に起動"
           }
         },
         "pt" : {
@@ -4057,6 +4573,12 @@
             "value" : "Individuazione in corso…"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "位置を特定中…"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4101,6 +4623,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Posizione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "場所"
           }
         },
         "pt" : {
@@ -4149,6 +4677,12 @@
             "value" : "Accesso alla posizione negato"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "位置情報アクセスが拒否されました"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4193,6 +4727,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Accesso alla posizione negato. Attivalo in Impostazioni di Sistema > Privacy e sicurezza > Servizi di localizzazione."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "位置情報へのアクセスが拒否されました。「システム設定 > プライバシーとセキュリティ > 位置情報サービス」で有効にしてください。"
           }
         },
         "pt" : {
@@ -4241,6 +4781,12 @@
             "value" : "Posizione non disponibile."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "位置情報を利用できません。"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4285,6 +4831,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Posizione: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "場所: %@"
           }
         },
         "pt" : {
@@ -4333,6 +4885,12 @@
             "value" : "Basso"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "低い"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4377,6 +4935,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Per lo più sereno"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "おおむね晴れ"
           }
         },
         "pt" : {
@@ -4425,6 +4989,12 @@
             "value" : "Visualizzazione barra dei menu"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "メニューバー表示"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4469,6 +5039,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Minore"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "軽度"
           }
         },
         "pt" : {
@@ -4517,6 +5093,12 @@
             "value" : "Moderato"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "中程度"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4561,6 +5143,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Artemisia"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ヨモギ"
           }
         },
         "pt" : {
@@ -4609,6 +5197,12 @@
             "value" : "Polline di artemisia"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ヨモギ花粉"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4653,6 +5247,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "N"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "北"
           }
         },
         "pt" : {
@@ -4701,6 +5301,12 @@
             "value" : "NE"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "北東"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4745,6 +5351,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Errore di rete: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ネットワークエラー: %@"
           }
         },
         "pt" : {
@@ -4793,6 +5405,12 @@
             "value" : "Nessuna precipitazione prevista"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "降水の予報なし"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4837,6 +5455,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Non è prevista pioggia nelle prossime ore."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "今後数時間は雨の予報はありません。"
           }
         },
         "pt" : {
@@ -4885,6 +5509,12 @@
             "value" : "Nessun risultato"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "結果が見つかりません"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4929,6 +5559,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Nessun dato meteo disponibile. Apri prima Cirrus."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "天気データがありません。先に Cirrus を開いてください。"
           }
         },
         "pt" : {
@@ -4977,6 +5613,12 @@
             "value" : "Notifiche"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "通知"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5021,6 +5663,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Adesso"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "現在"
           }
         },
         "pt" : {
@@ -5069,6 +5717,12 @@
             "value" : "NO"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "北西"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5113,6 +5767,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Olivo"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "オリーブ"
           }
         },
         "pt" : {
@@ -5161,6 +5821,12 @@
             "value" : "Polline di olivo"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "オリーブ花粉"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5202,6 +5868,12 @@
           }
         },
         "it" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo"
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Open-Meteo"
@@ -5253,6 +5925,12 @@
             "value" : "Open-Meteo fornisce dati meteo gratuiti senza bisogno di una chiave API. I dati provengono dai servizi meteorologici nazionali."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo は API キー不要で無料の天気データを提供します。データは各国の気象機関から取得しています。"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5297,6 +5975,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ozono"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "オゾン"
           }
         },
         "pt" : {
@@ -5345,6 +6029,12 @@
             "value" : "Parzialmente nuvoloso"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "一部曇り"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5391,6 +6081,12 @@
             "value" : "Posizione fissata"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "固定された場所"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5432,6 +6128,12 @@
           }
         },
         "it" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM2.5"
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "PM2.5"
@@ -5483,6 +6185,12 @@
             "value" : "PM10"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM10"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5527,6 +6235,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Polline"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "花粉"
           }
         },
         "pt" : {
@@ -5575,6 +6289,12 @@
             "value" : "Allerta polline"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "花粉アラート"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5619,6 +6339,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Scarsa"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "悪い"
           }
         },
         "pt" : {
@@ -5667,6 +6393,12 @@
             "value" : "Precipitazioni nella prossima ora (mm/h)"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "今後1時間の降水量（mm/h）"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5711,6 +6443,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pressione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "気圧"
           }
         },
         "pt" : {
@@ -5759,6 +6497,12 @@
             "value" : "Fornitore"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "提供元"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5803,6 +6547,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Esci da Cirrus"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus を終了"
           }
         },
         "pt" : {
@@ -5851,6 +6601,12 @@
             "value" : "Ambrosia"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ブタクサ"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5895,6 +6651,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Polline di ambrosia"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ブタクサ花粉"
           }
         },
         "pt" : {
@@ -5943,6 +6705,12 @@
             "value" : "pioggia"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雨"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5987,6 +6755,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pioggia"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雨"
           }
         },
         "pt" : {
@@ -6035,6 +6809,12 @@
             "value" : "Pioggia prevista"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雨の予報"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6079,6 +6859,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pioggia prevista verso le %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%@頃に雨の予報"
           }
         },
         "pt" : {
@@ -6127,6 +6913,12 @@
             "value" : "È prevista pioggia verso le %@."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%@頃に雨が予想されます。"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6171,6 +6963,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Intervallo di aggiornamento"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "更新間隔"
           }
         },
         "pt" : {
@@ -6219,6 +7017,12 @@
             "value" : "Aggiorna meteo"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "天気を更新"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6263,6 +7067,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Rimuovi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "削除"
           }
         },
         "pt" : {
@@ -6311,6 +7121,12 @@
             "value" : "Rimuovi %@ dai preferiti"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%@ をお気に入りから削除"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6355,6 +7171,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Rimuovi dai preferiti"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "お気に入りから削除"
           }
         },
         "pt" : {
@@ -6403,6 +7225,12 @@
             "value" : "Riprova"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "再試行"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6447,6 +7275,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "S"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "南"
           }
         },
         "pt" : {
@@ -6495,6 +7329,12 @@
             "value" : "SE"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "南東"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6539,6 +7379,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cerca città…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "都市を検索…"
           }
         },
         "pt" : {
@@ -6587,6 +7433,12 @@
             "value" : "Cerca posizione"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "場所を検索"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6631,6 +7483,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Impostazioni…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "設定…"
           }
         },
         "pt" : {
@@ -6679,6 +7537,12 @@
             "value" : "Grave"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "重大"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6723,6 +7587,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Mostra qualità dell’aria"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "大気質を表示"
           }
         },
         "pt" : {
@@ -6771,6 +7641,12 @@
             "value" : "Rovesci"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "にわか雨"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6815,6 +7691,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Nevischio"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "みぞれ"
           }
         },
         "pt" : {
@@ -6863,6 +7745,12 @@
             "value" : "neve"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雪"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6907,6 +7795,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Neve"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雪"
           }
         },
         "pt" : {
@@ -6955,6 +7849,12 @@
             "value" : "Spessore neve"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "積雪深"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6999,6 +7899,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Rovesci di neve"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "にわか雪"
           }
         },
         "pt" : {
@@ -7047,6 +7953,12 @@
             "value" : "Alba"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "日の出"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7091,6 +8003,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Tramonto"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "日の入り"
           }
         },
         "pt" : {
@@ -7139,6 +8057,12 @@
             "value" : "SO"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "南西"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7183,6 +8107,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Temperatura"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "気温"
           }
         },
         "pt" : {
@@ -7309,6 +8239,24 @@
             }
           }
         },
+        "ja" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%2$@頃の降水確率は%1$lld%%です。"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%2$@頃の降水確率は%1$lld%%です。"
+                }
+              }
+            }
+          }
+        },
         "pt" : {
           "variations" : {
             "plural" : {
@@ -7415,6 +8363,12 @@
             "value" : "Temporale"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雷雨"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7459,6 +8413,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Temporale con grandine"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雹を伴う雷雨"
           }
         },
         "pt" : {
@@ -7507,6 +8467,12 @@
             "value" : "Ora"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "時刻"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7551,6 +8517,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Oggi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "今日"
           }
         },
         "pt" : {
@@ -7599,6 +8571,12 @@
             "value" : "Troppe richieste. Attendi un momento."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "リクエストが多すぎます。しばらくお待ちください。"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7643,6 +8621,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Fino alle %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%@まで"
           }
         },
         "pt" : {
@@ -7691,6 +8675,12 @@
             "value" : "Usa posizione attuale"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "現在地を使用"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7735,6 +8725,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Indice UV"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "UV指数"
           }
         },
         "pt" : {
@@ -7783,6 +8779,12 @@
             "value" : "Valore"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "値"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7827,6 +8829,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Molto alto"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "非常に高い"
           }
         },
         "pt" : {
@@ -7875,6 +8883,12 @@
             "value" : "Molto scarsa"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "非常に悪い"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7919,6 +8933,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Visibilità"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "視程"
           }
         },
         "pt" : {
@@ -7967,6 +8987,12 @@
             "value" : "O"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "西"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8011,6 +9037,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Meteo"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "天気"
           }
         },
         "pt" : {
@@ -8059,6 +9091,12 @@
             "value" : "Fornitore meteo"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "気象データ提供元"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8103,6 +9141,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pioverà?"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雨が降るか"
           }
         },
         "pt" : {
@@ -8151,6 +9195,12 @@
             "value" : "Vento"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "風"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8197,6 +9247,12 @@
             "value" : "Sì, sta piovendo adesso."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "はい、現在雨が降っています。"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8241,6 +9297,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Scrivi brevi riepiloghi meteo per un’app della barra dei menu. Scrivi in italiano. Non menzionare il nome della località. Descrivi le condizioni in modo naturale, come «Nuvoloso, schiarite verso le 15:00» o «Pioggia in mattinata, in attenuazione nel pomeriggio». Concentrati su ciò che cambia e quando. Una sola frase. Niente emoji. Niente percentuali. Menziona il polline o la qualità dell’aria solo se sono scarsi."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "あなたはメニューバーアプリ向けの短い天気の要約を書きます。日本語で書いてください。場所の名前は記載しないでください。「曇り、15時頃から晴れ」や「午前中は雨、午後には回復」のように、天気の状況を自然に表現してください。何がいつ変わるかに注目してください。一文で。絵文字は使わないでください。パーセンテージは使わないでください。花粉や空気質は、悪い場合のみ言及してください。"
           }
         },
         "pt" : {

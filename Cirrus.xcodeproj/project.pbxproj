@@ -205,6 +205,7 @@
 				it,
 				ru,
 				"zh-Hans",
+				ja,
 			);
 			mainGroup = FA36AD462FABD87E00289C7E;
 			minimizedProjectReferenceProxies = 1;

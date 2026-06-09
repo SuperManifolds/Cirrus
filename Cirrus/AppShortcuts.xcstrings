@@ -54,6 +54,16 @@
             ]
           }
         },
+        "ja" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "${applicationName}で天気予報を教えて",
+              "${applicationName}で今日の天気は",
+              "${applicationName}で天気予報を見せて"
+            ]
+          }
+        },
         "pt" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -136,6 +146,16 @@
               "Qual è la temperatura in ${applicationName}",
               "Quanto caldo fa in ${applicationName}",
               "Quanto freddo fa in ${applicationName}"
+            ]
+          }
+        },
+        "ja" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "${applicationName}で今の気温は",
+              "${applicationName}で今はどれくらい暑い",
+              "${applicationName}で今はどれくらい寒い"
             ]
           }
         },
@@ -224,6 +244,16 @@
             ]
           }
         },
+        "ja" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "${applicationName}で天気はどう",
+              "${applicationName}で現在の天気は",
+              "${applicationName}で今の天気はどう"
+            ]
+          }
+        },
         "pt" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -306,6 +336,16 @@
               "Pioverà in ${applicationName}",
               "Pioverà oggi in ${applicationName}",
               "Mi serve l’ombrello in ${applicationName}"
+            ]
+          }
+        },
+        "ja" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "${applicationName}で雨は降る",
+              "${applicationName}で今日は雨が降る",
+              "${applicationName}で傘は必要"
             ]
           }
         },
