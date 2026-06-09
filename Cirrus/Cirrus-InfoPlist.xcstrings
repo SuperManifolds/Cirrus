@@ -29,6 +29,12 @@
             "value" : "Cirrus"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -48,6 +54,12 @@
           }
         },
         "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
+        },
+        "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : ""
@@ -87,6 +99,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus utilise votre position pour afficher les conditions météo locales."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus usa la tua posizione per mostrare le condizioni meteo locali."
           }
         },
         "pt" : {

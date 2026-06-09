@@ -44,6 +44,16 @@
             ]
           }
         },
+        "it" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Quali sono le previsioni in ${applicationName}",
+              "Il meteo di oggi in ${applicationName}",
+              "Previsioni meteo in ${applicationName}"
+            ]
+          }
+        },
         "pt" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -96,6 +106,16 @@
               "Quelle est la température dans ${applicationName}",
               "Fait-il chaud dans ${applicationName}",
               "Fait-il froid dans ${applicationName}"
+            ]
+          }
+        },
+        "it" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Qual è la temperatura in ${applicationName}",
+              "Quanto caldo fa in ${applicationName}",
+              "Quanto freddo fa in ${applicationName}"
             ]
           }
         },
@@ -154,6 +174,16 @@
             ]
           }
         },
+        "it" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Che tempo fa in ${applicationName}",
+              "Meteo attuale in ${applicationName}",
+              "Com'è il meteo in ${applicationName}"
+            ]
+          }
+        },
         "pt" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -206,6 +236,16 @@
               "Va-t-il pleuvoir dans ${applicationName}",
               "Est-ce qu’il va pleuvoir dans ${applicationName}",
               "Ai-je besoin d’un parapluie dans ${applicationName}"
+            ]
+          }
+        },
+        "it" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Pioverà in ${applicationName}",
+              "Pioverà oggi in ${applicationName}",
+              "Mi serve l’ombrello in ${applicationName}"
             ]
           }
         },
