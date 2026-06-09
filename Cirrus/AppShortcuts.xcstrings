@@ -33,6 +33,16 @@
               "Previsión meteorológica en ${applicationName}"
             ]
           }
+        },
+        "fr" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Quelles sont les prévisions dans ${applicationName}",
+              "La météo du jour dans ${applicationName}",
+              "Prévisions météo dans ${applicationName}"
+            ]
+          }
         }
       }
     },
@@ -66,6 +76,16 @@
               "Qué temperatura hace en ${applicationName}",
               "Cuánto calor hace en ${applicationName}",
               "Cuánto frío hace en ${applicationName}"
+            ]
+          }
+        },
+        "fr" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Quelle est la température dans ${applicationName}",
+              "Fait-il chaud dans ${applicationName}",
+              "Fait-il froid dans ${applicationName}"
             ]
           }
         }
@@ -103,6 +123,16 @@
               "Cómo está el tiempo en ${applicationName}"
             ]
           }
+        },
+        "fr" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Quel temps fait-il dans ${applicationName}",
+              "Météo actuelle dans ${applicationName}",
+              "Quelle est la météo dans ${applicationName}"
+            ]
+          }
         }
       }
     },
@@ -136,6 +166,16 @@
               "Va a llover en ${applicationName}",
               "Lloverá hoy en ${applicationName}",
               "Necesito paraguas en ${applicationName}"
+            ]
+          }
+        },
+        "fr" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Va-t-il pleuvoir dans ${applicationName}",
+              "Est-ce qu’il va pleuvoir dans ${applicationName}",
+              "Ai-je besoin d’un parapluie dans ${applicationName}"
             ]
           }
         }

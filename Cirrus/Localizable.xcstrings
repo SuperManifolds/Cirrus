@@ -14,6 +14,12 @@
             "state" : "machine_translated",
             "value" : ""
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
         }
       }
     },
@@ -30,6 +36,12 @@
             "state" : "machine_translated",
             "value" : " "
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " "
+          }
         }
       }
     },
@@ -42,6 +54,12 @@
           }
         },
         "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " · "
+          }
+        },
+        "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : " · "
@@ -68,6 +86,12 @@
             "state" : "machine_translated",
             "value" : "%@ %@"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ %2$@"
+          }
         }
       }
     },
@@ -89,6 +113,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@ continúa más allá de las %2$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ se poursuit au-delà de %2$@"
           }
         }
       }
@@ -112,6 +142,12 @@
             "state" : "machine_translated",
             "value" : "Se espera %1$@ hacia las %2$@"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ prévu vers %2$@"
+          }
         }
       }
     },
@@ -134,6 +170,12 @@
             "state" : "machine_translated",
             "value" : "%1$@ hasta alrededor de las %2$@"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ jusqu’à environ %2$@"
+          }
         }
       }
     },
@@ -152,6 +194,12 @@
           }
         },
         "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@, %2$@"
+          }
+        },
+        "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@, %2$@"
@@ -178,6 +226,12 @@
             "state" : "machine_translated",
             "value" : "%1$@, %2$@, sensación de %3$@"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@, %2$@, ressenti %3$@"
+          }
         }
       }
     },
@@ -199,6 +253,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@: %2$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ : %2$@"
           }
         }
       }
@@ -222,6 +282,12 @@
             "state" : "machine_translated",
             "value" : "%1$@: %2$@, %3$@. Sensación de %4$@."
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ : %2$@, %3$@. Ressenti %4$@."
+          }
         }
       }
     },
@@ -243,6 +309,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@: %2$@, máxima de %3$@, mínima de %4$@.%5$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ : %2$@, maximale de %3$@, minimale de %4$@.%5$@"
           }
         }
       }
@@ -266,6 +338,12 @@
             "state" : "machine_translated",
             "value" : "%1$@: Actualmente %2$@."
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ : actuellement %2$@."
+          }
         }
       }
     },
@@ -278,6 +356,12 @@
           }
         },
         "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld%%"
+          }
+        },
+        "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%lld%%"
@@ -298,6 +382,12 @@
             "state" : "machine_translated",
             "value" : "5 minutos"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "5 minutes"
+          }
         }
       }
     },
@@ -313,6 +403,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "10 minutos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "10 minutes"
           }
         }
       }
@@ -330,6 +426,12 @@
             "state" : "machine_translated",
             "value" : "15 minutos"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "15 minutes"
+          }
         }
       }
     },
@@ -345,6 +447,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "30 minutos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "30 minutes"
           }
         }
       }
@@ -362,6 +470,12 @@
             "state" : "machine_translated",
             "value" : "Añadir a favoritos"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ajouter aux favoris"
+          }
         }
       }
     },
@@ -377,6 +491,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Resumen meteorológico con IA"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Résumé météo par IA"
           }
         }
       }
@@ -394,6 +514,12 @@
             "state" : "machine_translated",
             "value" : "Calidad del aire"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Qualité de l’air"
+          }
         }
       }
     },
@@ -409,6 +535,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Aliso"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aulne"
           }
         }
       }
@@ -426,6 +558,12 @@
             "state" : "machine_translated",
             "value" : "Polen de aliso"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pollen d’aulne"
+          }
         }
       }
     },
@@ -442,6 +580,12 @@
             "state" : "machine_translated",
             "value" : "Aviso"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Alerte"
+          }
         }
       }
     },
@@ -454,6 +598,12 @@
           }
         },
         "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit"
+          }
+        },
+        "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit"
@@ -474,6 +624,42 @@
             "state" : "machine_translated",
             "value" : "Apple WeatherKit requiere una suscripción al Apple Developer Program. Ofrece hasta 500.000 llamadas a la API al mes."
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit nécessite un abonnement Apple Developer. Fournit jusqu’à 500 000 appels d’API par mois."
+          }
+        }
+      }
+    },
+    "aqi.moderate" : {
+      "comment" : "Air-quality category; distinct key from the UV/pollen/alert \"Moderate\" level so it can use the official air-quality wording per locale",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mäßig"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Moderate"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Regular"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dégradé"
+          }
         }
       }
     },
@@ -489,6 +675,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Abedul"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bouleau"
           }
         }
       }
@@ -506,6 +698,12 @@
             "state" : "machine_translated",
             "value" : "Polen de abedul"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pollen de bouleau"
+          }
         }
       }
     },
@@ -522,6 +720,12 @@
             "state" : "machine_translated",
             "value" : "Tarjetas"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cartes"
+          }
         }
       }
     },
@@ -534,6 +738,12 @@
           }
         },
         "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Celsius (°C)"
+          }
+        },
+        "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Celsius (°C)"
@@ -554,6 +764,12 @@
             "state" : "machine_translated",
             "value" : "Buscar actualizaciones…"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Rechercher des mises à jour…"
+          }
         }
       }
     },
@@ -570,6 +786,12 @@
             "state" : "machine_translated",
             "value" : "Comprueba si se espera lluvia."
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vérifie si de la pluie est prévue."
+          }
         }
       }
     },
@@ -582,6 +804,12 @@
           }
         },
         "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
+        "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus"
@@ -602,6 +830,12 @@
             "state" : "machine_translated",
             "value" : "Cirrus no se está ejecutando."
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus n’est pas en cours d’exécution."
+          }
         }
       }
     },
@@ -617,6 +851,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "El tiempo de Cirrus"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus Météo"
           }
         }
       }
@@ -634,6 +874,12 @@
             "state" : "machine_translated",
             "value" : "Nombre de la ciudad…"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nom de la ville…"
+          }
         }
       }
     },
@@ -649,6 +895,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Despejado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dégagé"
           }
         }
       }
@@ -666,6 +918,12 @@
             "state" : "machine_translated",
             "value" : "Nubosidad"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Couverture nuageuse"
+          }
         }
       }
     },
@@ -681,6 +939,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Nublado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nuageux"
           }
         }
       }
@@ -698,6 +962,12 @@
             "state" : "machine_translated",
             "value" : "Icono de la barra de menús en color"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Icône colorée dans la barre des menus"
+          }
         }
       }
     },
@@ -713,6 +983,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ubicación actual"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Position actuelle"
           }
         }
       }
@@ -730,6 +1006,12 @@
             "state" : "machine_translated",
             "value" : "El tiempo actual"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Météo actuelle"
+          }
         }
       }
     },
@@ -745,6 +1027,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Punto de rocío"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Point de rosée"
           }
         }
       }
@@ -762,6 +1050,12 @@
             "state" : "machine_translated",
             "value" : "Pulsa dos veces para expandir o contraer"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Touchez deux fois pour développer ou réduire"
+          }
         }
       }
     },
@@ -777,6 +1071,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pulsa dos veces para buscar una ubicación"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Touchez deux fois pour rechercher un lieu"
           }
         }
       }
@@ -794,6 +1094,12 @@
             "state" : "machine_translated",
             "value" : "Llovizna"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bruine"
+          }
         }
       }
     },
@@ -806,6 +1112,12 @@
           }
         },
         "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "E"
+          }
+        },
+        "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "E"
@@ -826,6 +1138,12 @@
             "state" : "machine_translated",
             "value" : "Actívalo en Ajustes del Sistema o busca una ciudad arriba."
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Activez-le dans Réglages Système ou recherchez une ville ci-dessus."
+          }
         }
       }
     },
@@ -842,6 +1160,12 @@
             "state" : "machine_translated",
             "value" : "Extrema"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Extrême"
+          }
         }
       }
     },
@@ -854,6 +1178,12 @@
           }
         },
         "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fahrenheit (°F)"
+          }
+        },
+        "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Fahrenheit (°F)"
@@ -874,6 +1204,12 @@
             "state" : "machine_translated",
             "value" : "No se han podido procesar los datos meteorológicos."
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Impossible d’analyser les données météo."
+          }
         }
       }
     },
@@ -888,7 +1224,13 @@
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
-            "value" : "Aceptable"
+            "value" : "Razonablemente buena"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Moyen"
           }
         }
       }
@@ -906,6 +1248,12 @@
             "state" : "machine_translated",
             "value" : "Sensación de %@"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ressenti %@"
+          }
         }
       }
     },
@@ -921,6 +1269,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Niebla"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Brumeux"
           }
         }
       }
@@ -938,6 +1292,12 @@
             "state" : "machine_translated",
             "value" : "Previsión"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Prévisions"
+          }
         }
       }
     },
@@ -953,6 +1313,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Llovizna helada"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bruine verglaçante"
           }
         }
       }
@@ -970,6 +1336,12 @@
             "state" : "machine_translated",
             "value" : "Lluvia helada"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pluie verglaçante"
+          }
         }
       }
     },
@@ -985,6 +1357,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "General"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Général"
           }
         }
       }
@@ -1002,6 +1380,12 @@
             "state" : "machine_translated",
             "value" : "Consultar el tiempo actual"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Obtenir la météo actuelle"
+          }
         }
       }
     },
@@ -1017,6 +1401,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Consultar previsión"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Obtenir les prévisions"
           }
         }
       }
@@ -1034,6 +1424,12 @@
             "state" : "machine_translated",
             "value" : "Consultar temperatura"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Obtenir la température"
+          }
         }
       }
     },
@@ -1049,6 +1445,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Consulta la temperatura actual."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Obtenir la température actuelle."
           }
         }
       }
@@ -1066,6 +1468,12 @@
             "state" : "machine_translated",
             "value" : "Consulta las condiciones meteorológicas actuales."
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Obtenir les conditions météo actuelles."
+          }
         }
       }
     },
@@ -1081,6 +1489,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Consulta la previsión meteorológica de hoy."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Obtenir les prévisions météo du jour."
           }
         }
       }
@@ -1098,6 +1512,12 @@
             "state" : "machine_translated",
             "value" : "Obteniendo tu ubicación…"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Obtention de votre position…"
+          }
         }
       }
     },
@@ -1113,6 +1533,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Buena"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bon"
           }
         }
       }
@@ -1130,6 +1556,12 @@
             "state" : "machine_translated",
             "value" : "Permitir acceso a la ubicación"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Autoriser l’accès à la localisation"
+          }
         }
       }
     },
@@ -1145,6 +1577,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Gramíneas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Graminées"
           }
         }
       }
@@ -1162,6 +1600,12 @@
             "state" : "machine_translated",
             "value" : "Polen de gramíneas"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pollen de graminées"
+          }
         }
       }
     },
@@ -1177,6 +1621,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Peligrosa"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dangereux"
           }
         }
       }
@@ -1194,6 +1644,12 @@
             "state" : "machine_translated",
             "value" : "Lluvia intensa"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pluie forte"
+          }
         }
       }
     },
@@ -1209,6 +1665,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Chubascos fuertes"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fortes averses"
           }
         }
       }
@@ -1226,6 +1688,12 @@
             "state" : "machine_translated",
             "value" : "Nieve intensa"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Neige forte"
+          }
         }
       }
     },
@@ -1241,6 +1709,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Las tarjetas ocultas no se mostrarán aunque haya datos disponibles. Las tarjetas también se ocultan automáticamente cuando no son relevantes."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Les cartes masquées ne s’affichent pas, même lorsque des données sont disponibles. Les cartes sont aussi masquées automatiquement lorsqu’elles ne sont pas pertinentes."
           }
         }
       }
@@ -1258,6 +1732,12 @@
             "state" : "machine_translated",
             "value" : "Alto"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Élevé"
+          }
         }
       }
     },
@@ -1273,6 +1753,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Por horas:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Par heure :"
           }
         }
       }
@@ -1290,6 +1776,12 @@
             "state" : "machine_translated",
             "value" : "Humedad"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Humidité"
+          }
         }
       }
     },
@@ -1305,6 +1797,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Icono y sensación"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Icône et ressenti"
           }
         }
       }
@@ -1322,6 +1820,12 @@
             "state" : "machine_translated",
             "value" : "Icono y temperatura"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Icône et température"
+          }
         }
       }
     },
@@ -1337,6 +1841,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Solo icono"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Icône seule"
           }
         }
       }
@@ -1354,6 +1864,12 @@
             "state" : "machine_translated",
             "value" : "Icono, temperatura y estado"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Icône, température et état"
+          }
         }
       }
     },
@@ -1370,6 +1886,12 @@
             "state" : "machine_translated",
             "value" : "Índice"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Indice"
+          }
         }
       }
     },
@@ -1385,6 +1907,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Intensidad"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Intensité"
           }
         }
       }
@@ -1408,6 +1936,12 @@
             "state" : "machine_translated",
             "value" : "Hace %1$@ en %2$@."
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Il fait %1$@ à %2$@."
+          }
         }
       }
     },
@@ -1423,6 +1957,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Abrir al iniciar sesión"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ouvrir à la session"
           }
         }
       }
@@ -1440,6 +1980,12 @@
             "state" : "machine_translated",
             "value" : "Localizando..."
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Localisation en cours…"
+          }
         }
       }
     },
@@ -1455,6 +2001,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ubicación"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lieu"
           }
         }
       }
@@ -1472,6 +2024,12 @@
             "state" : "machine_translated",
             "value" : "Acceso a la ubicación denegado"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Accès à la localisation refusé"
+          }
         }
       }
     },
@@ -1487,6 +2045,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Acceso a la ubicación denegado. Actívalo en Ajustes del Sistema > Privacidad y seguridad > Localización."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Accès à la localisation refusé. Activez-le dans Réglages Système > Confidentialité et sécurité > Service de localisation."
           }
         }
       }
@@ -1504,6 +2068,12 @@
             "state" : "machine_translated",
             "value" : "Ubicación no disponible."
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Position non disponible."
+          }
         }
       }
     },
@@ -1519,6 +2089,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ubicación: %@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lieu : %@"
           }
         }
       }
@@ -1536,6 +2112,12 @@
             "state" : "machine_translated",
             "value" : "Bajo"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Faible"
+          }
         }
       }
     },
@@ -1551,6 +2133,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Mayormente despejado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Principalement dégagé"
           }
         }
       }
@@ -1568,6 +2156,12 @@
             "state" : "machine_translated",
             "value" : "Visualización en la barra de menús"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Affichage dans la barre des menus"
+          }
         }
       }
     },
@@ -1583,6 +2177,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Leve"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mineur"
           }
         }
       }
@@ -1600,6 +2200,12 @@
             "state" : "machine_translated",
             "value" : "Moderada"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Modéré"
+          }
         }
       }
     },
@@ -1615,6 +2221,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Artemisa"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Armoise"
           }
         }
       }
@@ -1632,6 +2244,12 @@
             "state" : "machine_translated",
             "value" : "Polen de artemisa"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pollen d’armoise"
+          }
         }
       }
     },
@@ -1644,6 +2262,12 @@
           }
         },
         "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "N"
+          }
+        },
+        "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "N"
@@ -1664,6 +2288,12 @@
             "state" : "machine_translated",
             "value" : "NE"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "NE"
+          }
         }
       }
     },
@@ -1679,6 +2309,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Error de red: %@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Erreur réseau : %@"
           }
         }
       }
@@ -1696,6 +2332,12 @@
             "state" : "machine_translated",
             "value" : "No se esperan precipitaciones"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aucune précipitation prévue"
+          }
         }
       }
     },
@@ -1711,6 +2353,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "No se espera lluvia en las próximas horas."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aucune pluie n’est prévue dans les prochaines heures."
           }
         }
       }
@@ -1728,6 +2376,12 @@
             "state" : "machine_translated",
             "value" : "No se han encontrado resultados"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aucun résultat"
+          }
         }
       }
     },
@@ -1743,6 +2397,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "No hay datos meteorológicos disponibles. Abre Cirrus primero."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aucune donnée météo disponible. Ouvrez d’abord Cirrus."
           }
         }
       }
@@ -1760,6 +2420,12 @@
             "state" : "machine_translated",
             "value" : "Notificaciones"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Notifications"
+          }
         }
       }
     },
@@ -1776,6 +2442,12 @@
             "state" : "machine_translated",
             "value" : "Ahora"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Maintenant"
+          }
         }
       }
     },
@@ -1788,6 +2460,12 @@
           }
         },
         "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "NO"
+          }
+        },
+        "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "NO"
@@ -1808,6 +2486,12 @@
             "state" : "machine_translated",
             "value" : "Olivo"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Olivier"
+          }
         }
       }
     },
@@ -1824,6 +2508,12 @@
             "state" : "machine_translated",
             "value" : "Polen de olivo"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pollen d’olivier"
+          }
         }
       }
     },
@@ -1836,6 +2526,12 @@
           }
         },
         "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo"
+          }
+        },
+        "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Open-Meteo"
@@ -1856,6 +2552,12 @@
             "state" : "machine_translated",
             "value" : "Open-Meteo ofrece datos meteorológicos gratuitos sin necesidad de una clave de API. Los datos proceden de servicios meteorológicos nacionales."
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo fournit des données météo gratuites, sans clé d’API requise. Les données proviennent de services météorologiques nationaux."
+          }
         }
       }
     },
@@ -1871,6 +2573,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ozono"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ozone"
           }
         }
       }
@@ -1888,6 +2596,12 @@
             "state" : "machine_translated",
             "value" : "Parcialmente nublado"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Partiellement nuageux"
+          }
         }
       }
     },
@@ -1904,6 +2618,12 @@
             "state" : "machine_translated",
             "value" : "Ubicación fijada"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lieu épinglé"
+          }
         }
       }
     },
@@ -1916,6 +2636,12 @@
           }
         },
         "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM2.5"
+          }
+        },
+        "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "PM2.5"
@@ -1936,6 +2662,12 @@
             "state" : "machine_translated",
             "value" : "PM10"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM10"
+          }
         }
       }
     },
@@ -1951,6 +2683,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Polen"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pollen"
           }
         }
       }
@@ -1968,6 +2706,12 @@
             "state" : "machine_translated",
             "value" : "Aviso de polen"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Alerte pollen"
+          }
         }
       }
     },
@@ -1982,7 +2726,13 @@
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
-            "value" : "Mala"
+            "value" : "Desfavorable"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mauvais"
           }
         }
       }
@@ -2000,6 +2750,12 @@
             "state" : "machine_translated",
             "value" : "Precipitación próxima hora (mm/h)"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Précipitations dans l’heure (mm/h)"
+          }
         }
       }
     },
@@ -2015,6 +2771,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Presión"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pression"
           }
         }
       }
@@ -2032,6 +2794,12 @@
             "state" : "machine_translated",
             "value" : "Proveedor"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fournisseur"
+          }
         }
       }
     },
@@ -2047,6 +2815,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Salir de Cirrus"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Quitter Cirrus"
           }
         }
       }
@@ -2064,6 +2838,12 @@
             "state" : "machine_translated",
             "value" : "Ambrosía"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ambroisie"
+          }
         }
       }
     },
@@ -2079,6 +2859,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Polen de ambrosía"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pollen d’ambroisie"
           }
         }
       }
@@ -2096,6 +2882,12 @@
             "state" : "machine_translated",
             "value" : "lluvia"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "pluie"
+          }
         }
       }
     },
@@ -2111,6 +2903,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Lluvia"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pluie"
           }
         }
       }
@@ -2128,6 +2926,12 @@
             "state" : "machine_translated",
             "value" : "Lluvia prevista"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pluie prévue"
+          }
         }
       }
     },
@@ -2143,6 +2947,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Lluvia prevista hacia las %@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pluie prévue vers %@"
           }
         }
       }
@@ -2160,6 +2970,12 @@
             "state" : "machine_translated",
             "value" : "Se espera lluvia hacia las %@."
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "De la pluie est prévue vers %@."
+          }
         }
       }
     },
@@ -2175,6 +2991,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Intervalo de actualización"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Intervalle d’actualisation"
           }
         }
       }
@@ -2192,6 +3014,12 @@
             "state" : "machine_translated",
             "value" : "Actualizar el tiempo"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Actualiser la météo"
+          }
         }
       }
     },
@@ -2207,6 +3035,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Quitar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Retirer"
           }
         }
       }
@@ -2224,6 +3058,12 @@
             "state" : "machine_translated",
             "value" : "Quitar %@ de favoritos"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Retirer %@ des favoris"
+          }
         }
       }
     },
@@ -2239,6 +3079,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Quitar de favoritos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Retirer des favoris"
           }
         }
       }
@@ -2256,6 +3102,12 @@
             "state" : "machine_translated",
             "value" : "Reintentar"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Réessayer"
+          }
         }
       }
     },
@@ -2268,6 +3120,12 @@
           }
         },
         "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "S"
+          }
+        },
+        "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "S"
@@ -2288,6 +3146,12 @@
             "state" : "machine_translated",
             "value" : "SE"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "SE"
+          }
         }
       }
     },
@@ -2303,6 +3167,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Buscar ciudad…"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Rechercher une ville…"
           }
         }
       }
@@ -2320,6 +3190,12 @@
             "state" : "machine_translated",
             "value" : "Buscar ubicación"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Rechercher un lieu"
+          }
         }
       }
     },
@@ -2335,6 +3211,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ajustes…"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Réglages…"
           }
         }
       }
@@ -2352,6 +3234,12 @@
             "state" : "machine_translated",
             "value" : "Grave"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sévère"
+          }
         }
       }
     },
@@ -2367,6 +3255,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Mostrar calidad del aire"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Afficher la qualité de l’air"
           }
         }
       }
@@ -2384,6 +3278,12 @@
             "state" : "machine_translated",
             "value" : "Chubascos"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Averses"
+          }
         }
       }
     },
@@ -2399,6 +3299,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Aguanieve"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Grésil"
           }
         }
       }
@@ -2416,6 +3322,12 @@
             "state" : "machine_translated",
             "value" : "nieve"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "neige"
+          }
         }
       }
     },
@@ -2431,6 +3343,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Nieve"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Neige"
           }
         }
       }
@@ -2448,6 +3366,12 @@
             "state" : "machine_translated",
             "value" : "Espesor de nieve"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Épaisseur de neige"
+          }
         }
       }
     },
@@ -2463,6 +3387,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Chubascos de nieve"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Averses de neige"
           }
         }
       }
@@ -2480,6 +3410,12 @@
             "state" : "machine_translated",
             "value" : "Salida del sol"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lever du soleil"
+          }
         }
       }
     },
@@ -2496,6 +3432,12 @@
             "state" : "machine_translated",
             "value" : "Puesta de sol"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Coucher du soleil"
+          }
         }
       }
     },
@@ -2508,6 +3450,12 @@
           }
         },
         "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "SO"
+          }
+        },
+        "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "SO"
@@ -2527,6 +3475,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Temperatura"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Température"
           }
         }
       }
@@ -2586,6 +3540,30 @@
               }
             }
           }
+        },
+        "fr" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Il y a %1$lld %% de risque de pluie vers %2$@."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Il y a %1$lld %% de risque de pluie vers %2$@."
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Il y a %1$lld %% de risque de pluie vers %2$@."
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -2601,6 +3579,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Tormenta"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Orage"
           }
         }
       }
@@ -2618,6 +3602,12 @@
             "state" : "machine_translated",
             "value" : "Tormenta con granizo"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Orage avec grêle"
+          }
         }
       }
     },
@@ -2633,6 +3623,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Hora"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Heure"
           }
         }
       }
@@ -2650,6 +3646,12 @@
             "state" : "machine_translated",
             "value" : "Hoy"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aujourd’hui"
+          }
         }
       }
     },
@@ -2665,6 +3667,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Demasiadas solicitudes. Espera un momento."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Trop de requêtes. Veuillez patienter un instant."
           }
         }
       }
@@ -2682,6 +3690,12 @@
             "state" : "machine_translated",
             "value" : "Hasta las %@"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Jusqu’à %@"
+          }
         }
       }
     },
@@ -2697,6 +3711,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Usar ubicación actual"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Utiliser la position actuelle"
           }
         }
       }
@@ -2714,6 +3734,12 @@
             "state" : "machine_translated",
             "value" : "Índice UV"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Indice UV"
+          }
         }
       }
     },
@@ -2729,6 +3755,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Valor"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Valeur"
           }
         }
       }
@@ -2746,6 +3778,12 @@
             "state" : "machine_translated",
             "value" : "Muy alto"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Très élevé"
+          }
         }
       }
     },
@@ -2760,7 +3798,13 @@
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
-            "value" : "Muy mala"
+            "value" : "Muy desfavorable"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Très mauvais"
           }
         }
       }
@@ -2778,6 +3822,12 @@
             "state" : "machine_translated",
             "value" : "Visibilidad"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Visibilité"
+          }
         }
       }
     },
@@ -2790,6 +3840,12 @@
           }
         },
         "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "O"
+          }
+        },
+        "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "O"
@@ -2810,6 +3866,12 @@
             "state" : "machine_translated",
             "value" : "El tiempo"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Météo"
+          }
         }
       }
     },
@@ -2825,6 +3887,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Proveedor meteorológico"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fournisseur météo"
           }
         }
       }
@@ -2842,6 +3910,12 @@
             "state" : "machine_translated",
             "value" : "¿Va a llover?"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Va-t-il pleuvoir ?"
+          }
         }
       }
     },
@@ -2857,6 +3931,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Viento"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vent"
           }
         }
       }
@@ -2874,6 +3954,12 @@
             "state" : "machine_translated",
             "value" : "Sí, ahora está lloviendo."
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Oui, il pleut en ce moment."
+          }
         }
       }
     },
@@ -2889,6 +3975,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Escribes breves resúmenes meteorológicos para una app de la barra de menús. Escribe en español. No menciones el nombre de la ubicación. Describe las condiciones de forma natural, como «Nublado, despejando hacia las 15:00» o «Lluvia durante la mañana, despejando por la tarde». Céntrate en qué cambia y cuándo. Una sola frase. Sin emoji. Sin porcentajes. Menciona el polen o la calidad del aire solo si son malos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vous rédigez de brefs résumés météo pour une app de la barre des menus. Rédigez en français. Ne mentionnez pas le nom du lieu. Décrivez les conditions de façon naturelle, comme « Nuageux, éclaircies vers 15:00 » ou « Pluie en matinée, accalmie l’après-midi ». Concentrez-vous sur ce qui change et quand. Une seule phrase. Pas d’emoji. Pas de pourcentages. Ne mentionnez le pollen ou la qualité de l’air que s’ils sont mauvais."
           }
         }
       }

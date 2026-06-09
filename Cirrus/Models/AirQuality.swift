@@ -24,7 +24,7 @@ enum AQICategory: Sendable {
         switch self {
             case .good: String(localized: "Good")
             case .fair: String(localized: "Fair")
-            case .moderate: String(localized: "Moderate")
+            case .moderate: String(localized: "aqi.moderate", defaultValue: "Moderate", comment: "Air-quality category; distinct key from the UV/pollen/alert \"Moderate\" level so it can use the official air-quality wording per locale")
             case .poor: String(localized: "Poor")
             case .veryPoor: String(localized: "Very Poor")
             case .hazardous: String(localized: "Hazardous")
