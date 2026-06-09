@@ -32,6 +32,12 @@
             "state" : "machine_translated",
             "value" : ""
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
         }
       }
     },
@@ -66,6 +72,12 @@
             "state" : "machine_translated",
             "value" : " "
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " "
+          }
         }
       }
     },
@@ -96,6 +108,12 @@
           }
         },
         "pt" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " · "
+          }
+        },
+        "ru" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : " · "
@@ -140,6 +158,12 @@
             "state" : "machine_translated",
             "value" : "%1$@ %2$@"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ %2$@"
+          }
         }
       }
     },
@@ -179,6 +203,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@ a continuar para além das %2$@"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ продолжится после %2$@"
           }
         }
       }
@@ -220,6 +250,12 @@
             "state" : "machine_translated",
             "value" : "%1$@ prevista por volta das %2$@"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ ожидается около %2$@"
+          }
         }
       }
     },
@@ -260,6 +296,12 @@
             "state" : "machine_translated",
             "value" : "%1$@ até cerca das %2$@"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ примерно до %2$@"
+          }
         }
       }
     },
@@ -296,6 +338,12 @@
           }
         },
         "pt" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@, %2$@"
+          }
+        },
+        "ru" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@, %2$@"
@@ -340,6 +388,12 @@
             "state" : "machine_translated",
             "value" : "%1$@, %2$@, sensação térmica %3$@"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@, %2$@, ощущается как %3$@"
+          }
         }
       }
     },
@@ -376,6 +430,12 @@
           }
         },
         "pt" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@"
+          }
+        },
+        "ru" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@: %2$@"
@@ -420,6 +480,12 @@
             "state" : "machine_translated",
             "value" : "%1$@: %2$@, %3$@. Sensação térmica %4$@."
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@, %3$@. Ощущается как %4$@."
+          }
         }
       }
     },
@@ -459,6 +525,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@: %2$@, máxima de %3$@, mínima de %4$@.%5$@"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@, максимум %3$@, минимум %4$@.%5$@"
           }
         }
       }
@@ -500,6 +572,12 @@
             "state" : "machine_translated",
             "value" : "%1$@: Atualmente %2$@."
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: Сейчас %2$@."
+          }
         }
       }
     },
@@ -530,6 +608,12 @@
           }
         },
         "pt" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld%%"
+          }
+        },
+        "ru" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%lld%%"
@@ -568,6 +652,12 @@
             "state" : "machine_translated",
             "value" : "5 minutos"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "5 минут"
+          }
         }
       }
     },
@@ -601,6 +691,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "10 minutos"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "10 минут"
           }
         }
       }
@@ -636,6 +732,12 @@
             "state" : "machine_translated",
             "value" : "15 minutos"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "15 минут"
+          }
         }
       }
     },
@@ -669,6 +771,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "30 minutos"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "30 минут"
           }
         }
       }
@@ -704,6 +812,12 @@
             "state" : "machine_translated",
             "value" : "Adicionar aos favoritos"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Добавить в избранное"
+          }
         }
       }
     },
@@ -737,6 +851,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Resumo meteorológico com IA"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Сводка погоды от ИИ"
           }
         }
       }
@@ -772,6 +892,12 @@
             "state" : "machine_translated",
             "value" : "Qualidade do ar"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Качество воздуха"
+          }
         }
       }
     },
@@ -805,6 +931,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Amieiro"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ольха"
           }
         }
       }
@@ -840,6 +972,12 @@
             "state" : "machine_translated",
             "value" : "Pólen de amieiro"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пыльца ольхи"
+          }
         }
       }
     },
@@ -874,6 +1012,12 @@
             "state" : "machine_translated",
             "value" : "Alerta"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Предупреждение"
+          }
         }
       }
     },
@@ -904,6 +1048,12 @@
           }
         },
         "pt" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit"
+          }
+        },
+        "ru" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit"
@@ -941,6 +1091,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "O Apple WeatherKit requer uma subscrição do Apple Developer. Fornece até 500 000 chamadas de API por mês."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit требует членства в Apple Developer. Предоставляет до 500 000 вызовов API в месяц."
           }
         }
       }
@@ -984,6 +1140,12 @@
             "state" : "machine_translated",
             "value" : "Média"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Умеренное"
+          }
         }
       }
     },
@@ -1017,6 +1179,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Bétula"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Берёза"
           }
         }
       }
@@ -1052,6 +1220,12 @@
             "state" : "machine_translated",
             "value" : "Pólen de bétula"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пыльца берёзы"
+          }
         }
       }
     },
@@ -1085,6 +1259,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cartões"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Карточки"
           }
         }
       }
@@ -1120,6 +1300,12 @@
             "state" : "machine_translated",
             "value" : "Celsius (°C)"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Цельсий (°C)"
+          }
         }
       }
     },
@@ -1153,6 +1339,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Procurar atualizações…"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Проверить наличие обновлений…"
           }
         }
       }
@@ -1188,6 +1380,12 @@
             "state" : "machine_translated",
             "value" : "Verificar se está prevista chuva."
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Проверить, ожидается ли дождь."
+          }
         }
       }
     },
@@ -1218,6 +1416,12 @@
           }
         },
         "pt" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
+        "ru" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus"
@@ -1256,6 +1460,12 @@
             "state" : "machine_translated",
             "value" : "O Cirrus não está em execução."
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus не запущен."
+          }
         }
       }
     },
@@ -1289,6 +1499,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus Meteorologia"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus Погода"
           }
         }
       }
@@ -1324,6 +1540,12 @@
             "state" : "machine_translated",
             "value" : "Nome da cidade…"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Название города…"
+          }
         }
       }
     },
@@ -1357,6 +1579,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Limpo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ясно"
           }
         }
       }
@@ -1392,6 +1620,12 @@
             "state" : "machine_translated",
             "value" : "Nebulosidade"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Облачность"
+          }
         }
       }
     },
@@ -1425,6 +1659,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Nublado"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Облачно"
           }
         }
       }
@@ -1460,6 +1700,12 @@
             "state" : "machine_translated",
             "value" : "Ícone colorido na barra de menus"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Цветной значок в строке меню"
+          }
         }
       }
     },
@@ -1493,6 +1739,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Localização atual"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Текущее местоположение"
           }
         }
       }
@@ -1528,6 +1780,12 @@
             "state" : "machine_translated",
             "value" : "Meteorologia atual"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Текущая погода"
+          }
         }
       }
     },
@@ -1561,6 +1819,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ponto de orvalho"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Точка росы"
           }
         }
       }
@@ -1596,6 +1860,12 @@
             "state" : "machine_translated",
             "value" : "Tocar duas vezes para expandir ou reduzir"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Дважды коснитесь, чтобы развернуть или свернуть"
+          }
         }
       }
     },
@@ -1629,6 +1899,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Tocar duas vezes para procurar uma localização"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Дважды коснитесь, чтобы найти местоположение"
           }
         }
       }
@@ -1664,6 +1940,12 @@
             "state" : "machine_translated",
             "value" : "Chuvisco"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Морось"
+          }
         }
       }
     },
@@ -1697,6 +1979,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "E"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "В"
           }
         }
       }
@@ -1732,6 +2020,12 @@
             "state" : "machine_translated",
             "value" : "Ative nas Definições do Sistema ou procure uma cidade acima."
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Включите его в Настройках системы или найдите город выше."
+          }
         }
       }
     },
@@ -1765,6 +2059,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Extremo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Экстремальный"
           }
         }
       }
@@ -1800,6 +2100,12 @@
             "state" : "machine_translated",
             "value" : "Fahrenheit (°F)"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Фаренгейт (°F)"
+          }
         }
       }
     },
@@ -1833,6 +2139,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Não foi possível processar os dados meteorológicos."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Не удалось обработать данные о погоде."
           }
         }
       }
@@ -1868,6 +2180,12 @@
             "state" : "machine_translated",
             "value" : "Razoável"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Удовлетворительное"
+          }
         }
       }
     },
@@ -1901,6 +2219,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Sensação térmica %@"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ощущается как %@"
           }
         }
       }
@@ -1936,6 +2260,12 @@
             "state" : "machine_translated",
             "value" : "Nevoeiro"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Туман"
+          }
         }
       }
     },
@@ -1969,6 +2299,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Previsão"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Прогноз"
           }
         }
       }
@@ -2004,6 +2340,12 @@
             "state" : "machine_translated",
             "value" : "Chuvisco gelado"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ледяная морось"
+          }
         }
       }
     },
@@ -2037,6 +2379,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Chuva gelada"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ледяной дождь"
           }
         }
       }
@@ -2072,6 +2420,12 @@
             "state" : "machine_translated",
             "value" : "Geral"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Основные"
+          }
         }
       }
     },
@@ -2105,6 +2459,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Obter meteorologia atual"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Узнать текущую погоду"
           }
         }
       }
@@ -2140,6 +2500,12 @@
             "state" : "machine_translated",
             "value" : "Obter previsão"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Узнать прогноз"
+          }
         }
       }
     },
@@ -2173,6 +2539,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Obter temperatura"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Узнать температуру"
           }
         }
       }
@@ -2208,6 +2580,12 @@
             "state" : "machine_translated",
             "value" : "Obter a temperatura atual."
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Узнать текущую температуру."
+          }
         }
       }
     },
@@ -2241,6 +2619,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Obter as condições meteorológicas atuais."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Узнать текущие погодные условия."
           }
         }
       }
@@ -2276,6 +2660,12 @@
             "state" : "machine_translated",
             "value" : "Obter a previsão meteorológica de hoje."
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Узнать прогноз погоды на сегодня."
+          }
         }
       }
     },
@@ -2309,6 +2699,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "A obter a sua localização…"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Определение местоположения…"
           }
         }
       }
@@ -2344,6 +2740,12 @@
             "state" : "machine_translated",
             "value" : "Boa"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Хорошее"
+          }
         }
       }
     },
@@ -2377,6 +2779,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Permitir acesso à localização"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Разрешить доступ к геопозиции"
           }
         }
       }
@@ -2412,6 +2820,12 @@
             "state" : "machine_translated",
             "value" : "Gramíneas"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Злаки"
+          }
         }
       }
     },
@@ -2445,6 +2859,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pólen de gramíneas"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пыльца злаков"
           }
         }
       }
@@ -2480,6 +2900,12 @@
             "state" : "machine_translated",
             "value" : "Perigosa"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Опасное"
+          }
         }
       }
     },
@@ -2513,6 +2939,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Chuva forte"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Сильный дождь"
           }
         }
       }
@@ -2548,6 +2980,12 @@
             "state" : "machine_translated",
             "value" : "Aguaceiros fortes"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Сильные ливни"
+          }
         }
       }
     },
@@ -2581,6 +3019,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Neve forte"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Сильный снег"
           }
         }
       }
@@ -2616,6 +3060,12 @@
             "state" : "machine_translated",
             "value" : "Os cartões ocultos não são apresentados, mesmo quando há dados disponíveis. Os cartões continuam a ocultar-se automaticamente quando não são relevantes."
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Скрытые карточки не отображаются, даже если данные доступны. Карточки также скрываются автоматически, когда они неактуальны."
+          }
         }
       }
     },
@@ -2649,6 +3099,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Elevado"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Высокий"
           }
         }
       }
@@ -2684,6 +3140,12 @@
             "state" : "machine_translated",
             "value" : "Por hora:"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Почасовой:"
+          }
         }
       }
     },
@@ -2717,6 +3179,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Humidade"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Влажность"
           }
         }
       }
@@ -2752,6 +3220,12 @@
             "state" : "machine_translated",
             "value" : "Ícone e sensação térmica"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Значок и ощущаемая температура"
+          }
         }
       }
     },
@@ -2785,6 +3259,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ícone e temperatura"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Значок и температура"
           }
         }
       }
@@ -2820,6 +3300,12 @@
             "state" : "machine_translated",
             "value" : "Apenas ícone"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Только значок"
+          }
         }
       }
     },
@@ -2853,6 +3339,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ícone, temperatura e estado"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Значок, температура и состояние"
           }
         }
       }
@@ -2888,6 +3380,12 @@
             "state" : "machine_translated",
             "value" : "Índice"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Индекс"
+          }
         }
       }
     },
@@ -2921,6 +3419,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Intensidade"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Интенсивность"
           }
         }
       }
@@ -2962,6 +3466,12 @@
             "state" : "machine_translated",
             "value" : "Estão %1$@ em %2$@."
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Сейчас %1$@ в %2$@."
+          }
         }
       }
     },
@@ -2995,6 +3505,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Abrir ao iniciar sessão"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Запускать при входе"
           }
         }
       }
@@ -3030,6 +3546,12 @@
             "state" : "machine_translated",
             "value" : "A localizar…"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Определение…"
+          }
         }
       }
     },
@@ -3063,6 +3585,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Localização"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Местоположение"
           }
         }
       }
@@ -3098,6 +3626,12 @@
             "state" : "machine_translated",
             "value" : "Acesso à localização negado"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Доступ к геопозиции запрещён"
+          }
         }
       }
     },
@@ -3131,6 +3665,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Acesso à localização negado. Ative em Definições do Sistema > Privacidade e Segurança > Serviços de Localização."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Доступ к геопозиции запрещён. Включите его в разделе «Настройки системы > Конфиденциальность и безопасность > Службы геолокации»."
           }
         }
       }
@@ -3166,6 +3706,12 @@
             "state" : "machine_translated",
             "value" : "Localização não disponível."
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Местоположение недоступно."
+          }
         }
       }
     },
@@ -3199,6 +3745,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Localização: %@"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Местоположение: %@"
           }
         }
       }
@@ -3234,6 +3786,12 @@
             "state" : "machine_translated",
             "value" : "Baixo"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Низкий"
+          }
         }
       }
     },
@@ -3267,6 +3825,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Maioritariamente limpo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Преимущественно ясно"
           }
         }
       }
@@ -3302,6 +3866,12 @@
             "state" : "machine_translated",
             "value" : "Apresentação na barra de menus"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Отображение в строке меню"
+          }
         }
       }
     },
@@ -3335,6 +3905,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ligeiro"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Незначительный"
           }
         }
       }
@@ -3370,6 +3946,12 @@
             "state" : "machine_translated",
             "value" : "Moderado"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Умеренный"
+          }
         }
       }
     },
@@ -3403,6 +3985,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Artemísia"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Полынь"
           }
         }
       }
@@ -3438,6 +4026,12 @@
             "state" : "machine_translated",
             "value" : "Pólen de artemísia"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пыльца полыни"
+          }
         }
       }
     },
@@ -3471,6 +4065,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "N"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "С"
           }
         }
       }
@@ -3506,6 +4106,12 @@
             "state" : "machine_translated",
             "value" : "NE"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "СВ"
+          }
         }
       }
     },
@@ -3539,6 +4145,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Erro de rede: %@"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ошибка сети: %@"
           }
         }
       }
@@ -3574,6 +4186,12 @@
             "state" : "machine_translated",
             "value" : "Sem precipitação prevista"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Осадков не ожидается"
+          }
         }
       }
     },
@@ -3607,6 +4225,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Não está prevista chuva nas próximas horas."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "В ближайшие часы дождь не ожидается."
           }
         }
       }
@@ -3642,6 +4266,12 @@
             "state" : "machine_translated",
             "value" : "Nenhum resultado"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ничего не найдено"
+          }
         }
       }
     },
@@ -3675,6 +4305,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Não há dados meteorológicos disponíveis. Abra primeiro o Cirrus."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Нет данных о погоде. Сначала откройте Cirrus."
           }
         }
       }
@@ -3710,6 +4346,12 @@
             "state" : "machine_translated",
             "value" : "Notificações"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Уведомления"
+          }
         }
       }
     },
@@ -3743,6 +4385,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Agora"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Сейчас"
           }
         }
       }
@@ -3778,6 +4426,12 @@
             "state" : "machine_translated",
             "value" : "NO"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "СЗ"
+          }
         }
       }
     },
@@ -3811,6 +4465,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Oliveira"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Олива"
           }
         }
       }
@@ -3846,6 +4506,12 @@
             "state" : "machine_translated",
             "value" : "Pólen de oliveira"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пыльца оливы"
+          }
         }
       }
     },
@@ -3876,6 +4542,12 @@
           }
         },
         "pt" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo"
+          }
+        },
+        "ru" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Open-Meteo"
@@ -3914,6 +4586,12 @@
             "state" : "machine_translated",
             "value" : "A Open-Meteo fornece dados meteorológicos gratuitos sem necessidade de chave de API. Os dados provêm de serviços meteorológicos nacionais."
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo предоставляет бесплатные данные о погоде без необходимости в ключе API. Данные поступают из национальных метеорологических служб."
+          }
         }
       }
     },
@@ -3947,6 +4625,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ozono"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Озон"
           }
         }
       }
@@ -3982,6 +4666,12 @@
             "state" : "machine_translated",
             "value" : "Parcialmente nublado"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Переменная облачность"
+          }
         }
       }
     },
@@ -4016,6 +4706,12 @@
             "state" : "machine_translated",
             "value" : "Localização fixada"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Закреплённое местоположение"
+          }
         }
       }
     },
@@ -4046,6 +4742,12 @@
           }
         },
         "pt" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM2.5"
+          }
+        },
+        "ru" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "PM2.5"
@@ -4084,6 +4786,12 @@
             "state" : "machine_translated",
             "value" : "PM10"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM10"
+          }
         }
       }
     },
@@ -4117,6 +4825,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pólen"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пыльца"
           }
         }
       }
@@ -4152,6 +4866,12 @@
             "state" : "machine_translated",
             "value" : "Alerta de pólen"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Предупреждение о пыльце"
+          }
         }
       }
     },
@@ -4185,6 +4905,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Fraca"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Плохое"
           }
         }
       }
@@ -4220,6 +4946,12 @@
             "state" : "machine_translated",
             "value" : "Precipitação na próxima hora (mm/h)"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Осадки в течение часа (мм/ч)"
+          }
         }
       }
     },
@@ -4253,6 +4985,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pressão"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Давление"
           }
         }
       }
@@ -4288,6 +5026,12 @@
             "state" : "machine_translated",
             "value" : "Fornecedor"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Источник"
+          }
         }
       }
     },
@@ -4321,6 +5065,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Encerrar o Cirrus"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Завершить Cirrus"
           }
         }
       }
@@ -4356,6 +5106,12 @@
             "state" : "machine_translated",
             "value" : "Ambrósia"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Амброзия"
+          }
         }
       }
     },
@@ -4389,6 +5145,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pólen de ambrósia"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пыльца амброзии"
           }
         }
       }
@@ -4424,6 +5186,12 @@
             "state" : "machine_translated",
             "value" : "chuva"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "дождь"
+          }
         }
       }
     },
@@ -4457,6 +5225,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Chuva"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Дождь"
           }
         }
       }
@@ -4492,6 +5266,12 @@
             "state" : "machine_translated",
             "value" : "Chuva prevista"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ожидается дождь"
+          }
         }
       }
     },
@@ -4525,6 +5305,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Chuva prevista por volta das %@"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Дождь ожидается около %@"
           }
         }
       }
@@ -4560,6 +5346,12 @@
             "state" : "machine_translated",
             "value" : "Está prevista chuva por volta das %@."
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ожидается дождь около %@."
+          }
         }
       }
     },
@@ -4593,6 +5385,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Intervalo de atualização"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Интервал обновления"
           }
         }
       }
@@ -4628,6 +5426,12 @@
             "state" : "machine_translated",
             "value" : "Atualizar meteorologia"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Обновить погоду"
+          }
         }
       }
     },
@@ -4661,6 +5465,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Remover"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Удалить"
           }
         }
       }
@@ -4696,6 +5506,12 @@
             "state" : "machine_translated",
             "value" : "Remover %@ dos favoritos"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Удалить %@ из избранного"
+          }
         }
       }
     },
@@ -4729,6 +5545,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Remover dos favoritos"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Удалить из избранного"
           }
         }
       }
@@ -4764,6 +5586,12 @@
             "state" : "machine_translated",
             "value" : "Tentar novamente"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Повторить"
+          }
         }
       }
     },
@@ -4797,6 +5625,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "S"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ю"
           }
         }
       }
@@ -4832,6 +5666,12 @@
             "state" : "machine_translated",
             "value" : "SE"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ЮВ"
+          }
         }
       }
     },
@@ -4865,6 +5705,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Procurar cidade…"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Поиск города…"
           }
         }
       }
@@ -4900,6 +5746,12 @@
             "state" : "machine_translated",
             "value" : "Procurar localização"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Поиск местоположения"
+          }
         }
       }
     },
@@ -4933,6 +5785,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Definições…"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Настройки…"
           }
         }
       }
@@ -4968,6 +5826,12 @@
             "state" : "machine_translated",
             "value" : "Grave"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Серьёзный"
+          }
         }
       }
     },
@@ -5001,6 +5865,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Mostrar qualidade do ar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Показывать качество воздуха"
           }
         }
       }
@@ -5036,6 +5906,12 @@
             "state" : "machine_translated",
             "value" : "Aguaceiros"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ливни"
+          }
         }
       }
     },
@@ -5069,6 +5945,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Chuva com neve"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Мокрый снег"
           }
         }
       }
@@ -5104,6 +5986,12 @@
             "state" : "machine_translated",
             "value" : "neve"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "снег"
+          }
         }
       }
     },
@@ -5137,6 +6025,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Neve"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Снег"
           }
         }
       }
@@ -5172,6 +6066,12 @@
             "state" : "machine_translated",
             "value" : "Espessura da neve"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Высота снега"
+          }
         }
       }
     },
@@ -5205,6 +6105,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Aguaceiros de neve"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Снегопад"
           }
         }
       }
@@ -5240,6 +6146,12 @@
             "state" : "machine_translated",
             "value" : "Nascer do sol"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Восход"
+          }
         }
       }
     },
@@ -5273,6 +6185,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pôr do sol"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Закат"
           }
         }
       }
@@ -5308,6 +6226,12 @@
             "state" : "machine_translated",
             "value" : "SO"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ЮЗ"
+          }
         }
       }
     },
@@ -5341,6 +6265,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Temperatura"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Температура"
           }
         }
       }
@@ -5472,6 +6402,42 @@
               }
             }
           }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Вероятность дождя около %2$@ составляет %1$lld%%."
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Вероятность дождя около %2$@ составляет %1$lld%%."
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Вероятность дождя около %2$@ составляет %1$lld%%."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Вероятность дождя около %2$@ составляет %1$lld%%."
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Вероятность дождя около %2$@ составляет %1$lld%%."
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -5505,6 +6471,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Trovoada"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Гроза"
           }
         }
       }
@@ -5540,6 +6512,12 @@
             "state" : "machine_translated",
             "value" : "Trovoada com granizo"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Гроза с градом"
+          }
         }
       }
     },
@@ -5573,6 +6551,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Hora"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Время"
           }
         }
       }
@@ -5608,6 +6592,12 @@
             "state" : "machine_translated",
             "value" : "Hoje"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Сегодня"
+          }
         }
       }
     },
@@ -5641,6 +6631,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Demasiados pedidos. Aguarde um momento."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Слишком много запросов. Подождите немного."
           }
         }
       }
@@ -5676,6 +6672,12 @@
             "state" : "machine_translated",
             "value" : "Até %@"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "До %@"
+          }
         }
       }
     },
@@ -5709,6 +6711,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Usar localização atual"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Использовать текущее местоположение"
           }
         }
       }
@@ -5744,6 +6752,12 @@
             "state" : "machine_translated",
             "value" : "Índice UV"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "УФ-индекс"
+          }
         }
       }
     },
@@ -5777,6 +6791,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Valor"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Значение"
           }
         }
       }
@@ -5812,6 +6832,12 @@
             "state" : "machine_translated",
             "value" : "Muito elevado"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Очень высокий"
+          }
         }
       }
     },
@@ -5845,6 +6871,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Muito fraca"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Очень плохое"
           }
         }
       }
@@ -5880,6 +6912,12 @@
             "state" : "machine_translated",
             "value" : "Visibilidade"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Видимость"
+          }
         }
       }
     },
@@ -5913,6 +6951,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "O"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "З"
           }
         }
       }
@@ -5948,6 +6992,12 @@
             "state" : "machine_translated",
             "value" : "Meteorologia"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Погода"
+          }
         }
       }
     },
@@ -5981,6 +7031,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Fornecedor meteorológico"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Источник погоды"
           }
         }
       }
@@ -6016,6 +7072,12 @@
             "state" : "machine_translated",
             "value" : "Vai chover?"
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Будет ли дождь"
+          }
         }
       }
     },
@@ -6049,6 +7111,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Vento"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ветер"
           }
         }
       }
@@ -6084,6 +7152,12 @@
             "state" : "machine_translated",
             "value" : "Sim, está a chover agora."
           }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Да, сейчас идёт дождь."
+          }
         }
       }
     },
@@ -6117,6 +7191,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Escreve breves resumos meteorológicos para uma aplicação da barra de menus. Escreve em português de Portugal. Não menciones o nome do local. Descreve as condições de forma natural, como «Nublado, com abertas por volta das 15:00» ou «Chuva durante a manhã, a parar à tarde». Concentra-te no que muda e quando. Uma só frase. Sem emoji. Sem percentagens. Menciona o pólen ou a qualidade do ar apenas se forem maus."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Вы пишете краткие сводки погоды для приложения в строке меню. Пишите на русском языке. Не упоминайте название местоположения. Описывайте условия естественно, например «Облачно, прояснение около 15:00» или «Дождь в первой половине дня, прекратится к вечеру». Сосредоточьтесь на том, что меняется и когда. Одно предложение. Без эмодзи. Без процентов. Упоминайте пыльцу или качество воздуха только при плохих показателях."
           }
         }
       }

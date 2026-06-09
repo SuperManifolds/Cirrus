@@ -63,6 +63,16 @@
               "O tempo de hoje no ${applicationName}"
             ]
           }
+        },
+        "ru" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Какой прогноз погоды в ${applicationName}",
+              "Погода на сегодня в ${applicationName}",
+              "Прогноз погоды в ${applicationName}"
+            ]
+          }
         }
       }
     },
@@ -126,6 +136,16 @@
               "Qual é a temperatura no ${applicationName}",
               "Está calor no ${applicationName}",
               "Está frio no ${applicationName}"
+            ]
+          }
+        },
+        "ru" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Какая температура в ${applicationName}",
+              "Насколько жарко в ${applicationName}",
+              "Насколько холодно в ${applicationName}"
             ]
           }
         }
@@ -193,6 +213,16 @@
               "Que tempo faz no ${applicationName}"
             ]
           }
+        },
+        "ru" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Какая погода в ${applicationName}",
+              "Текущая погода в ${applicationName}",
+              "Как погода в ${applicationName}"
+            ]
+          }
         }
       }
     },
@@ -256,6 +286,16 @@
               "Vai chover no ${applicationName}",
               "Vai chover hoje no ${applicationName}",
               "Preciso de guarda-chuva no ${applicationName}"
+            ]
+          }
+        },
+        "ru" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Будет ли дождь в ${applicationName}",
+              "Пойдёт ли дождь в ${applicationName}",
+              "Нужен ли зонт в ${applicationName}"
             ]
           }
         }
