@@ -4,6 +4,16 @@
     "What's the forecast in ${applicationName}" : {
       "extractionState" : "extracted_with_value",
       "localizations" : {
+        "de" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Wie ist die Wettervorhersage in ${applicationName}",
+              "Wetter heute in ${applicationName}",
+              "Wettervorhersage in ${applicationName}"
+            ]
+          }
+        },
         "en" : {
           "stringSet" : {
             "state" : "new",
@@ -13,12 +23,32 @@
               "Weather forecast ${applicationName}"
             ]
           }
+        },
+        "es" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Cuál es la previsión en ${applicationName}",
+              "El tiempo de hoy en ${applicationName}",
+              "Previsión meteorológica en ${applicationName}"
+            ]
+          }
         }
       }
     },
     "What's the temperature in ${applicationName}" : {
       "extractionState" : "extracted_with_value",
       "localizations" : {
+        "de" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Wie ist die Temperatur in ${applicationName}",
+              "Wie warm ist es in ${applicationName}",
+              "Wie kalt ist es in ${applicationName}"
+            ]
+          }
+        },
         "en" : {
           "stringSet" : {
             "state" : "new",
@@ -28,12 +58,32 @@
               "How cold is it ${applicationName}"
             ]
           }
+        },
+        "es" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Qué temperatura hace en ${applicationName}",
+              "Cuánto calor hace en ${applicationName}",
+              "Cuánto frío hace en ${applicationName}"
+            ]
+          }
         }
       }
     },
     "What's the weather in ${applicationName}" : {
       "extractionState" : "extracted_with_value",
       "localizations" : {
+        "de" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Wie ist das Wetter in ${applicationName}",
+              "Aktuelles Wetter in ${applicationName}",
+              "Wie ist das Wetter gerade in ${applicationName}"
+            ]
+          }
+        },
         "en" : {
           "stringSet" : {
             "state" : "new",
@@ -43,12 +93,32 @@
               "How's the weather ${applicationName}"
             ]
           }
+        },
+        "es" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Qué tiempo hace en ${applicationName}",
+              "Tiempo actual en ${applicationName}",
+              "Cómo está el tiempo en ${applicationName}"
+            ]
+          }
         }
       }
     },
     "Will it rain ${applicationName}" : {
       "extractionState" : "extracted_with_value",
       "localizations" : {
+        "de" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Wird es regnen in ${applicationName}",
+              "Regnet es heute in ${applicationName}",
+              "Brauche ich einen Regenschirm in ${applicationName}"
+            ]
+          }
+        },
         "en" : {
           "stringSet" : {
             "state" : "new",
@@ -56,6 +126,16 @@
               "Will it rain ${applicationName}",
               "Is it going to rain ${applicationName}",
               "Do I need an umbrella ${applicationName}"
+            ]
+          }
+        },
+        "es" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Va a llover en ${applicationName}",
+              "Lloverá hoy en ${applicationName}",
+              "Necesito paraguas en ${applicationName}"
             ]
           }
         }
