@@ -75,9 +75,11 @@ final class SettingsViewModel: ObservableObject {
     init() {
         let defaults = UserDefaults.standard
 
+        let systemUnit = UnitTemperature(forLocale: .current, usage: .weather)
+        let systemDefault: TemperatureUnit = systemUnit == .fahrenheit ? .fahrenheit : .celsius
         temperatureUnit = TemperatureUnit(
             rawValue: defaults.string(forKey: Keys.temperatureUnit) ?? ""
-        ) ?? .celsius
+        ) ?? systemDefault
 
         weatherProvider = WeatherProviderKind(
             rawValue: defaults.string(forKey: Keys.weatherProvider) ?? ""
