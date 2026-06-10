@@ -57,6 +57,12 @@
             "value" : ""
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -133,6 +139,12 @@
             "value" : " "
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " "
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -204,6 +216,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " · "
+          }
+        },
+        "th" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : " · "
@@ -291,6 +309,12 @@
             "value" : "%1$@ %2$@"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ %2$@"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -371,6 +395,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@ продолжится после %2$@"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ ต่อเนื่องไปจนหลัง %2$@"
           }
         },
         "tr" : {
@@ -455,6 +485,12 @@
             "value" : "%1$@ ожидается около %2$@"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "คาดว่าจะมี %1$@ ประมาณ %2$@"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -537,6 +573,12 @@
             "value" : "%1$@ примерно до %2$@"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ จนถึงประมาณ %2$@"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -614,6 +656,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@, %2$@"
+          }
+        },
+        "th" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@, %2$@"
@@ -701,6 +749,12 @@
             "value" : "%1$@, %2$@, ощущается как %3$@"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@, %2$@, รู้สึกเหมือน %3$@"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -778,6 +832,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@"
+          }
+        },
+        "th" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@: %2$@"
@@ -865,6 +925,12 @@
             "value" : "%1$@: %2$@, %3$@. Ощущается как %4$@."
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@, %3$@ รู้สึกเหมือน %4$@"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -945,6 +1011,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@: %2$@, максимум %3$@, минимум %4$@.%5$@"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@ สูงสุด %3$@ ต่ำสุด %4$@%5$@"
           }
         },
         "tr" : {
@@ -1029,6 +1101,12 @@
             "value" : "%1$@: Сейчас %2$@."
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: ขณะนี้ %2$@"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1100,6 +1178,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld%%"
+          }
+        },
+        "th" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%lld%%"
@@ -1181,6 +1265,12 @@
             "value" : "5 минут"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "5 นาที"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1255,6 +1345,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "10 минут"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "10 นาที"
           }
         },
         "tr" : {
@@ -1333,6 +1429,12 @@
             "value" : "15 минут"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "15 นาที"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1407,6 +1509,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "30 минут"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "30 นาที"
           }
         },
         "tr" : {
@@ -1485,6 +1593,12 @@
             "value" : "Добавить в избранное"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "เพิ่มไปยังรายการโปรด"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1559,6 +1673,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Сводка погоды от ИИ"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "สรุปสภาพอากาศด้วย AI"
           }
         },
         "tr" : {
@@ -1637,6 +1757,12 @@
             "value" : "Качество воздуха"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "คุณภาพอากาศ"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1711,6 +1837,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ольха"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ออลเดอร์"
           }
         },
         "tr" : {
@@ -1789,6 +1921,12 @@
             "value" : "Пыльца ольхи"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ละอองเกสรออลเดอร์"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1865,6 +2003,12 @@
             "value" : "Предупреждение"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "การแจ้งเตือน"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1936,6 +2080,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit"
+          }
+        },
+        "th" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit"
@@ -2015,6 +2165,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit требует членства в Apple Developer. Предоставляет до 500 000 вызовов API в месяц."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit ต้องมีสมาชิกภาพ Apple Developer ให้บริการการเรียก API ได้สูงสุด 500,000 ครั้งต่อเดือน"
           }
         },
         "tr" : {
@@ -2101,6 +2257,12 @@
             "value" : "Умеренное"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ปานกลาง"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2175,6 +2337,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Берёза"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "เบิร์ช"
           }
         },
         "tr" : {
@@ -2253,6 +2421,12 @@
             "value" : "Пыльца берёзы"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ละอองเกสรเบิร์ช"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2327,6 +2501,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Карточки"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "การ์ด"
           }
         },
         "tr" : {
@@ -2405,6 +2585,12 @@
             "value" : "Цельсий (°C)"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "เซลเซียส (°C)"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2479,6 +2665,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Проверить наличие обновлений…"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ตรวจหาอัปเดต…"
           }
         },
         "tr" : {
@@ -2557,6 +2749,12 @@
             "value" : "Проверить, ожидается ли дождь."
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ตรวจสอบว่ามีฝนคาดการณ์หรือไม่"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2628,6 +2826,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
+        "th" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus"
@@ -2709,6 +2913,12 @@
             "value" : "Cirrus не запущен."
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus ไม่ได้ทำงานอยู่"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2783,6 +2993,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus Погода"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus สภาพอากาศ"
           }
         },
         "tr" : {
@@ -2861,6 +3077,12 @@
             "value" : "Название города…"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ชื่อเมือง…"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2935,6 +3157,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ясно"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "แจ่มใส"
           }
         },
         "tr" : {
@@ -3013,6 +3241,12 @@
             "value" : "Облачность"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ปริมาณเมฆ"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3087,6 +3321,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Облачно"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "มีเมฆมาก"
           }
         },
         "tr" : {
@@ -3165,6 +3405,12 @@
             "value" : "Цветной значок в строке меню"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ไอคอนแถบเมนูแบบสี"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3239,6 +3485,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Текущее местоположение"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ตำแหน่งปัจจุบัน"
           }
         },
         "tr" : {
@@ -3317,6 +3569,12 @@
             "value" : "Текущая погода"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "สภาพอากาศปัจจุบัน"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3391,6 +3649,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Точка росы"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "จุดน้ำค้าง"
           }
         },
         "tr" : {
@@ -3469,6 +3733,12 @@
             "value" : "Дважды коснитесь, чтобы развернуть или свернуть"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "แตะสองครั้งเพื่อขยายหรือย่อ"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3543,6 +3813,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Дважды коснитесь, чтобы найти местоположение"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "แตะสองครั้งเพื่อค้นหาตำแหน่ง"
           }
         },
         "tr" : {
@@ -3621,6 +3897,12 @@
             "value" : "Морось"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ฝนปรอย"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3695,6 +3977,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "В"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "E"
           }
         },
         "tr" : {
@@ -3773,6 +4061,12 @@
             "value" : "Включите его в Настройках системы или найдите город выше."
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "เปิดใช้งานในการตั้งค่าระบบ หรือค้นหาเมืองด้านบน"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3847,6 +4141,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Экстремальный"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "รุนแรง"
           }
         },
         "tr" : {
@@ -3925,6 +4225,12 @@
             "value" : "Фаренгейт (°F)"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ฟาเรนไฮต์ (°F)"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3999,6 +4305,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Не удалось обработать данные о погоде."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ไม่สามารถแยกวิเคราะห์ข้อมูลสภาพอากาศได้"
           }
         },
         "tr" : {
@@ -4077,6 +4389,12 @@
             "value" : "Удовлетворительное"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "พอใช้"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4151,6 +4469,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ощущается как %@"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "รู้สึกเหมือน %@"
           }
         },
         "tr" : {
@@ -4229,6 +4553,12 @@
             "value" : "Туман"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "มีหมอก"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4303,6 +4633,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Прогноз"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "พยากรณ์"
           }
         },
         "tr" : {
@@ -4381,6 +4717,12 @@
             "value" : "Ледяная морось"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ฝนปรอยเยือกแข็ง"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4455,6 +4797,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ледяной дождь"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ฝนเยือกแข็ง"
           }
         },
         "tr" : {
@@ -4533,6 +4881,12 @@
             "value" : "Основные"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ทั่วไป"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4607,6 +4961,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Узнать текущую погоду"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "รับสภาพอากาศปัจจุบัน"
           }
         },
         "tr" : {
@@ -4685,6 +5045,12 @@
             "value" : "Узнать прогноз"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "รับพยากรณ์"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4759,6 +5125,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Узнать температуру"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "รับอุณหภูมิ"
           }
         },
         "tr" : {
@@ -4837,6 +5209,12 @@
             "value" : "Узнать текущую температуру."
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "รับอุณหภูมิปัจจุบัน"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4911,6 +5289,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Узнать текущие погодные условия."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "รับสภาพอากาศปัจจุบัน"
           }
         },
         "tr" : {
@@ -4989,6 +5373,12 @@
             "value" : "Узнать прогноз погоды на сегодня."
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "รับพยากรณ์อากาศวันนี้"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5063,6 +5453,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Определение местоположения…"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "กำลังรับตำแหน่งของคุณ…"
           }
         },
         "tr" : {
@@ -5141,6 +5537,12 @@
             "value" : "Хорошее"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ดี"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5215,6 +5617,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Разрешить доступ к геопозиции"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "อนุญาตการเข้าถึงตำแหน่ง"
           }
         },
         "tr" : {
@@ -5293,6 +5701,12 @@
             "value" : "Злаки"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "หญ้า"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5367,6 +5781,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Пыльца злаков"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ละอองเกสรหญ้า"
           }
         },
         "tr" : {
@@ -5445,6 +5865,12 @@
             "value" : "Опасное"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "อันตราย"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5519,6 +5945,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Сильный дождь"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ฝนตกหนัก"
           }
         },
         "tr" : {
@@ -5597,6 +6029,12 @@
             "value" : "Сильные ливни"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ฝนซู่หนัก"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5671,6 +6109,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Сильный снег"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "หิมะตกหนัก"
           }
         },
         "tr" : {
@@ -5749,6 +6193,12 @@
             "value" : "Скрытые карточки не отображаются, даже если данные доступны. Карточки также скрываются автоматически, когда они неактуальны."
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "การ์ดที่ซ่อนไว้จะไม่แสดงแม้ว่าจะมีข้อมูลก็ตาม การ์ดยังคงซ่อนโดยอัตโนมัติเมื่อไม่เกี่ยวข้อง"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5823,6 +6273,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Высокий"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "สูง"
           }
         },
         "tr" : {
@@ -5901,6 +6357,12 @@
             "value" : "Почасовой:"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "รายชั่วโมง:"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5975,6 +6437,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Влажность"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ความชื้น"
           }
         },
         "tr" : {
@@ -6053,6 +6521,12 @@
             "value" : "Значок и ощущаемая температура"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ไอคอนและอุณหภูมิที่รู้สึกได้"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6127,6 +6601,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Значок и температура"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ไอคอนและอุณหภูมิ"
           }
         },
         "tr" : {
@@ -6205,6 +6685,12 @@
             "value" : "Только значок"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ไอคอนเท่านั้น"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6279,6 +6765,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Значок, температура и состояние"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ไอคอน อุณหภูมิ และสภาพอากาศ"
           }
         },
         "tr" : {
@@ -6357,6 +6849,12 @@
             "value" : "Индекс"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ดัชนี"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6431,6 +6929,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Интенсивность"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ความเข้ม"
           }
         },
         "tr" : {
@@ -6515,6 +7019,12 @@
             "value" : "Сейчас %1$@ в %2$@."
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ที่ %2$@ อากาศ %1$@"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6589,6 +7099,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Запускать при входе"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "เปิดเมื่อเข้าสู่ระบบ"
           }
         },
         "tr" : {
@@ -6667,6 +7183,12 @@
             "value" : "Определение…"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "กำลังระบุตำแหน่ง…"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6741,6 +7263,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Местоположение"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ตำแหน่ง"
           }
         },
         "tr" : {
@@ -6819,6 +7347,12 @@
             "value" : "Доступ к геопозиции запрещён"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "การเข้าถึงตำแหน่งถูกปฏิเสธ"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6893,6 +7427,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Доступ к геопозиции запрещён. Включите его в разделе «Настройки системы > Конфиденциальность и безопасность > Службы геолокации»."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "การเข้าถึงตำแหน่งถูกปฏิเสธ เปิดใช้งานในการตั้งค่าระบบ > ความเป็นส่วนตัวและความปลอดภัย > บริการหาตำแหน่งที่ตั้ง"
           }
         },
         "tr" : {
@@ -6971,6 +7511,12 @@
             "value" : "Местоположение недоступно."
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ไม่มีตำแหน่งที่ใช้ได้"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7045,6 +7591,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Местоположение: %@"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ตำแหน่ง: %@"
           }
         },
         "tr" : {
@@ -7123,6 +7675,12 @@
             "value" : "Низкий"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ต่ำ"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7197,6 +7755,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Преимущественно ясно"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "แจ่มใสเป็นส่วนใหญ่"
           }
         },
         "tr" : {
@@ -7275,6 +7839,12 @@
             "value" : "Отображение в строке меню"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "การแสดงผลบนแถบเมนู"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7349,6 +7919,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Незначительный"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "เล็กน้อย"
           }
         },
         "tr" : {
@@ -7427,6 +8003,12 @@
             "value" : "Умеренный"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ปานกลาง"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7501,6 +8083,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Полынь"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "มักเวิร์ต"
           }
         },
         "tr" : {
@@ -7579,6 +8167,12 @@
             "value" : "Пыльца полыни"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ละอองเกสรมักเวิร์ต"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7653,6 +8247,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "С"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "N"
           }
         },
         "tr" : {
@@ -7731,6 +8331,12 @@
             "value" : "СВ"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "NE"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7805,6 +8411,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ошибка сети: %@"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ข้อผิดพลาดเครือข่าย: %@"
           }
         },
         "tr" : {
@@ -7883,6 +8495,12 @@
             "value" : "Осадков не ожидается"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ไม่คาดว่าจะมีฝน"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7957,6 +8575,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "В ближайшие часы дождь не ожидается."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ไม่คาดว่าจะมีฝนในชั่วโมงต่อๆ ไป"
           }
         },
         "tr" : {
@@ -8035,6 +8659,12 @@
             "value" : "Ничего не найдено"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ไม่พบผลลัพธ์"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8109,6 +8739,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Нет данных о погоде. Сначала откройте Cirrus."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ไม่มีข้อมูลสภาพอากาศ เปิด Cirrus ก่อน"
           }
         },
         "tr" : {
@@ -8187,6 +8823,12 @@
             "value" : "Уведомления"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "การแจ้งเตือน"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8261,6 +8903,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Сейчас"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ตอนนี้"
           }
         },
         "tr" : {
@@ -8339,6 +8987,12 @@
             "value" : "СЗ"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "NW"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8413,6 +9067,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Олива"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "มะกอก"
           }
         },
         "tr" : {
@@ -8491,6 +9151,12 @@
             "value" : "Пыльца оливы"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ละอองเกสรมะกอก"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8562,6 +9228,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo"
+          }
+        },
+        "th" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Open-Meteo"
@@ -8643,6 +9315,12 @@
             "value" : "Open-Meteo предоставляет бесплатные данные о погоде без необходимости в ключе API. Данные поступают из национальных метеорологических служб."
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo ให้บริการข้อมูลสภาพอากาศฟรีโดยไม่ต้องใช้คีย์ API ข้อมูลมาจากบริการอุตุนิยมวิทยาแห่งชาติ"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8717,6 +9395,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Озон"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "โอโซน"
           }
         },
         "tr" : {
@@ -8795,6 +9479,12 @@
             "value" : "Переменная облачность"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "มีเมฆบางส่วน"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8871,6 +9561,12 @@
             "value" : "Закреплённое местоположение"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ตำแหน่งที่ปักหมุด"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8942,6 +9638,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM2.5"
+          }
+        },
+        "th" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "PM2.5"
@@ -9023,6 +9725,12 @@
             "value" : "PM10"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM10"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9097,6 +9805,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Пыльца"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ละอองเกสร"
           }
         },
         "tr" : {
@@ -9175,6 +9889,12 @@
             "value" : "Предупреждение о пыльце"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "การแจ้งเตือนละอองเกสร"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9249,6 +9969,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Плохое"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "แย่"
           }
         },
         "tr" : {
@@ -9327,6 +10053,12 @@
             "value" : "Осадки в течение часа (мм/ч)"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ปริมาณฝนในชั่วโมงถัดไป (มม./ชม.)"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9401,6 +10133,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Давление"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ความกดอากาศ"
           }
         },
         "tr" : {
@@ -9479,6 +10217,12 @@
             "value" : "Источник"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ผู้ให้บริการ"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9553,6 +10297,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Завершить Cirrus"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ออกจาก Cirrus"
           }
         },
         "tr" : {
@@ -9631,6 +10381,12 @@
             "value" : "Амброзия"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "แร็กวีด"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9705,6 +10461,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Пыльца амброзии"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ละอองเกสรแร็กวีด"
           }
         },
         "tr" : {
@@ -9783,6 +10545,12 @@
             "value" : "дождь"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ฝน"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9857,6 +10625,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Дождь"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ฝน"
           }
         },
         "tr" : {
@@ -9935,6 +10709,12 @@
             "value" : "Ожидается дождь"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "คาดว่าจะมีฝน"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10009,6 +10789,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Дождь ожидается около %@"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "คาดว่าจะมีฝนประมาณ %@"
           }
         },
         "tr" : {
@@ -10087,6 +10873,12 @@
             "value" : "Ожидается дождь около %@."
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "คาดว่าจะมีฝนประมาณ %@"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10161,6 +10953,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Интервал обновления"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ช่วงเวลารีเฟรช"
           }
         },
         "tr" : {
@@ -10239,6 +11037,12 @@
             "value" : "Обновить погоду"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "รีเฟรชสภาพอากาศ"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10313,6 +11117,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Удалить"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "นำออก"
           }
         },
         "tr" : {
@@ -10391,6 +11201,12 @@
             "value" : "Удалить %@ из избранного"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "นำ %@ ออกจากรายการโปรด"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10465,6 +11281,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Удалить из избранного"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "นำออกจากรายการโปรด"
           }
         },
         "tr" : {
@@ -10543,6 +11365,12 @@
             "value" : "Повторить"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ลองใหม่"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10617,6 +11445,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ю"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "S"
           }
         },
         "tr" : {
@@ -10695,6 +11529,12 @@
             "value" : "ЮВ"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "SE"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10769,6 +11609,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Поиск города…"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ค้นหาเมือง…"
           }
         },
         "tr" : {
@@ -10847,6 +11693,12 @@
             "value" : "Поиск местоположения"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ค้นหาตำแหน่ง"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10921,6 +11773,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Настройки…"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "การตั้งค่า…"
           }
         },
         "tr" : {
@@ -10999,6 +11857,12 @@
             "value" : "Серьёзный"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "รุนแรง"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11073,6 +11937,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Показывать качество воздуха"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "แสดงคุณภาพอากาศ"
           }
         },
         "tr" : {
@@ -11151,6 +12021,12 @@
             "value" : "Ливни"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ฝนซู่"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11225,6 +12101,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Мокрый снег"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ฝนปนหิมะ"
           }
         },
         "tr" : {
@@ -11303,6 +12185,12 @@
             "value" : "снег"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "หิมะ"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11377,6 +12265,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Снег"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "หิมะ"
           }
         },
         "tr" : {
@@ -11455,6 +12349,12 @@
             "value" : "Высота снега"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ความลึกของหิมะ"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11529,6 +12429,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Снегопад"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "หิมะตกเป็นช่วง"
           }
         },
         "tr" : {
@@ -11607,6 +12513,12 @@
             "value" : "Восход"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "พระอาทิตย์ขึ้น"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11681,6 +12593,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Закат"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "พระอาทิตย์ตก"
           }
         },
         "tr" : {
@@ -11759,6 +12677,12 @@
             "value" : "ЮЗ"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "SW"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11833,6 +12757,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Температура"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "อุณหภูมิ"
           }
         },
         "tr" : {
@@ -12091,6 +13021,24 @@
             }
           }
         },
+        "th" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "มีโอกาสฝนตก %1$lld%% ประมาณ %2$@"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "มีโอกาสฝนตก %1$lld%% ประมาณ %2$@"
+                }
+              }
+            }
+          }
+        },
         "tr" : {
           "variations" : {
             "plural" : {
@@ -12209,6 +13157,12 @@
             "value" : "Гроза"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "พายุฝนฟ้าคะนอง"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12283,6 +13237,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Гроза с градом"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "พายุฝนฟ้าคะนองพร้อมลูกเห็บ"
           }
         },
         "tr" : {
@@ -12361,6 +13321,12 @@
             "value" : "Время"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "เวลา"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12435,6 +13401,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Сегодня"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "วันนี้"
           }
         },
         "tr" : {
@@ -12513,6 +13485,12 @@
             "value" : "Слишком много запросов. Подождите немного."
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "คำขอมากเกินไป โปรดรอสักครู่"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12587,6 +13565,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "До %@"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "จนถึง %@"
           }
         },
         "tr" : {
@@ -12665,6 +13649,12 @@
             "value" : "Использовать текущее местоположение"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ใช้ตำแหน่งปัจจุบัน"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12739,6 +13729,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "УФ-индекс"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ดัชนี UV"
           }
         },
         "tr" : {
@@ -12817,6 +13813,12 @@
             "value" : "Значение"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ค่า"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12891,6 +13893,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Очень высокий"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "สูงมาก"
           }
         },
         "tr" : {
@@ -12969,6 +13977,12 @@
             "value" : "Очень плохое"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "แย่มาก"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13043,6 +14057,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Видимость"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ทัศนวิสัย"
           }
         },
         "tr" : {
@@ -13121,6 +14141,12 @@
             "value" : "З"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "W"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13195,6 +14221,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Погода"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "สภาพอากาศ"
           }
         },
         "tr" : {
@@ -13273,6 +14305,12 @@
             "value" : "Источник погоды"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ผู้ให้บริการสภาพอากาศ"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13347,6 +14385,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Будет ли дождь"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ฝนจะตกไหม"
           }
         },
         "tr" : {
@@ -13425,6 +14469,12 @@
             "value" : "Ветер"
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ลม"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13501,6 +14551,12 @@
             "value" : "Да, сейчас идёт дождь."
           }
         },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ใช่ ตอนนี้ฝนกำลังตก"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13575,6 +14631,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Вы пишете краткие сводки погоды для приложения в строке меню. Пишите на русском языке. Не упоминайте название местоположения. Описывайте условия естественно, например «Облачно, прояснение около 15:00» или «Дождь в первой половине дня, прекратится к вечеру». Сосредоточьтесь на том, что меняется и когда. Одно предложение. Без эмодзи. Без процентов. Упоминайте пыльцу или качество воздуха только при плохих показателях."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "คุณเขียนสรุปสภาพอากาศแบบสั้นสำหรับแอปบนแถบเมนู เขียนเป็นภาษาไทย อย่าระบุชื่อตำแหน่งที่ตั้ง อธิบายสภาพอากาศอย่างเป็นธรรมชาติ เช่น “มีเมฆมาก เริ่มแจ่มใสประมาณ 15:00 น.” หรือ “ฝนตกตลอดเช้า แล้วหยุดในช่วงบ่าย” เน้นว่ามีอะไรเปลี่ยนแปลงและเมื่อใด หนึ่งประโยค ไม่ใช้อีโมจิ ไม่ใช้เปอร์เซ็นต์ กล่าวถึงละอองเกสรหรือคุณภาพอากาศเฉพาะเมื่ออยู่ในระดับแย่เท่านั้น"
           }
         },
         "tr" : {

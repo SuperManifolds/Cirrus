@@ -104,6 +104,16 @@
             ]
           }
         },
+        "th" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "พยากรณ์อากาศใน ${applicationName} เป็นอย่างไร",
+              "อากาศวันนี้ใน ${applicationName}",
+              "ดูพยากรณ์อากาศใน ${applicationName}"
+            ]
+          }
+        },
         "tr" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -236,6 +246,16 @@
               "Какая температура в ${applicationName}",
               "Насколько жарко в ${applicationName}",
               "Насколько холодно в ${applicationName}"
+            ]
+          }
+        },
+        "th" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "อุณหภูมิใน ${applicationName} เป็นเท่าไร",
+              "ตอนนี้ร้อนแค่ไหนใน ${applicationName}",
+              "ตอนนี้หนาวแค่ไหนใน ${applicationName}"
             ]
           }
         },
@@ -374,6 +394,16 @@
             ]
           }
         },
+        "th" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "สภาพอากาศใน ${applicationName} เป็นอย่างไร",
+              "สภาพอากาศปัจจุบันใน ${applicationName}",
+              "อากาศใน ${applicationName} เป็นยังไงบ้าง"
+            ]
+          }
+        },
         "tr" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -506,6 +536,16 @@
               "Будет ли дождь в ${applicationName}",
               "Пойдёт ли дождь в ${applicationName}",
               "Нужен ли зонт в ${applicationName}"
+            ]
+          }
+        },
+        "th" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "ฝนจะตกไหมใน ${applicationName}",
+              "วันนี้ฝนจะตกไหมใน ${applicationName}",
+              "ต้องพกร่มไหมใน ${applicationName}"
             ]
           }
         },
