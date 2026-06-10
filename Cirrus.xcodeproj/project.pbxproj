@@ -217,6 +217,7 @@
 				cs,
 				uk,
 				"zh-Hant",
+				"pt-BR",
 			);
 			mainGroup = FA36AD462FABD87E00289C7E;
 			minimizedProjectReferenceProxies = 1;
