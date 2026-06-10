@@ -53,6 +53,12 @@
             "value" : "Cirrus"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -132,6 +138,12 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
+        },
+        "nl" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : ""
@@ -231,6 +243,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus는 현재 위치의 날씨를 표시하기 위해 위치를 사용합니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus gebruikt je locatie om de lokale weersomstandigheden te tonen."
           }
         },
         "pl" : {

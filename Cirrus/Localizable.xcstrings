@@ -45,6 +45,12 @@
             "value" : ""
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -133,6 +139,12 @@
             "value" : " "
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " "
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -216,6 +228,12 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " · "
+          }
+        },
+        "nl" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : " · "
@@ -315,6 +333,12 @@
             "value" : "%1$@ %2$@"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ %2$@"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -407,6 +431,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%2$@ 이후에도 %1$@ 지속"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ houdt aan na %2$@"
           }
         },
         "pl" : {
@@ -503,6 +533,12 @@
             "value" : "%2$@경에 %1$@ 예상"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ verwacht rond %2$@"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -597,6 +633,12 @@
             "value" : "%2$@경까지 %1$@"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ tot rond %2$@"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -686,6 +728,12 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@, %2$@"
+          }
+        },
+        "nl" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@, %2$@"
@@ -785,6 +833,12 @@
             "value" : "%1$@, %2$@, 체감 %3$@"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@, %2$@, voelt als %3$@"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -874,6 +928,12 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@"
+          }
+        },
+        "nl" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@: %2$@"
@@ -973,6 +1033,12 @@
             "value" : "%1$@: %2$@, %3$@. 체감 %4$@."
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@, %3$@. Voelt als %4$@."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1065,6 +1131,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@: %2$@, 최고 %3$@, 최저 %4$@.%5$@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@, max. %3$@, min. %4$@.%5$@"
           }
         },
         "pl" : {
@@ -1161,6 +1233,12 @@
             "value" : "%1$@: 현재 %2$@."
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: Nu %2$@."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1244,6 +1322,12 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld%%"
+          }
+        },
+        "nl" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%lld%%"
@@ -1337,6 +1421,12 @@
             "value" : "5분"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "5 minuten"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1423,6 +1513,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "10분"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "10 minuten"
           }
         },
         "pl" : {
@@ -1513,6 +1609,12 @@
             "value" : "15분"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "15 minuten"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1599,6 +1701,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "30분"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "30 minuten"
           }
         },
         "pl" : {
@@ -1689,6 +1797,12 @@
             "value" : "즐겨찾기에 추가"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Toevoegen aan favorieten"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1775,6 +1889,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "AI 날씨 요약"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AI-weersamenvatting"
           }
         },
         "pl" : {
@@ -1865,6 +1985,12 @@
             "value" : "대기질"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Luchtkwaliteit"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1951,6 +2077,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "오리나무"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Els"
           }
         },
         "pl" : {
@@ -2041,6 +2173,12 @@
             "value" : "오리나무 꽃가루"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Elzenpollen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2129,6 +2267,12 @@
             "value" : "경보"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Waarschuwing"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2212,6 +2356,12 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit"
+          }
+        },
+        "nl" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit"
@@ -2303,6 +2453,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit는 Apple Developer 멤버십이 필요합니다. 월 최대 500,000회의 API 호출을 제공합니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit vereist een Apple Developer-lidmaatschap. Biedt maximaal 500.000 API-aanroepen per maand."
           }
         },
         "pl" : {
@@ -2401,6 +2557,12 @@
             "value" : "보통"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Matig"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2487,6 +2649,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "자작나무"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Berk"
           }
         },
         "pl" : {
@@ -2577,6 +2745,12 @@
             "value" : "자작나무 꽃가루"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Berkenpollen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2663,6 +2837,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "카드"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Kaarten"
           }
         },
         "pl" : {
@@ -2753,6 +2933,12 @@
             "value" : "섭씨(°C)"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Celsius (°C)"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2839,6 +3025,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "업데이트 확인…"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Controleer op updates…"
           }
         },
         "pl" : {
@@ -2929,6 +3121,12 @@
             "value" : "비가 예상되는지 확인합니다."
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Controleren of er regen wordt verwacht."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3012,6 +3210,12 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
+        "nl" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus"
@@ -3105,6 +3309,12 @@
             "value" : "Cirrus가 실행되고 있지 않습니다."
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus is niet actief."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3191,6 +3401,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus 날씨"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus Weer"
           }
         },
         "pl" : {
@@ -3281,6 +3497,12 @@
             "value" : "도시 이름…"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Plaatsnaam…"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3367,6 +3589,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "맑음"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Helder"
           }
         },
         "pl" : {
@@ -3457,6 +3685,12 @@
             "value" : "구름량"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bewolking"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3543,6 +3777,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "흐림"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bewolkt"
           }
         },
         "pl" : {
@@ -3633,6 +3873,12 @@
             "value" : "컬러 메뉴 막대 아이콘"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Gekleurd menubalksymbool"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3719,6 +3965,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "현재 위치"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Huidige locatie"
           }
         },
         "pl" : {
@@ -3809,6 +4061,12 @@
             "value" : "현재 날씨"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Huidig weer"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3895,6 +4153,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "이슬점"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dauwpunt"
           }
         },
         "pl" : {
@@ -3985,6 +4249,12 @@
             "value" : "두 번 탭하여 펼치기 또는 접기"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tik twee keer om uit of in te klappen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4071,6 +4341,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "두 번 탭하여 위치 검색"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tik twee keer om een locatie te zoeken"
           }
         },
         "pl" : {
@@ -4161,6 +4437,12 @@
             "value" : "이슬비"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Motregen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4247,6 +4529,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "동"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "O"
           }
         },
         "pl" : {
@@ -4337,6 +4625,12 @@
             "value" : "시스템 설정에서 활성화하거나 위에서 도시를 검색하세요."
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Inschakelen in Systeeminstellingen of zoek hierboven een stad."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4423,6 +4717,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "극심"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Extreem"
           }
         },
         "pl" : {
@@ -4513,6 +4813,12 @@
             "value" : "화씨(°F)"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fahrenheit (°F)"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4599,6 +4905,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "날씨 데이터를 분석하지 못했습니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Kan weergegevens niet verwerken."
           }
         },
         "pl" : {
@@ -4689,6 +5001,12 @@
             "value" : "양호"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Redelijk"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4775,6 +5093,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "체감 %@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Voelt als %@"
           }
         },
         "pl" : {
@@ -4865,6 +5189,12 @@
             "value" : "안개"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mistig"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4951,6 +5281,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "예보"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Verwachting"
           }
         },
         "pl" : {
@@ -5041,6 +5377,12 @@
             "value" : "어는 이슬비"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Onderkoelde motregen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5127,6 +5469,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "어는 비"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "IJzel"
           }
         },
         "pl" : {
@@ -5217,6 +5565,12 @@
             "value" : "일반"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Algemeen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5303,6 +5657,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "현재 날씨 가져오기"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Huidig weer ophalen"
           }
         },
         "pl" : {
@@ -5393,6 +5753,12 @@
             "value" : "예보 가져오기"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Verwachting ophalen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5479,6 +5845,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "기온 가져오기"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Temperatuur ophalen"
           }
         },
         "pl" : {
@@ -5569,6 +5941,12 @@
             "value" : "현재 기온을 가져옵니다."
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "De huidige temperatuur ophalen."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5655,6 +6033,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "현재 날씨 상태를 가져옵니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "De huidige weersomstandigheden ophalen."
           }
         },
         "pl" : {
@@ -5745,6 +6129,12 @@
             "value" : "오늘의 일기예보를 가져옵니다."
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "De weersverwachting van vandaag ophalen."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5831,6 +6221,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "위치 가져오는 중…"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Locatie ophalen…"
           }
         },
         "pl" : {
@@ -5921,6 +6317,12 @@
             "value" : "좋음"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Goed"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6007,6 +6409,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "위치 접근 권한 허용"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Locatietoegang verlenen"
           }
         },
         "pl" : {
@@ -6097,6 +6505,12 @@
             "value" : "목초"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Gras"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6183,6 +6597,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "목초 꽃가루"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Graspollen"
           }
         },
         "pl" : {
@@ -6273,6 +6693,12 @@
             "value" : "위험"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Gevaarlijk"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6359,6 +6785,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "폭우"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Zware regen"
           }
         },
         "pl" : {
@@ -6449,6 +6881,12 @@
             "value" : "강한 소나기"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Zware buien"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6535,6 +6973,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "폭설"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Zware sneeuwval"
           }
         },
         "pl" : {
@@ -6625,6 +7069,12 @@
             "value" : "숨긴 카드는 데이터가 있어도 표시되지 않습니다. 카드는 관련이 없을 때 계속 자동으로 숨겨집니다."
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Verborgen kaarten worden niet getoond, zelfs niet wanneer er gegevens beschikbaar zijn. Kaarten worden nog steeds automatisch verborgen wanneer ze niet relevant zijn."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6711,6 +7161,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "높음"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hoog"
           }
         },
         "pl" : {
@@ -6801,6 +7257,12 @@
             "value" : "시간별:"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Per uur:"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6887,6 +7349,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "습도"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Luchtvochtigheid"
           }
         },
         "pl" : {
@@ -6977,6 +7445,12 @@
             "value" : "아이콘 및 체감 온도"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Symbool en gevoelstemperatuur"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7063,6 +7537,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "아이콘 및 기온"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Symbool en temperatuur"
           }
         },
         "pl" : {
@@ -7153,6 +7633,12 @@
             "value" : "아이콘만"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Alleen symbool"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7239,6 +7725,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "아이콘, 기온 및 날씨 상태"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Symbool, temperatuur en weer"
           }
         },
         "pl" : {
@@ -7329,6 +7821,12 @@
             "value" : "지수"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Index"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7415,6 +7913,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "강도"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Intensiteit"
           }
         },
         "pl" : {
@@ -7511,6 +8015,12 @@
             "value" : "%2$@의 현재 기온은 %1$@입니다."
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Het is %1$@ in %2$@."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7597,6 +8107,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "로그인 시 실행"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Starten bij inloggen"
           }
         },
         "pl" : {
@@ -7687,6 +8203,12 @@
             "value" : "위치 확인 중…"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Locatie bepalen…"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7773,6 +8295,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "위치"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Locatie"
           }
         },
         "pl" : {
@@ -7863,6 +8391,12 @@
             "value" : "위치 접근이 거부됨"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Locatietoegang geweigerd"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7949,6 +8483,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "위치 접근이 거부되었습니다. 시스템 설정 > 개인 정보 보호 및 보안 > 위치 서비스에서 활성화하세요."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Locatietoegang geweigerd. Inschakelen in Systeeminstellingen > Privacy en beveiliging > Locatievoorzieningen."
           }
         },
         "pl" : {
@@ -8039,6 +8579,12 @@
             "value" : "위치를 사용할 수 없습니다."
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Locatie niet beschikbaar."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8125,6 +8671,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "위치: %@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Locatie: %@"
           }
         },
         "pl" : {
@@ -8215,6 +8767,12 @@
             "value" : "낮음"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Laag"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8301,6 +8859,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "대체로 맑음"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Overwegend helder"
           }
         },
         "pl" : {
@@ -8391,6 +8955,12 @@
             "value" : "메뉴 막대 표시"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Menubalkweergave"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8477,6 +9047,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "경미"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Gering"
           }
         },
         "pl" : {
@@ -8567,6 +9143,12 @@
             "value" : "보통"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Matig"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8653,6 +9235,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "쑥"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bijvoet"
           }
         },
         "pl" : {
@@ -8743,6 +9331,12 @@
             "value" : "쑥 꽃가루"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bijvoetpollen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8829,6 +9423,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "북"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "N"
           }
         },
         "pl" : {
@@ -8919,6 +9519,12 @@
             "value" : "북동"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "NO"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9005,6 +9611,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "네트워크 오류: %@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Netwerkfout: %@"
           }
         },
         "pl" : {
@@ -9095,6 +9707,12 @@
             "value" : "강수 예보 없음"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Geen neerslag verwacht"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9181,6 +9799,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "향후 몇 시간 동안 비 예보가 없습니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Er wordt geen regen verwacht in de komende uren."
           }
         },
         "pl" : {
@@ -9271,6 +9895,12 @@
             "value" : "결과 없음"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Geen resultaten gevonden"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9357,6 +9987,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "날씨 데이터가 없습니다. 먼저 Cirrus를 여세요."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Geen weergegevens beschikbaar. Open eerst Cirrus."
           }
         },
         "pl" : {
@@ -9447,6 +10083,12 @@
             "value" : "알림"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Meldingen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9533,6 +10175,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "지금"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nu"
           }
         },
         "pl" : {
@@ -9623,6 +10271,12 @@
             "value" : "북서"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "NW"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9709,6 +10363,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "올리브"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Olijf"
           }
         },
         "pl" : {
@@ -9799,6 +10459,12 @@
             "value" : "올리브 꽃가루"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Olijfpollen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9882,6 +10548,12 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo"
+          }
+        },
+        "nl" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Open-Meteo"
@@ -9975,6 +10647,12 @@
             "value" : "Open-Meteo는 API 키 없이 무료 날씨 데이터를 제공합니다. 데이터는 각국 기상청에서 제공됩니다."
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo biedt gratis weergegevens zonder dat een API-sleutel nodig is. De gegevens zijn afkomstig van nationale weerdiensten."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10061,6 +10739,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "오존"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ozon"
           }
         },
         "pl" : {
@@ -10151,6 +10835,12 @@
             "value" : "부분적으로 흐림"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Half bewolkt"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10239,6 +10929,12 @@
             "value" : "고정된 위치"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vastgezette locatie"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10322,6 +11018,12 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM2.5"
+          }
+        },
+        "nl" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "PM2.5"
@@ -10415,6 +11117,12 @@
             "value" : "PM10"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM10"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10501,6 +11209,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "꽃가루"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pollen"
           }
         },
         "pl" : {
@@ -10591,6 +11305,12 @@
             "value" : "꽃가루 경보"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pollenwaarschuwing"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10677,6 +11397,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "나쁨"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Slecht"
           }
         },
         "pl" : {
@@ -10767,6 +11493,12 @@
             "value" : "향후 한 시간 강수량(mm/h)"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Neerslag komend uur (mm/u)"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10853,6 +11585,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "기압"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Luchtdruk"
           }
         },
         "pl" : {
@@ -10943,6 +11681,12 @@
             "value" : "제공자"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bron"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11029,6 +11773,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus 종료"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus stoppen"
           }
         },
         "pl" : {
@@ -11119,6 +11869,12 @@
             "value" : "돼지풀"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ambrosia"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11205,6 +11961,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "돼지풀 꽃가루"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ambrosiapollen"
           }
         },
         "pl" : {
@@ -11295,6 +12057,12 @@
             "value" : "비"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "regen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11381,6 +12149,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "비"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Regen"
           }
         },
         "pl" : {
@@ -11471,6 +12245,12 @@
             "value" : "비 예상"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Regen verwacht"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11557,6 +12337,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%@경 비 예상"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Regen verwacht rond %@"
           }
         },
         "pl" : {
@@ -11647,6 +12433,12 @@
             "value" : "%@경에 비가 예상됩니다."
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Er wordt regen verwacht rond %@."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11733,6 +12525,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "새로고침 간격"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vernieuwingsinterval"
           }
         },
         "pl" : {
@@ -11823,6 +12621,12 @@
             "value" : "날씨 새로고침"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Weer vernieuwen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11909,6 +12713,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "제거"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Verwijderen"
           }
         },
         "pl" : {
@@ -11999,6 +12809,12 @@
             "value" : "즐겨찾기에서 %@ 제거"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%@ verwijderen uit favorieten"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12085,6 +12901,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "즐겨찾기에서 제거"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Verwijderen uit favorieten"
           }
         },
         "pl" : {
@@ -12175,6 +12997,12 @@
             "value" : "다시 시도"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Opnieuw proberen"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12261,6 +13089,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "남"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Z"
           }
         },
         "pl" : {
@@ -12351,6 +13185,12 @@
             "value" : "남동"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ZO"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12437,6 +13277,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "도시 검색…"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Stad zoeken…"
           }
         },
         "pl" : {
@@ -12527,6 +13373,12 @@
             "value" : "위치 검색"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Locatie zoeken"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12613,6 +13465,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "설정…"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Instellingen…"
           }
         },
         "pl" : {
@@ -12703,6 +13561,12 @@
             "value" : "심각"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ernstig"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12789,6 +13653,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "대기질 표시"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Luchtkwaliteit tonen"
           }
         },
         "pl" : {
@@ -12879,6 +13749,12 @@
             "value" : "소나기"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Buien"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12965,6 +13841,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "진눈깨비"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Natte sneeuw"
           }
         },
         "pl" : {
@@ -13055,6 +13937,12 @@
             "value" : "눈"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "sneeuw"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13141,6 +14029,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "눈"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sneeuw"
           }
         },
         "pl" : {
@@ -13231,6 +14125,12 @@
             "value" : "적설량"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sneeuwdiepte"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13317,6 +14217,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "소낙눈"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sneeuwbuien"
           }
         },
         "pl" : {
@@ -13407,6 +14313,12 @@
             "value" : "일출"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Zonsopkomst"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13493,6 +14405,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "일몰"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Zonsondergang"
           }
         },
         "pl" : {
@@ -13583,6 +14501,12 @@
             "value" : "남서"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ZW"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13669,6 +14593,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "기온"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Temperatuur"
           }
         },
         "pl" : {
@@ -13856,6 +14786,30 @@
                 "stringUnit" : {
                   "state" : "machine_translated",
                   "value" : "%2$@경 강수 확률은 %1$lld%%입니다."
+                }
+              }
+            }
+          }
+        },
+        "nl" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Er is %1$lld%% kans op regen rond %2$@."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Er is %1$lld%% kans op regen rond %2$@."
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Er is %1$lld%% kans op regen rond %2$@."
                 }
               }
             }
@@ -14081,6 +15035,12 @@
             "value" : "뇌우"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Onweer"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -14167,6 +15127,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "우박을 동반한 뇌우"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Onweer met hagel"
           }
         },
         "pl" : {
@@ -14257,6 +15223,12 @@
             "value" : "시간"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tijd"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -14343,6 +15315,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "오늘"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vandaag"
           }
         },
         "pl" : {
@@ -14433,6 +15411,12 @@
             "value" : "요청이 너무 많습니다. 잠시 기다려 주세요."
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Te veel verzoeken. Wacht even."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -14519,6 +15503,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%@까지"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tot %@"
           }
         },
         "pl" : {
@@ -14609,6 +15599,12 @@
             "value" : "현재 위치 사용"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Huidige locatie gebruiken"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -14695,6 +15691,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "자외선 지수"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "UV-index"
           }
         },
         "pl" : {
@@ -14785,6 +15787,12 @@
             "value" : "값"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Waarde"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -14871,6 +15879,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "매우 높음"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Zeer hoog"
           }
         },
         "pl" : {
@@ -14961,6 +15975,12 @@
             "value" : "매우 나쁨"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Zeer slecht"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -15047,6 +16067,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "가시거리"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Zicht"
           }
         },
         "pl" : {
@@ -15137,6 +16163,12 @@
             "value" : "서"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "W"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -15223,6 +16255,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "날씨"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Weer"
           }
         },
         "pl" : {
@@ -15313,6 +16351,12 @@
             "value" : "날씨 데이터 제공자"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Weerbron"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -15399,6 +16443,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "비가 올까요"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Gaat het regenen"
           }
         },
         "pl" : {
@@ -15489,6 +16539,12 @@
             "value" : "바람"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Wind"
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -15577,6 +16633,12 @@
             "value" : "네, 지금 비가 내리고 있습니다."
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ja, het regent nu."
+          }
+        },
         "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -15663,6 +16725,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "메뉴 막대 앱을 위한 짧은 날씨 요약을 작성합니다. 한국어로 작성하세요. 위치 이름은 언급하지 마세요. “흐림, 15시경 갬” 또는 “오전에 비, 오후에 갬”처럼 날씨 상태를 자연스럽게 표현하세요. 무엇이 언제 바뀌는지에 집중하세요. 한 문장으로. 이모지 사용 금지. 백분율 사용 금지. 꽃가루나 대기질은 나쁠 때만 언급하세요."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Je schrijft korte weersamenvattingen voor een menubalk-app. Schrijf in het Nederlands. Vermeld niet de naam van de locatie. Beschrijf de omstandigheden op een natuurlijke manier, zoals „Bewolkt, opklaringen rond 15:00” of „Regen in de ochtend, droger in de middag”. Richt je op wat er verandert en wanneer. Eén zin. Geen emoji. Geen percentages. Vermeld pollen of luchtkwaliteit alleen als ze slecht zijn."
           }
         },
         "pl" : {

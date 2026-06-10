@@ -84,6 +84,16 @@
             ]
           }
         },
+        "nl" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Wat is de weersverwachting in ${applicationName}",
+              "Het weer van vandaag in ${applicationName}",
+              "Weersverwachting in ${applicationName}"
+            ]
+          }
+        },
         "pl" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -236,6 +246,16 @@
               "${applicationName}에서 기온 알려줘",
               "${applicationName}에서 지금 얼마나 더워",
               "${applicationName}에서 지금 얼마나 추워"
+            ]
+          }
+        },
+        "nl" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Wat is de temperatuur in ${applicationName}",
+              "Hoe warm is het in ${applicationName}",
+              "Hoe koud is het in ${applicationName}"
             ]
           }
         },
@@ -394,6 +414,16 @@
             ]
           }
         },
+        "nl" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Wat voor weer is het in ${applicationName}",
+              "Het huidige weer in ${applicationName}",
+              "Hoe is het weer in ${applicationName}"
+            ]
+          }
+        },
         "pl" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -546,6 +576,16 @@
               "${applicationName}에서 비 와",
               "${applicationName}에서 오늘 비 와",
               "${applicationName}에서 우산 필요해"
+            ]
+          }
+        },
+        "nl" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Gaat het regenen in ${applicationName}",
+              "Gaat het vandaag regenen in ${applicationName}",
+              "Heb ik een paraplu nodig in ${applicationName}"
             ]
           }
         },
