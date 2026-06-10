@@ -24,6 +24,16 @@
             ]
           }
         },
+        "el" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Ποια είναι η πρόγνωση στο ${applicationName}",
+              "Πρόγνωση καιρού στο ${applicationName}",
+              "Ο καιρός σήμερα στο ${applicationName}"
+            ]
+          }
+        },
         "en" : {
           "stringSet" : {
             "state" : "new",
@@ -186,6 +196,16 @@
               "Wie ist die Temperatur in ${applicationName}",
               "Wie warm ist es in ${applicationName}",
               "Wie kalt ist es in ${applicationName}"
+            ]
+          }
+        },
+        "el" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Πόση είναι η θερμοκρασία στο ${applicationName}",
+              "Πόση ζέστη κάνει στο ${applicationName}",
+              "Πόσο κρύο κάνει στο ${applicationName}"
             ]
           }
         },
@@ -354,6 +374,16 @@
             ]
           }
         },
+        "el" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Πώς είναι ο καιρός στο ${applicationName}",
+              "Τρέχων καιρός στο ${applicationName}",
+              "Τι καιρό κάνει στο ${applicationName}"
+            ]
+          }
+        },
         "en" : {
           "stringSet" : {
             "state" : "new",
@@ -516,6 +546,16 @@
               "Wird es regnen in ${applicationName}",
               "Regnet es heute in ${applicationName}",
               "Brauche ich einen Regenschirm in ${applicationName}"
+            ]
+          }
+        },
+        "el" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Θα βρέξει στο ${applicationName}",
+              "Θα έχει βροχή σήμερα στο ${applicationName}",
+              "Χρειάζομαι ομπρέλα στο ${applicationName}"
             ]
           }
         },

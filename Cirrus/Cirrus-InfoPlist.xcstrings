@@ -17,6 +17,12 @@
             "value" : "Cirrus"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -108,6 +114,12 @@
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
+        },
+        "el" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : ""
@@ -207,6 +219,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus verwendet Ihren Standort, um die lokalen Wetterbedingungen anzuzeigen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Το Cirrus χρησιμοποιεί την τοποθεσία σας για να εμφανίζει τις τοπικές καιρικές συνθήκες."
           }
         },
         "en" : {

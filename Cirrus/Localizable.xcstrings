@@ -15,6 +15,12 @@
             "value" : ""
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -104,6 +110,12 @@
           }
         },
         "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " "
+          }
+        },
+        "el" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : " "
@@ -203,6 +215,12 @@
             "value" : " · "
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " · "
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -292,6 +310,12 @@
           }
         },
         "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ %2$@"
+          }
+        },
+        "el" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@ %2$@"
@@ -397,6 +421,12 @@
             "value" : "%1$@ hält über %2$@ hinaus an"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ συνεχίζεται μετά τις %2$@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -495,6 +525,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@ um etwa %2$@ erwartet"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Αναμένεται %1$@ γύρω στις %2$@"
           }
         },
         "en" : {
@@ -597,6 +633,12 @@
             "value" : "%1$@ bis etwa %2$@"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ έως περίπου τις %2$@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -692,6 +734,12 @@
           }
         },
         "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@, %2$@"
+          }
+        },
+        "el" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@, %2$@"
@@ -797,6 +845,12 @@
             "value" : "%1$@, %2$@, gefühlt %3$@"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@, %2$@, αίσθηση %3$@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -892,6 +946,12 @@
           }
         },
         "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@"
+          }
+        },
+        "el" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@: %2$@"
@@ -997,6 +1057,12 @@
             "value" : "%1$@: %2$@, %3$@. Gefühlt %4$@."
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@, %3$@. Αίσθηση %4$@."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -1095,6 +1161,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@: %2$@, Höchstwert %3$@, Tiefstwert %4$@.%5$@"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@, μέγ. %3$@, ελάχ. %4$@.%5$@"
           }
         },
         "en" : {
@@ -1197,6 +1269,12 @@
             "value" : "%1$@: Aktuell %2$@."
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: Αυτή τη στιγμή %2$@."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -1297,6 +1375,12 @@
             "value" : "%lld%%"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld%%"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1389,6 +1473,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "5 Minuten"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "5 λεπτά"
           }
         },
         "es" : {
@@ -1485,6 +1575,12 @@
             "value" : "10 Minuten"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "10 λεπτά"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1577,6 +1673,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "15 Minuten"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "15 λεπτά"
           }
         },
         "es" : {
@@ -1673,6 +1775,12 @@
             "value" : "30 Minuten"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "30 λεπτά"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1765,6 +1873,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Zu Favoriten hinzufügen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Προσθήκη στα αγαπημένα"
           }
         },
         "es" : {
@@ -1861,6 +1975,12 @@
             "value" : "KI-Wetterzusammenfassung"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Σύνοψη καιρού με AI"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1953,6 +2073,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Luftqualität"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ποιότητα αέρα"
           }
         },
         "es" : {
@@ -2049,6 +2175,12 @@
             "value" : "Erle"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Κλήθρα"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2141,6 +2273,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Erlenpollen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Γύρη κλήθρας"
           }
         },
         "es" : {
@@ -2237,6 +2375,12 @@
             "value" : "Warnung"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ειδοποίηση"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2326,6 +2470,12 @@
           }
         },
         "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit"
+          }
+        },
+        "el" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit"
@@ -2425,6 +2575,12 @@
             "value" : "Apple WeatherKit erfordert eine Apple-Developer-Mitgliedschaft. Bietet bis zu 500.000 API-Aufrufe pro Monat."
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Το Apple WeatherKit απαιτεί συνδρομή Apple Developer. Παρέχει έως 500.000 κλήσεις API ανά μήνα."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2519,6 +2675,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Mäßig"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Μέτρια"
           }
         },
         "en" : {
@@ -2621,6 +2783,12 @@
             "value" : "Birke"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Σημύδα"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2713,6 +2881,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Birkenpollen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Γύρη σημύδας"
           }
         },
         "es" : {
@@ -2809,6 +2983,12 @@
             "value" : "Karten"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Κάρτες"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2901,6 +3081,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Celsius (°C)"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Κελσίου (°C)"
           }
         },
         "es" : {
@@ -2997,6 +3183,12 @@
             "value" : "Nach Updates suchen …"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Έλεγχος για ενημερώσεις…"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3091,6 +3283,12 @@
             "value" : "Prüfen, ob Regen erwartet wird."
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Έλεγχος αν αναμένεται βροχή."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3180,6 +3378,12 @@
           }
         },
         "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
+        "el" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus"
@@ -3279,6 +3483,12 @@
             "value" : "Cirrus läuft nicht."
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Το Cirrus δεν εκτελείται."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3371,6 +3581,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus Wetter"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus Καιρός"
           }
         },
         "es" : {
@@ -3467,6 +3683,12 @@
             "value" : "Stadtname …"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Όνομα πόλης…"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3559,6 +3781,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Klar"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Αίθριος"
           }
         },
         "es" : {
@@ -3655,6 +3883,12 @@
             "value" : "Bewölkung"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Νέφωση"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3747,6 +3981,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Bewölkt"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Συννεφιά"
           }
         },
         "es" : {
@@ -3843,6 +4083,12 @@
             "value" : "Farbiges Menüleisten-Symbol"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Έγχρωμο εικονίδιο γραμμής μενού"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3935,6 +4181,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Aktueller Standort"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Τρέχουσα τοποθεσία"
           }
         },
         "es" : {
@@ -4031,6 +4283,12 @@
             "value" : "Aktuelles Wetter"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Τρέχων καιρός"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4123,6 +4381,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Taupunkt"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Σημείο δρόσου"
           }
         },
         "es" : {
@@ -4219,6 +4483,12 @@
             "value" : "Zum Ein- oder Ausklappen doppeltippen"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Πατήστε δύο φορές για ανάπτυξη ή σύμπτυξη"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4311,6 +4581,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Zum Suchen eines Standorts doppeltippen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Πατήστε δύο φορές για αναζήτηση τοποθεσίας"
           }
         },
         "es" : {
@@ -4407,6 +4683,12 @@
             "value" : "Nieselregen"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ψιχάλα"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4499,6 +4781,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "O"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Α"
           }
         },
         "es" : {
@@ -4595,6 +4883,12 @@
             "value" : "Aktivieren Sie ihn in den Systemeinstellungen oder suchen Sie oben nach einer Stadt."
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ενεργοποιήστε το στις Ρυθμίσεις συστήματος ή αναζητήστε μια πόλη παραπάνω."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4687,6 +4981,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Extrem"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ακραίο"
           }
         },
         "es" : {
@@ -4783,6 +5083,12 @@
             "value" : "Fahrenheit (°F)"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Φαρενάιτ (°F)"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4875,6 +5181,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Wetterdaten konnten nicht verarbeitet werden."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Αποτυχία ανάλυσης δεδομένων καιρού."
           }
         },
         "es" : {
@@ -4971,6 +5283,12 @@
             "value" : "Ausreichend"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ικανοποιητική"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5063,6 +5381,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Gefühlt %@"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Αίσθηση %@"
           }
         },
         "es" : {
@@ -5159,6 +5483,12 @@
             "value" : "Neblig"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ομίχλη"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5251,6 +5581,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Vorhersage"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Πρόγνωση"
           }
         },
         "es" : {
@@ -5347,6 +5683,12 @@
             "value" : "Gefrierender Nieselregen"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Παγωμένη ψιχάλα"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5439,6 +5781,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Gefrierender Regen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Παγωμένη βροχή"
           }
         },
         "es" : {
@@ -5535,6 +5883,12 @@
             "value" : "Allgemein"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Γενικά"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5627,6 +5981,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Aktuelles Wetter abrufen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Λήψη τρέχοντος καιρού"
           }
         },
         "es" : {
@@ -5723,6 +6083,12 @@
             "value" : "Vorhersage abrufen"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Λήψη πρόγνωσης"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5815,6 +6181,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Temperatur abrufen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Λήψη θερμοκρασίας"
           }
         },
         "es" : {
@@ -5911,6 +6283,12 @@
             "value" : "Die aktuelle Temperatur abrufen."
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Λήψη της τρέχουσας θερμοκρασίας."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6003,6 +6381,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Die aktuellen Wetterbedingungen abrufen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Λήψη των τρεχουσών καιρικών συνθηκών."
           }
         },
         "es" : {
@@ -6099,6 +6483,12 @@
             "value" : "Die heutige Wettervorhersage abrufen."
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Λήψη της σημερινής πρόγνωσης καιρού."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6191,6 +6581,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Standort wird ermittelt …"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Λήψη τοποθεσίας…"
           }
         },
         "es" : {
@@ -6287,6 +6683,12 @@
             "value" : "Gut"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Καλή"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6379,6 +6781,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Standortzugriff erlauben"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Παραχώρηση πρόσβασης τοποθεσίας"
           }
         },
         "es" : {
@@ -6475,6 +6883,12 @@
             "value" : "Gräser"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Αγρωστώδη"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6567,6 +6981,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Graspollen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Γύρη αγρωστωδών"
           }
         },
         "es" : {
@@ -6663,6 +7083,12 @@
             "value" : "Gesundheitsschädlich"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Επικίνδυνη"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6755,6 +7181,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Starker Regen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Δυνατή βροχή"
           }
         },
         "es" : {
@@ -6851,6 +7283,12 @@
             "value" : "Starke Schauer"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Δυνατές μπόρες"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6943,6 +7381,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Starker Schneefall"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Πυκνό χιόνι"
           }
         },
         "es" : {
@@ -7039,6 +7483,12 @@
             "value" : "Ausgeblendete Karten werden auch dann nicht angezeigt, wenn Daten verfügbar sind. Karten werden weiterhin automatisch ausgeblendet, wenn sie nicht relevant sind."
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Οι κρυμμένες κάρτες δεν θα εμφανίζονται ακόμη και όταν υπάρχουν διαθέσιμα δεδομένα. Οι κάρτες εξακολουθούν να αποκρύπτονται αυτόματα όταν δεν είναι σχετικές."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7131,6 +7581,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Hoch"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Υψηλό"
           }
         },
         "es" : {
@@ -7227,6 +7683,12 @@
             "value" : "Stündlich:"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ανά ώρα:"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7319,6 +7781,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Luftfeuchtigkeit"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Υγρασία"
           }
         },
         "es" : {
@@ -7415,6 +7883,12 @@
             "value" : "Symbol & Gefühlt"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Εικονίδιο και αίσθηση"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7507,6 +7981,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Symbol & Temperatur"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Εικονίδιο και θερμοκρασία"
           }
         },
         "es" : {
@@ -7603,6 +8083,12 @@
             "value" : "Nur Symbol"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Μόνο εικονίδιο"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7695,6 +8181,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Symbol, Temperatur & Wetterlage"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Εικονίδιο, θερμοκρασία και κατάσταση"
           }
         },
         "es" : {
@@ -7791,6 +8283,12 @@
             "value" : "Index"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Δείκτης"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7885,6 +8383,12 @@
             "value" : "Intensität"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ένταση"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7977,6 +8481,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "In %2$@ sind es %1$@."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Στο %2$@ είναι %1$@."
           }
         },
         "en" : {
@@ -8079,6 +8589,12 @@
             "value" : "Beim Anmelden öffnen"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Εκκίνηση κατά τη σύνδεση"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8171,6 +8687,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Standort wird ermittelt..."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Εντοπισμός…"
           }
         },
         "es" : {
@@ -8267,6 +8789,12 @@
             "value" : "Standort"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Τοποθεσία"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8359,6 +8887,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Standortzugriff verweigert"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Η πρόσβαση τοποθεσίας απορρίφθηκε"
           }
         },
         "es" : {
@@ -8455,6 +8989,12 @@
             "value" : "Standortzugriff verweigert. Aktivieren Sie ihn in den Systemeinstellungen > Datenschutz & Sicherheit > Ortungsdienste."
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Η πρόσβαση τοποθεσίας απορρίφθηκε. Ενεργοποιήστε την στις Ρυθμίσεις συστήματος > Απόρρητο και ασφάλεια > Υπηρεσίες τοποθεσίας."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8547,6 +9087,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Standort nicht verfügbar."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Η τοποθεσία δεν είναι διαθέσιμη."
           }
         },
         "es" : {
@@ -8643,6 +9189,12 @@
             "value" : "Standort: %@"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Τοποθεσία: %@"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8735,6 +9287,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Niedrig"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Χαμηλό"
           }
         },
         "es" : {
@@ -8831,6 +9389,12 @@
             "value" : "Überwiegend klar"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Κυρίως αίθριος"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8923,6 +9487,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Menüleisten-Anzeige"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Εμφάνιση γραμμής μενού"
           }
         },
         "es" : {
@@ -9019,6 +9589,12 @@
             "value" : "Gering"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Μικρή"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9111,6 +9687,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Mäßig"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Μέτριο"
           }
         },
         "es" : {
@@ -9207,6 +9789,12 @@
             "value" : "Beifuß"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Αρτεμισία"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9299,6 +9887,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Beifußpollen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Γύρη αρτεμισίας"
           }
         },
         "es" : {
@@ -9395,6 +9989,12 @@
             "value" : "N"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Β"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9487,6 +10087,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "NO"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ΒΑ"
           }
         },
         "es" : {
@@ -9583,6 +10189,12 @@
             "value" : "Netzwerkfehler: %@"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Σφάλμα δικτύου: %@"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9675,6 +10287,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Kein Niederschlag erwartet"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Δεν αναμένονται βροχοπτώσεις"
           }
         },
         "es" : {
@@ -9771,6 +10389,12 @@
             "value" : "In den kommenden Stunden wird kein Regen erwartet."
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Δεν αναμένεται βροχή τις επόμενες ώρες."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9863,6 +10487,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Keine Ergebnisse gefunden"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Δεν βρέθηκαν αποτελέσματα"
           }
         },
         "es" : {
@@ -9959,6 +10589,12 @@
             "value" : "Keine Wetterdaten verfügbar. Öffnen Sie zuerst Cirrus."
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Δεν υπάρχουν διαθέσιμα δεδομένα καιρού. Ανοίξτε πρώτα το Cirrus."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10051,6 +10687,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Mitteilungen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ειδοποιήσεις"
           }
         },
         "es" : {
@@ -10147,6 +10789,12 @@
             "value" : "Jetzt"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Τώρα"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10239,6 +10887,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "NW"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ΒΔ"
           }
         },
         "es" : {
@@ -10335,6 +10989,12 @@
             "value" : "Olive"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ελιά"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10429,6 +11089,12 @@
             "value" : "Olivenpollen"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Γύρη ελιάς"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10518,6 +11184,12 @@
           }
         },
         "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo"
+          }
+        },
+        "el" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Open-Meteo"
@@ -10617,6 +11289,12 @@
             "value" : "Open-Meteo bietet kostenlose Wetterdaten ohne erforderlichen API-Schlüssel. Die Daten stammen von nationalen Wetterdiensten."
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Το Open-Meteo παρέχει δωρεάν δεδομένα καιρού χωρίς να απαιτείται κλειδί API. Τα δεδομένα προέρχονται από εθνικές μετεωρολογικές υπηρεσίες."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10709,6 +11387,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ozon"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Όζον"
           }
         },
         "es" : {
@@ -10805,6 +11489,12 @@
             "value" : "Teilweise bewölkt"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Μερική συννεφιά"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10899,6 +11589,12 @@
             "value" : "Angehefteter Standort"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Καρφιτσωμένη τοποθεσία"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10988,6 +11684,12 @@
           }
         },
         "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM2.5"
+          }
+        },
+        "el" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "PM2.5"
@@ -11087,6 +11789,12 @@
             "value" : "PM10"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM10"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11179,6 +11887,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pollen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Γύρη"
           }
         },
         "es" : {
@@ -11275,6 +11989,12 @@
             "value" : "Pollenwarnung"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ειδοποίηση γύρης"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11367,6 +12087,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Schlecht"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Κακή"
           }
         },
         "es" : {
@@ -11463,6 +12189,12 @@
             "value" : "Niederschlag nächste Stunde (mm/h)"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Κατακρημνίσεις επόμενης ώρας (mm/ώ)"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11555,6 +12287,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Luftdruck"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Πίεση"
           }
         },
         "es" : {
@@ -11651,6 +12389,12 @@
             "value" : "Anbieter"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Πάροχος"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11743,6 +12487,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus beenden"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Τερματισμός Cirrus"
           }
         },
         "es" : {
@@ -11839,6 +12589,12 @@
             "value" : "Ambrosia"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Αμβροσία"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11931,6 +12687,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ambrosiapollen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Γύρη αμβροσίας"
           }
         },
         "es" : {
@@ -12027,6 +12789,12 @@
             "value" : "Regen"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "βροχή"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12119,6 +12887,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Regen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Βροχή"
           }
         },
         "es" : {
@@ -12215,6 +12989,12 @@
             "value" : "Regen erwartet"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Αναμένεται βροχή"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12307,6 +13087,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Regen um etwa %@ erwartet"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Αναμένεται βροχή γύρω στις %@"
           }
         },
         "es" : {
@@ -12403,6 +13189,12 @@
             "value" : "Regen wird gegen %@ erwartet."
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Αναμένεται βροχή γύρω στις %@."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12495,6 +13287,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Aktualisierungsintervall"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Διάστημα ανανέωσης"
           }
         },
         "es" : {
@@ -12591,6 +13389,12 @@
             "value" : "Wetter aktualisieren"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ανανέωση καιρού"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12683,6 +13487,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Entfernen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Αφαίρεση"
           }
         },
         "es" : {
@@ -12779,6 +13589,12 @@
             "value" : "%@ aus Favoriten entfernen"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Αφαίρεση του %@ από τα αγαπημένα"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12871,6 +13687,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Aus Favoriten entfernen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Αφαίρεση από τα αγαπημένα"
           }
         },
         "es" : {
@@ -12967,6 +13789,12 @@
             "value" : "Wiederholen"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Επανάληψη"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13059,6 +13887,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "S"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ν"
           }
         },
         "es" : {
@@ -13155,6 +13989,12 @@
             "value" : "SO"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ΝΑ"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13247,6 +14087,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Stadt suchen …"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Αναζήτηση πόλης…"
           }
         },
         "es" : {
@@ -13343,6 +14189,12 @@
             "value" : "Standort suchen"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Αναζήτηση τοποθεσίας"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13435,6 +14287,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Einstellungen …"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ρυθμίσεις…"
           }
         },
         "es" : {
@@ -13531,6 +14389,12 @@
             "value" : "Schwer"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Σοβαρή"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13623,6 +14487,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Luftqualität anzeigen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Εμφάνιση ποιότητας αέρα"
           }
         },
         "es" : {
@@ -13719,6 +14589,12 @@
             "value" : "Schauer"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Μπόρες"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13811,6 +14687,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Schneeregen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Χιονόνερο"
           }
         },
         "es" : {
@@ -13907,6 +14789,12 @@
             "value" : "Schnee"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "χιόνι"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13999,6 +14887,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Schnee"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Χιόνι"
           }
         },
         "es" : {
@@ -14095,6 +14989,12 @@
             "value" : "Schneehöhe"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Βάθος χιονιού"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -14187,6 +15087,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Schneeschauer"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Χιονοπτώσεις"
           }
         },
         "es" : {
@@ -14283,6 +15189,12 @@
             "value" : "Sonnenaufgang"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ανατολή"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -14375,6 +15287,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Sonnenuntergang"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Δύση"
           }
         },
         "es" : {
@@ -14471,6 +15389,12 @@
             "value" : "SW"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ΝΔ"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -14563,6 +15487,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Temperatur"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Θερμοκρασία"
           }
         },
         "es" : {
@@ -14672,6 +15602,30 @@
                 "stringUnit" : {
                   "state" : "machine_translated",
                   "value" : "Es besteht eine Regenwahrscheinlichkeit von %1$lld %% gegen %2$@."
+                }
+              }
+            }
+          }
+        },
+        "el" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Υπάρχει %1$lld%% πιθανότητα βροχής γύρω στις %2$@."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Υπάρχει %1$lld%% πιθανότητα βροχής γύρω στις %2$@."
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Υπάρχει %1$lld%% πιθανότητα βροχής γύρω στις %2$@."
                 }
               }
             }
@@ -15005,6 +15959,12 @@
             "value" : "Gewitter"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Καταιγίδα"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -15097,6 +16057,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Gewitter mit Hagel"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Καταιγίδα με χαλάζι"
           }
         },
         "es" : {
@@ -15193,6 +16159,12 @@
             "value" : "Zeit"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ώρα"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -15285,6 +16257,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Heute"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Σήμερα"
           }
         },
         "es" : {
@@ -15381,6 +16359,12 @@
             "value" : "Zu viele Anfragen. Bitte warten Sie einen Moment."
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Πάρα πολλά αιτήματα. Περιμένετε λίγο."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -15473,6 +16457,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Bis %@"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Έως %@"
           }
         },
         "es" : {
@@ -15569,6 +16559,12 @@
             "value" : "Aktuellen Standort verwenden"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Χρήση τρέχουσας τοποθεσίας"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -15661,6 +16657,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "UV-Index"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Δείκτης UV"
           }
         },
         "es" : {
@@ -15757,6 +16759,12 @@
             "value" : "Wert"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Τιμή"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -15849,6 +16857,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Sehr hoch"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Πολύ υψηλό"
           }
         },
         "es" : {
@@ -15945,6 +16959,12 @@
             "value" : "Sehr schlecht"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Πολύ κακή"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -16037,6 +17057,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Sichtweite"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ορατότητα"
           }
         },
         "es" : {
@@ -16133,6 +17159,12 @@
             "value" : "W"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Δ"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -16225,6 +17257,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Wetter"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Καιρός"
           }
         },
         "es" : {
@@ -16321,6 +17359,12 @@
             "value" : "Wetteranbieter"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Πάροχος καιρού"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -16413,6 +17457,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Regnet es?"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Θα βρέξει"
           }
         },
         "es" : {
@@ -16509,6 +17559,12 @@
             "value" : "Wind"
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Άνεμος"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -16603,6 +17659,12 @@
             "value" : "Ja, es regnet gerade."
           }
         },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ναι, βρέχει τώρα."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -16695,6 +17757,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Sie schreiben kurze Wetterzusammenfassungen für eine Menüleisten-App. Schreiben Sie auf Deutsch. Nennen Sie nicht den Namen des Standorts. Beschreiben Sie die Bedingungen natürlich, etwa „Bewölkt, Aufklarung gegen 15:00“ oder „Regen am Vormittag, abtrocknend am Nachmittag“. Konzentrieren Sie sich darauf, was sich wann ändert. Ein Satz. Keine Emojis. Keine Prozentangaben. Erwähnen Sie Pollen oder Luftqualität nur, wenn sie schlecht sind."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Γράφετε σύντομες περιλήψεις καιρού για μια εφαρμογή της γραμμής μενού. Γράψτε στα ελληνικά. Μην αναφέρετε το όνομα της τοποθεσίας. Περιγράψτε τις συνθήκες με φυσικό τρόπο, όπως «Συννεφιά, με διαλείμματα γύρω στις 15:00» ή «Βροχή το πρωί, βελτίωση το απόγευμα». Εστιάστε σε τι αλλάζει και πότε. Μία πρόταση. Χωρίς emoji. Χωρίς ποσοστά. Αναφέρετε τη γύρη ή την ποιότητα του αέρα μόνο αν είναι κακή."
           }
         },
         "es" : {
