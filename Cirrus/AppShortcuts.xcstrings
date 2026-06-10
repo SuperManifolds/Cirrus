@@ -104,6 +104,16 @@
             ]
           }
         },
+        "tr" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "${applicationName} uygulamasında hava tahmini nasıl",
+              "${applicationName} uygulamasında bugün hava nasıl",
+              "${applicationName} uygulamasında hava durumu tahmini"
+            ]
+          }
+        },
         "zh-Hans" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -216,6 +226,16 @@
               "Какая температура в ${applicationName}",
               "Насколько жарко в ${applicationName}",
               "Насколько холодно в ${applicationName}"
+            ]
+          }
+        },
+        "tr" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "${applicationName} uygulamasında sıcaklık kaç derece",
+              "${applicationName} uygulamasında hava ne kadar sıcak",
+              "${applicationName} uygulamasında hava ne kadar soğuk"
             ]
           }
         },
@@ -334,6 +354,16 @@
             ]
           }
         },
+        "tr" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "${applicationName} uygulamasında hava nasıl",
+              "${applicationName} uygulamasında güncel hava durumu",
+              "${applicationName} uygulamasında hava durumu nasıl"
+            ]
+          }
+        },
         "zh-Hans" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -446,6 +476,16 @@
               "Будет ли дождь в ${applicationName}",
               "Пойдёт ли дождь в ${applicationName}",
               "Нужен ли зонт в ${applicationName}"
+            ]
+          }
+        },
+        "tr" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "${applicationName} uygulamasında yağmur yağacak mı",
+              "${applicationName} uygulamasında bugün yağmur yağacak mı",
+              "${applicationName} uygulamasında şemsiye gerekli mi"
             ]
           }
         },

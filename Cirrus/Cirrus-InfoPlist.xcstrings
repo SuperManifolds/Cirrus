@@ -65,6 +65,12 @@
             "value" : "Cirrus"
           }
         },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -120,6 +126,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
+        },
+        "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : ""
@@ -195,6 +207,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus использует ваше местоположение для отображения локальных погодных условий."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus, yerel hava durumunu göstermek için konumunuzu kullanır."
           }
         },
         "zh-Hans" : {
