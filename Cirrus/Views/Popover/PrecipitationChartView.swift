@@ -76,6 +76,7 @@ struct PrecipitationChartView: View {
                 }
             }
             .frame(height: LayoutConstants.Size.precipBarHeight)
+            .mirroredForRTL()
             .accessibilityElement(children: .ignore)
             .accessibilityLabel(summaryText)
 

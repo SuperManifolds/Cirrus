@@ -4,6 +4,16 @@
     "What's the forecast in ${applicationName}" : {
       "extractionState" : "extracted_with_value",
       "localizations" : {
+        "ar" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "ما توقعات الطقس في ${applicationName}",
+              "طقس اليوم في ${applicationName}",
+              "توقعات الطقس في ${applicationName}"
+            ]
+          }
+        },
         "de" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -149,6 +159,16 @@
     "What's the temperature in ${applicationName}" : {
       "extractionState" : "extracted_with_value",
       "localizations" : {
+        "ar" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "ما درجة الحرارة في ${applicationName}",
+              "كم تبلغ شدة الحر في ${applicationName}",
+              "كم تبلغ شدة البرد في ${applicationName}"
+            ]
+          }
+        },
         "de" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -294,6 +314,16 @@
     "What's the weather in ${applicationName}" : {
       "extractionState" : "extracted_with_value",
       "localizations" : {
+        "ar" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "ما حالة الطقس في ${applicationName}",
+              "الطقس الحالي في ${applicationName}",
+              "كيف الطقس في ${applicationName}"
+            ]
+          }
+        },
         "de" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -439,6 +469,16 @@
     "Will it rain ${applicationName}" : {
       "extractionState" : "extracted_with_value",
       "localizations" : {
+        "ar" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "هل ستمطر في ${applicationName}",
+              "هل سيهطل المطر في ${applicationName}",
+              "هل أحتاج مظلة في ${applicationName}"
+            ]
+          }
+        },
         "de" : {
           "stringSet" : {
             "state" : "machine_translated",

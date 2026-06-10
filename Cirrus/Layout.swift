@@ -97,3 +97,17 @@ enum LayoutConstants {
         static let settingsActivation: Double = 0.1
     }
 }
+
+extension View {
+    /// Mirrors custom-drawn content (charts, arcs, gauges, fill bars) horizontally
+    /// when the layout direction is right-to-left.
+    ///
+    /// The inner content is always laid out left-to-right, then the whole view is
+    /// flipped as a unit in RTL. This keeps absolute geometry (Swift Charts axes,
+    /// arc angles, offsets) and semantic `leading`/`trailing` constructs from
+    /// flipping inconsistently — everything mirrors exactly once.
+    func mirroredForRTL() -> some View {
+        environment(\.layoutDirection, .leftToRight)
+            .flipsForRightToLeftLayoutDirection(true)
+    }
+}

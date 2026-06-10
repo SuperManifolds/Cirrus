@@ -28,6 +28,7 @@ struct UVSeverityBar: View {
                     .clipShape(RoundedRectangle(cornerRadius: 2))
             }
         }
+        .mirroredForRTL()
         .accessibilityHidden(true)
     }
 }
