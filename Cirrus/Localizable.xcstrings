@@ -39,6 +39,12 @@
             "value" : ""
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -97,6 +103,12 @@
             "value" : " "
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " "
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -150,6 +162,12 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " · "
+          }
+        },
+        "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : " · "
@@ -219,6 +237,12 @@
             "value" : "%1$@ %2$@"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ %2$@"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -281,6 +305,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%2$@ 이후에도 %1$@ 지속"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ utrzyma się po %2$@"
           }
         },
         "pt" : {
@@ -347,6 +377,12 @@
             "value" : "%2$@경에 %1$@ 예상"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ oczekiwany około %2$@"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -411,6 +447,12 @@
             "value" : "%2$@경까지 %1$@"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ do około %2$@"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -470,6 +512,12 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@, %2$@"
+          }
+        },
+        "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@, %2$@"
@@ -539,6 +587,12 @@
             "value" : "%1$@, %2$@, 체감 %3$@"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@, %2$@, odczuwalna %3$@"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -598,6 +652,12 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@"
+          }
+        },
+        "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@: %2$@"
@@ -667,6 +727,12 @@
             "value" : "%1$@: %2$@, %3$@. 체감 %4$@."
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@, %3$@. Odczuwalna %4$@."
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -729,6 +795,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@: %2$@, 최고 %3$@, 최저 %4$@.%5$@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@, maks. %3$@, min. %4$@.%5$@"
           }
         },
         "pt" : {
@@ -795,6 +867,12 @@
             "value" : "%1$@: 현재 %2$@."
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: Obecnie %2$@."
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -848,6 +926,12 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld%%"
+          }
+        },
+        "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%lld%%"
@@ -911,6 +995,12 @@
             "value" : "5분"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "5 minut"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -967,6 +1057,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "10분"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "10 minut"
           }
         },
         "pt" : {
@@ -1027,6 +1123,12 @@
             "value" : "15분"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "15 minut"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1083,6 +1185,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "30분"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "30 minut"
           }
         },
         "pt" : {
@@ -1143,6 +1251,12 @@
             "value" : "즐겨찾기에 추가"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dodaj do ulubionych"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1199,6 +1313,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "AI 날씨 요약"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Podsumowanie pogody AI"
           }
         },
         "pt" : {
@@ -1259,6 +1379,12 @@
             "value" : "대기질"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Jakość powietrza"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1315,6 +1441,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "오리나무"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Olcha"
           }
         },
         "pt" : {
@@ -1375,6 +1507,12 @@
             "value" : "오리나무 꽃가루"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pyłek olchy"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1433,6 +1571,12 @@
             "value" : "경보"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Alert"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1486,6 +1630,12 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit"
+          }
+        },
+        "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit"
@@ -1547,6 +1697,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit는 Apple Developer 멤버십이 필요합니다. 월 최대 500,000회의 API 호출을 제공합니다."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit wymaga członkostwa w Apple Developer. Zapewnia do 500 000 wywołań API miesięcznie."
           }
         },
         "pt" : {
@@ -1615,6 +1771,12 @@
             "value" : "보통"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Umiarkowana"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1671,6 +1833,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "자작나무"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Brzoza"
           }
         },
         "pt" : {
@@ -1731,6 +1899,12 @@
             "value" : "자작나무 꽃가루"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pyłek brzozy"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1787,6 +1961,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "카드"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Karty"
           }
         },
         "pt" : {
@@ -1847,6 +2027,12 @@
             "value" : "섭씨(°C)"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Celsjusz (°C)"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1903,6 +2089,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "업데이트 확인…"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sprawdź aktualizacje…"
           }
         },
         "pt" : {
@@ -1963,6 +2155,12 @@
             "value" : "비가 예상되는지 확인합니다."
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sprawdź, czy spodziewany jest deszcz."
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2016,6 +2214,12 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
+        "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus"
@@ -2079,6 +2283,12 @@
             "value" : "Cirrus가 실행되고 있지 않습니다."
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus nie jest uruchomiony."
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2135,6 +2345,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus 날씨"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus Pogoda"
           }
         },
         "pt" : {
@@ -2195,6 +2411,12 @@
             "value" : "도시 이름…"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nazwa miasta…"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2251,6 +2473,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "맑음"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bezchmurnie"
           }
         },
         "pt" : {
@@ -2311,6 +2539,12 @@
             "value" : "구름량"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Zachmurzenie"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2367,6 +2601,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "흐림"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pochmurno"
           }
         },
         "pt" : {
@@ -2427,6 +2667,12 @@
             "value" : "컬러 메뉴 막대 아이콘"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Kolorowa ikona paska menu"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2483,6 +2729,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "현재 위치"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bieżąca lokalizacja"
           }
         },
         "pt" : {
@@ -2543,6 +2795,12 @@
             "value" : "현재 날씨"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aktualna pogoda"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2599,6 +2857,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "이슬점"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Punkt rosy"
           }
         },
         "pt" : {
@@ -2659,6 +2923,12 @@
             "value" : "두 번 탭하여 펼치기 또는 접기"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Stuknij dwukrotnie, aby rozwinąć lub zwinąć"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2715,6 +2985,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "두 번 탭하여 위치 검색"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Stuknij dwukrotnie, aby wyszukać lokalizację"
           }
         },
         "pt" : {
@@ -2775,6 +3051,12 @@
             "value" : "이슬비"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mżawka"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2831,6 +3113,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "동"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "E"
           }
         },
         "pt" : {
@@ -2891,6 +3179,12 @@
             "value" : "시스템 설정에서 활성화하거나 위에서 도시를 검색하세요."
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Włącz w Ustawieniach systemowych lub wyszukaj miasto powyżej."
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2947,6 +3241,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "극심"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ekstremalny"
           }
         },
         "pt" : {
@@ -3007,6 +3307,12 @@
             "value" : "화씨(°F)"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fahrenheit (°F)"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3063,6 +3369,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "날씨 데이터를 분석하지 못했습니다."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nie udało się przetworzyć danych pogodowych."
           }
         },
         "pt" : {
@@ -3123,6 +3435,12 @@
             "value" : "양호"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dostateczna"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3179,6 +3497,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "체감 %@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Odczuwalna %@"
           }
         },
         "pt" : {
@@ -3239,6 +3563,12 @@
             "value" : "안개"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mgła"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3295,6 +3625,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "예보"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Prognoza"
           }
         },
         "pt" : {
@@ -3355,6 +3691,12 @@
             "value" : "어는 이슬비"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Marznąca mżawka"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3411,6 +3753,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "어는 비"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Marznący deszcz"
           }
         },
         "pt" : {
@@ -3471,6 +3819,12 @@
             "value" : "일반"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ogólne"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3527,6 +3881,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "현재 날씨 가져오기"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pobierz aktualną pogodę"
           }
         },
         "pt" : {
@@ -3587,6 +3947,12 @@
             "value" : "예보 가져오기"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pobierz prognozę"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3643,6 +4009,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "기온 가져오기"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pobierz temperaturę"
           }
         },
         "pt" : {
@@ -3703,6 +4075,12 @@
             "value" : "현재 기온을 가져옵니다."
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pobierz aktualną temperaturę."
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3759,6 +4137,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "현재 날씨 상태를 가져옵니다."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pobierz aktualne warunki pogodowe."
           }
         },
         "pt" : {
@@ -3819,6 +4203,12 @@
             "value" : "오늘의 일기예보를 가져옵니다."
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pobierz dzisiejszą prognozę pogody."
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3875,6 +4265,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "위치 가져오는 중…"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pobieranie lokalizacji…"
           }
         },
         "pt" : {
@@ -3935,6 +4331,12 @@
             "value" : "좋음"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dobra"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3991,6 +4393,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "위치 접근 권한 허용"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Zezwól na dostęp do lokalizacji"
           }
         },
         "pt" : {
@@ -4051,6 +4459,12 @@
             "value" : "목초"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Trawy"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4107,6 +4521,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "목초 꽃가루"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pyłek traw"
           }
         },
         "pt" : {
@@ -4167,6 +4587,12 @@
             "value" : "위험"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Niebezpieczna"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4223,6 +4649,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "폭우"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Silny deszcz"
           }
         },
         "pt" : {
@@ -4283,6 +4715,12 @@
             "value" : "강한 소나기"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Silne przelotne opady"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4339,6 +4777,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "폭설"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Silny śnieg"
           }
         },
         "pt" : {
@@ -4399,6 +4843,12 @@
             "value" : "숨긴 카드는 데이터가 있어도 표시되지 않습니다. 카드는 관련이 없을 때 계속 자동으로 숨겨집니다."
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ukryte karty nie będą wyświetlane, nawet gdy dane są dostępne. Karty są też automatycznie ukrywane, gdy nie są istotne."
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4455,6 +4905,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "높음"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Wysoki"
           }
         },
         "pt" : {
@@ -4515,6 +4971,12 @@
             "value" : "시간별:"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Co godzinę:"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4571,6 +5033,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "습도"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Wilgotność"
           }
         },
         "pt" : {
@@ -4631,6 +5099,12 @@
             "value" : "아이콘 및 체감 온도"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ikona i temperatura odczuwalna"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4687,6 +5161,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "아이콘 및 기온"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ikona i temperatura"
           }
         },
         "pt" : {
@@ -4747,6 +5227,12 @@
             "value" : "아이콘만"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tylko ikona"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4803,6 +5289,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "아이콘, 기온 및 날씨 상태"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ikona, temperatura i warunki"
           }
         },
         "pt" : {
@@ -4863,6 +5355,12 @@
             "value" : "지수"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Indeks"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4919,6 +5417,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "강도"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Intensywność"
           }
         },
         "pt" : {
@@ -4985,6 +5489,12 @@
             "value" : "%2$@의 현재 기온은 %1$@입니다."
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "W %2$@ jest %1$@."
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5041,6 +5551,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "로그인 시 실행"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Uruchom przy logowaniu"
           }
         },
         "pt" : {
@@ -5101,6 +5617,12 @@
             "value" : "위치 확인 중…"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lokalizowanie…"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5157,6 +5679,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "위치"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lokalizacja"
           }
         },
         "pt" : {
@@ -5217,6 +5745,12 @@
             "value" : "위치 접근이 거부됨"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Odmowa dostępu do lokalizacji"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5273,6 +5807,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "위치 접근이 거부되었습니다. 시스템 설정 > 개인 정보 보호 및 보안 > 위치 서비스에서 활성화하세요."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Odmówiono dostępu do lokalizacji. Włącz go w Ustawieniach systemowych > Prywatność i ochrona > Usługi lokalizacji."
           }
         },
         "pt" : {
@@ -5333,6 +5873,12 @@
             "value" : "위치를 사용할 수 없습니다."
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lokalizacja niedostępna."
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5389,6 +5935,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "위치: %@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lokalizacja: %@"
           }
         },
         "pt" : {
@@ -5449,6 +6001,12 @@
             "value" : "낮음"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Niski"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5505,6 +6063,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "대체로 맑음"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Przeważnie bezchmurnie"
           }
         },
         "pt" : {
@@ -5565,6 +6129,12 @@
             "value" : "메뉴 막대 표시"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Wyświetlanie na pasku menu"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5621,6 +6191,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "경미"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Niewielkie"
           }
         },
         "pt" : {
@@ -5681,6 +6257,12 @@
             "value" : "보통"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Umiarkowany"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5737,6 +6319,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "쑥"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bylica"
           }
         },
         "pt" : {
@@ -5797,6 +6385,12 @@
             "value" : "쑥 꽃가루"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pyłek bylicy"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5853,6 +6447,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "북"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "N"
           }
         },
         "pt" : {
@@ -5913,6 +6513,12 @@
             "value" : "북동"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "NE"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5969,6 +6575,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "네트워크 오류: %@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Błąd sieci: %@"
           }
         },
         "pt" : {
@@ -6029,6 +6641,12 @@
             "value" : "강수 예보 없음"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Brak opadów"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6085,6 +6703,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "향후 몇 시간 동안 비 예보가 없습니다."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "W najbliższych godzinach nie przewiduje się deszczu."
           }
         },
         "pt" : {
@@ -6145,6 +6769,12 @@
             "value" : "결과 없음"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nie znaleziono wyników"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6201,6 +6831,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "날씨 데이터가 없습니다. 먼저 Cirrus를 여세요."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Brak danych pogodowych. Najpierw otwórz Cirrus."
           }
         },
         "pt" : {
@@ -6261,6 +6897,12 @@
             "value" : "알림"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Powiadomienia"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6317,6 +6959,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "지금"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Teraz"
           }
         },
         "pt" : {
@@ -6377,6 +7025,12 @@
             "value" : "북서"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "NW"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6433,6 +7087,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "올리브"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Oliwka"
           }
         },
         "pt" : {
@@ -6493,6 +7153,12 @@
             "value" : "올리브 꽃가루"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pyłek oliwki"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6546,6 +7212,12 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo"
+          }
+        },
+        "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Open-Meteo"
@@ -6609,6 +7281,12 @@
             "value" : "Open-Meteo는 API 키 없이 무료 날씨 데이터를 제공합니다. 데이터는 각국 기상청에서 제공됩니다."
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo udostępnia bezpłatne dane pogodowe bez konieczności podawania klucza API. Dane pochodzą z krajowych służb meteorologicznych."
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6665,6 +7343,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "오존"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ozon"
           }
         },
         "pt" : {
@@ -6725,6 +7409,12 @@
             "value" : "부분적으로 흐림"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Częściowe zachmurzenie"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6783,6 +7473,12 @@
             "value" : "고정된 위치"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Przypięta lokalizacja"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6836,6 +7532,12 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM2.5"
+          }
+        },
+        "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "PM2.5"
@@ -6899,6 +7601,12 @@
             "value" : "PM10"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM10"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6955,6 +7663,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "꽃가루"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pyłki"
           }
         },
         "pt" : {
@@ -7015,6 +7729,12 @@
             "value" : "꽃가루 경보"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Alert pyłkowy"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7071,6 +7791,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "나쁨"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Zła"
           }
         },
         "pt" : {
@@ -7131,6 +7857,12 @@
             "value" : "향후 한 시간 강수량(mm/h)"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Opady w ciągu godziny (mm/h)"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7187,6 +7919,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "기압"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ciśnienie"
           }
         },
         "pt" : {
@@ -7247,6 +7985,12 @@
             "value" : "제공자"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dostawca"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7303,6 +8047,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus 종료"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Zakończ Cirrus"
           }
         },
         "pt" : {
@@ -7363,6 +8113,12 @@
             "value" : "돼지풀"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ambrozja"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7419,6 +8175,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "돼지풀 꽃가루"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pyłek ambrozji"
           }
         },
         "pt" : {
@@ -7479,6 +8241,12 @@
             "value" : "비"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "deszcz"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7535,6 +8303,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "비"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Deszcz"
           }
         },
         "pt" : {
@@ -7595,6 +8369,12 @@
             "value" : "비 예상"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Spodziewany deszcz"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7651,6 +8431,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%@경 비 예상"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Deszcz oczekiwany około %@"
           }
         },
         "pt" : {
@@ -7711,6 +8497,12 @@
             "value" : "%@경에 비가 예상됩니다."
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Deszcz jest spodziewany około %@."
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7767,6 +8559,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "새로고침 간격"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Interwał odświeżania"
           }
         },
         "pt" : {
@@ -7827,6 +8625,12 @@
             "value" : "날씨 새로고침"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Odśwież pogodę"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7883,6 +8687,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "제거"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Usuń"
           }
         },
         "pt" : {
@@ -7943,6 +8753,12 @@
             "value" : "즐겨찾기에서 %@ 제거"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Usuń %@ z ulubionych"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7999,6 +8815,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "즐겨찾기에서 제거"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Usuń z ulubionych"
           }
         },
         "pt" : {
@@ -8059,6 +8881,12 @@
             "value" : "다시 시도"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ponów"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8115,6 +8943,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "남"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "S"
           }
         },
         "pt" : {
@@ -8175,6 +9009,12 @@
             "value" : "남동"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "SE"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8231,6 +9071,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "도시 검색…"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Wyszukaj miasto…"
           }
         },
         "pt" : {
@@ -8291,6 +9137,12 @@
             "value" : "위치 검색"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Wyszukaj lokalizację"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8347,6 +9199,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "설정…"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ustawienia…"
           }
         },
         "pt" : {
@@ -8407,6 +9265,12 @@
             "value" : "심각"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Poważne"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8463,6 +9327,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "대기질 표시"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pokaż jakość powietrza"
           }
         },
         "pt" : {
@@ -8523,6 +9393,12 @@
             "value" : "소나기"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Przelotne opady"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8579,6 +9455,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "진눈깨비"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Deszcz ze śniegiem"
           }
         },
         "pt" : {
@@ -8639,6 +9521,12 @@
             "value" : "눈"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "śnieg"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8695,6 +9583,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "눈"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Śnieg"
           }
         },
         "pt" : {
@@ -8755,6 +9649,12 @@
             "value" : "적설량"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pokrywa śnieżna"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8811,6 +9711,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "소낙눈"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Przelotne opady śniegu"
           }
         },
         "pt" : {
@@ -8871,6 +9777,12 @@
             "value" : "일출"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Wschód słońca"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8927,6 +9839,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "일몰"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Zachód słońca"
           }
         },
         "pt" : {
@@ -8987,6 +9905,12 @@
             "value" : "남서"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "SW"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9043,6 +9967,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "기온"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Temperatura"
           }
         },
         "pt" : {
@@ -9205,6 +10135,42 @@
             }
           }
         },
+        "pl" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Szansa na deszcz około %2$@ wynosi %1$lld%%."
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Szansa na deszcz około %2$@ wynosi %1$lld%%."
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Szansa na deszcz około %2$@ wynosi %1$lld%%."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Szansa na deszcz około %2$@ wynosi %1$lld%%."
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Szansa na deszcz około %2$@ wynosi %1$lld%%."
+                }
+              }
+            }
+          }
+        },
         "pt" : {
           "variations" : {
             "plural" : {
@@ -9323,6 +10289,12 @@
             "value" : "뇌우"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Burza"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9379,6 +10351,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "우박을 동반한 뇌우"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Burza z gradem"
           }
         },
         "pt" : {
@@ -9439,6 +10417,12 @@
             "value" : "시간"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Godzina"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9495,6 +10479,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "오늘"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dziś"
           }
         },
         "pt" : {
@@ -9555,6 +10545,12 @@
             "value" : "요청이 너무 많습니다. 잠시 기다려 주세요."
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Zbyt wiele żądań. Poczekaj chwilę."
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9611,6 +10607,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%@까지"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Do %@"
           }
         },
         "pt" : {
@@ -9671,6 +10673,12 @@
             "value" : "현재 위치 사용"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Użyj bieżącej lokalizacji"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9727,6 +10735,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "자외선 지수"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Indeks UV"
           }
         },
         "pt" : {
@@ -9787,6 +10801,12 @@
             "value" : "값"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Wartość"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9843,6 +10863,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "매우 높음"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bardzo wysoki"
           }
         },
         "pt" : {
@@ -9903,6 +10929,12 @@
             "value" : "매우 나쁨"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bardzo zła"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9959,6 +10991,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "가시거리"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Widoczność"
           }
         },
         "pt" : {
@@ -10019,6 +11057,12 @@
             "value" : "서"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "W"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10075,6 +11119,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "날씨"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pogoda"
           }
         },
         "pt" : {
@@ -10135,6 +11185,12 @@
             "value" : "날씨 데이터 제공자"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dostawca pogody"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10191,6 +11247,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "비가 올까요"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Czy będzie padać"
           }
         },
         "pt" : {
@@ -10251,6 +11313,12 @@
             "value" : "바람"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Wiatr"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10309,6 +11377,12 @@
             "value" : "네, 지금 비가 내리고 있습니다."
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tak, teraz pada deszcz."
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10365,6 +11439,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "메뉴 막대 앱을 위한 짧은 날씨 요약을 작성합니다. 한국어로 작성하세요. 위치 이름은 언급하지 마세요. “흐림, 15시경 갬” 또는 “오전에 비, 오후에 갬”처럼 날씨 상태를 자연스럽게 표현하세요. 무엇이 언제 바뀌는지에 집중하세요. 한 문장으로. 이모지 사용 금지. 백분율 사용 금지. 꽃가루나 대기질은 나쁠 때만 언급하세요."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Piszesz krótkie podsumowania pogody dla aplikacji w pasku menu. Pisz po polsku. Nie wymieniaj nazwy lokalizacji. Opisuj warunki w naturalny sposób, na przykład „Pochmurno, przejaśnienia około 15:00” lub „Deszcz rano, przejaśnienia po południu”. Skup się na tym, co się zmienia i kiedy. Jedno zdanie. Bez emoji. Bez procentów. Wspominaj o pyłkach lub jakości powietrza tylko wtedy, gdy są złe."
           }
         },
         "pt" : {

@@ -47,6 +47,12 @@
             "value" : "Cirrus"
           }
         },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
         "pt" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -96,6 +102,12 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
+        },
+        "pl" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : ""
@@ -165,6 +177,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus는 현재 위치의 날씨를 표시하기 위해 위치를 사용합니다."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus używa Twojej lokalizacji, aby wyświetlać lokalne warunki pogodowe."
           }
         },
         "pt" : {

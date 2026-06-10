@@ -74,6 +74,16 @@
             ]
           }
         },
+        "pl" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Jaka jest prognoza pogody w ${applicationName}",
+              "Pogoda na dziś w ${applicationName}",
+              "Prognoza pogody w ${applicationName}"
+            ]
+          }
+        },
         "pt" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -176,6 +186,16 @@
               "${applicationName}에서 기온 알려줘",
               "${applicationName}에서 지금 얼마나 더워",
               "${applicationName}에서 지금 얼마나 추워"
+            ]
+          }
+        },
+        "pl" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Jaka jest temperatura w ${applicationName}",
+              "Jak ciepło jest w ${applicationName}",
+              "Jak zimno jest w ${applicationName}"
             ]
           }
         },
@@ -284,6 +304,16 @@
             ]
           }
         },
+        "pl" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Jaka jest pogoda w ${applicationName}",
+              "Aktualna pogoda w ${applicationName}",
+              "Jaka jest teraz pogoda w ${applicationName}"
+            ]
+          }
+        },
         "pt" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -386,6 +416,16 @@
               "${applicationName}에서 비 와",
               "${applicationName}에서 오늘 비 와",
               "${applicationName}에서 우산 필요해"
+            ]
+          }
+        },
+        "pl" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Czy będzie padać w ${applicationName}",
+              "Czy dziś będzie deszcz w ${applicationName}",
+              "Czy potrzebuję parasola w ${applicationName}"
             ]
           }
         },
