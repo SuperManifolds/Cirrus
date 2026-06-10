@@ -164,6 +164,16 @@
             ]
           }
         },
+        "uk" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Який прогноз погоди у ${applicationName}",
+              "Погода на сьогодні у ${applicationName}",
+              "Прогноз погоди у ${applicationName}"
+            ]
+          }
+        },
         "vi" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -346,6 +356,16 @@
               "${applicationName} uygulamasında sıcaklık kaç derece",
               "${applicationName} uygulamasında hava ne kadar sıcak",
               "${applicationName} uygulamasında hava ne kadar soğuk"
+            ]
+          }
+        },
+        "uk" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Яка температура у ${applicationName}",
+              "Наскільки тепло у ${applicationName}",
+              "Наскільки холодно у ${applicationName}"
             ]
           }
         },
@@ -534,6 +554,16 @@
             ]
           }
         },
+        "uk" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Яка погода у ${applicationName}",
+              "Поточна погода у ${applicationName}",
+              "Яка зараз погода у ${applicationName}"
+            ]
+          }
+        },
         "vi" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -716,6 +746,16 @@
               "${applicationName} uygulamasında yağmur yağacak mı",
               "${applicationName} uygulamasında bugün yağmur yağacak mı",
               "${applicationName} uygulamasında şemsiye gerekli mi"
+            ]
+          }
+        },
+        "uk" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Чи буде дощ у ${applicationName}",
+              "Чи піде сьогодні дощ у ${applicationName}",
+              "Чи потрібна парасолька у ${applicationName}"
             ]
           }
         },

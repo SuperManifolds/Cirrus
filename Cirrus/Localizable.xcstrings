@@ -93,6 +93,12 @@
             "value" : ""
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -199,6 +205,12 @@
             "value" : " "
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " "
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -300,6 +312,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " · "
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : " · "
@@ -417,6 +435,12 @@
             "value" : "%1$@ %2$@"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ %2$@"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -527,6 +551,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%2$@'den sonra da %1$@ devam ediyor"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ триватиме після %2$@"
           }
         },
         "vi" : {
@@ -641,6 +671,12 @@
             "value" : "%2$@ civarında %1$@ bekleniyor"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ очікується близько %2$@"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -753,6 +789,12 @@
             "value" : "%1$@, yaklaşık %2$@ kadar"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ приблизно до %2$@"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -860,6 +902,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@, %2$@"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@, %2$@"
@@ -977,6 +1025,12 @@
             "value" : "%1$@, %2$@, hissedilen %3$@"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@, %2$@, відчувається як %3$@"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1084,6 +1138,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@: %2$@"
@@ -1201,6 +1261,12 @@
             "value" : "%1$@: %2$@, %3$@. Hissedilen %4$@."
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@, %3$@. Відчувається як %4$@."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1311,6 +1377,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@: %2$@, en yüksek %3$@, en düşük %4$@.%5$@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@, макс. %3$@, мін. %4$@.%5$@"
           }
         },
         "vi" : {
@@ -1425,6 +1497,12 @@
             "value" : "%1$@: Şu anda %2$@."
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: Зараз %2$@."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1526,6 +1604,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld%%"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%lld%%"
@@ -1637,6 +1721,12 @@
             "value" : "5 dakika"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "5 хвилин"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1741,6 +1831,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "10 dakika"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "10 хвилин"
           }
         },
         "vi" : {
@@ -1849,6 +1945,12 @@
             "value" : "15 dakika"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "15 хвилин"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1953,6 +2055,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "30 dakika"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "30 хвилин"
           }
         },
         "vi" : {
@@ -2061,6 +2169,12 @@
             "value" : "Favorilere ekle"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Додати до обраного"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2165,6 +2279,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Yapay Zekâ Hava Durumu Özeti"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Зведення погоди від ШІ"
           }
         },
         "vi" : {
@@ -2273,6 +2393,12 @@
             "value" : "Hava kalitesi"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Якість повітря"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2377,6 +2503,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Kızılağaç"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Вільха"
           }
         },
         "vi" : {
@@ -2485,6 +2617,12 @@
             "value" : "Kızılağaç poleni"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пилок вільхи"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2591,6 +2729,12 @@
             "value" : "Uyarı"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Попередження"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2692,6 +2836,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit"
@@ -2801,6 +2951,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit, Apple Developer üyeliği gerektirir. Ayda en fazla 500.000 API çağrısı sağlar."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit потребує членства в Apple Developer. Надає до 500 000 викликів API на місяць."
           }
         },
         "vi" : {
@@ -2917,6 +3073,12 @@
             "value" : "Orta"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Помірна"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3021,6 +3183,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Huş"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Береза"
           }
         },
         "vi" : {
@@ -3129,6 +3297,12 @@
             "value" : "Huş poleni"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пилок берези"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3233,6 +3407,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Kartlar"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Картки"
           }
         },
         "vi" : {
@@ -3341,6 +3521,12 @@
             "value" : "Santigrat (°C)"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Цельсій (°C)"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3445,6 +3631,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Güncellemeleri Denetle…"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Перевірити оновлення…"
           }
         },
         "vi" : {
@@ -3553,6 +3745,12 @@
             "value" : "Yağmur bekleniyor mu kontrol eder."
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Перевірити, чи очікується дощ."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3654,6 +3852,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus"
@@ -3765,6 +3969,12 @@
             "value" : "Cirrus çalışmıyor."
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus не запущено."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3869,6 +4079,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus Hava Durumu"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus Погода"
           }
         },
         "vi" : {
@@ -3977,6 +4193,12 @@
             "value" : "Şehir adı…"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Назва міста…"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4081,6 +4303,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Açık"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ясно"
           }
         },
         "vi" : {
@@ -4189,6 +4417,12 @@
             "value" : "Bulut örtüsü"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Хмарність"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4293,6 +4527,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Bulutlu"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Хмарно"
           }
         },
         "vi" : {
@@ -4401,6 +4641,12 @@
             "value" : "Renkli menü çubuğu simgesi"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Кольоровий значок у рядку меню"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4505,6 +4751,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Mevcut konum"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Поточне місце"
           }
         },
         "vi" : {
@@ -4613,6 +4865,12 @@
             "value" : "Mevcut hava durumu"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Поточна погода"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4717,6 +4975,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Çiy noktası"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Точка роси"
           }
         },
         "vi" : {
@@ -4825,6 +5089,12 @@
             "value" : "Genişletmek veya daraltmak için çift dokunun"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Двічі торкніться, щоб розгорнути або згорнути"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4929,6 +5199,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Konum aramak için çift dokunun"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Двічі торкніться, щоб знайти місце"
           }
         },
         "vi" : {
@@ -5037,6 +5313,12 @@
             "value" : "Çiseleme"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Мряка"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5141,6 +5423,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "D"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Сх"
           }
         },
         "vi" : {
@@ -5249,6 +5537,12 @@
             "value" : "Sistem Ayarları’nda etkinleştirin veya yukarıdan bir şehir arayın."
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Увімкніть у Системних параметрах або знайдіть місто вище."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5353,6 +5647,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Aşırı"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Екстремальний"
           }
         },
         "vi" : {
@@ -5461,6 +5761,12 @@
             "value" : "Fahrenhayt (°F)"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Фаренгейт (°F)"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5565,6 +5871,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Hava durumu verileri ayrıştırılamadı."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Не вдалося обробити дані про погоду."
           }
         },
         "vi" : {
@@ -5673,6 +5985,12 @@
             "value" : "Makul"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Задовільна"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5777,6 +6095,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Hissedilen %@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Відчувається як %@"
           }
         },
         "vi" : {
@@ -5885,6 +6209,12 @@
             "value" : "Sisli"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Туман"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5989,6 +6319,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Tahmin"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Прогноз"
           }
         },
         "vi" : {
@@ -6097,6 +6433,12 @@
             "value" : "Dondurucu çiseleme"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Льодяна мряка"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6201,6 +6543,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Dondurucu yağmur"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Льодяний дощ"
           }
         },
         "vi" : {
@@ -6309,6 +6657,12 @@
             "value" : "Genel"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Загальні"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6413,6 +6767,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Mevcut Hava Durumunu Al"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Отримати поточну погоду"
           }
         },
         "vi" : {
@@ -6521,6 +6881,12 @@
             "value" : "Tahmini Al"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Отримати прогноз"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6625,6 +6991,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Sıcaklığı Al"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Отримати температуру"
           }
         },
         "vi" : {
@@ -6733,6 +7105,12 @@
             "value" : "Mevcut sıcaklığı alır."
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Отримати поточну температуру."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6837,6 +7215,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Mevcut hava durumu koşullarını alır."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Отримати поточні погодні умови."
           }
         },
         "vi" : {
@@ -6945,6 +7329,12 @@
             "value" : "Bugünün hava durumu tahminini alır."
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Отримати прогноз погоди на сьогодні."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7049,6 +7439,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Konumunuz alınıyor…"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Отримання місцезнаходження…"
           }
         },
         "vi" : {
@@ -7157,6 +7553,12 @@
             "value" : "İyi"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Добра"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7261,6 +7663,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Konum erişimine izin ver"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Надати доступ до місцезнаходження"
           }
         },
         "vi" : {
@@ -7369,6 +7777,12 @@
             "value" : "Çimen"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Злаки"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7473,6 +7887,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Çimen poleni"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пилок злаків"
           }
         },
         "vi" : {
@@ -7581,6 +8001,12 @@
             "value" : "Tehlikeli"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Небезпечна"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7685,6 +8111,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Şiddetli yağmur"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Сильний дощ"
           }
         },
         "vi" : {
@@ -7793,6 +8225,12 @@
             "value" : "Şiddetli sağanak"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Сильні зливи"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7897,6 +8335,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Yoğun kar"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Сильний сніг"
           }
         },
         "vi" : {
@@ -8005,6 +8449,12 @@
             "value" : "Gizlenen kartlar, veri olsa bile gösterilmez. Kartlar, ilgili olmadığında yine de otomatik olarak gizlenir."
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Приховані картки не відображатимуться, навіть якщо дані доступні. Картки також автоматично приховуються, коли вони неактуальні."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8109,6 +8559,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Yüksek"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Високий"
           }
         },
         "vi" : {
@@ -8217,6 +8673,12 @@
             "value" : "Saatlik:"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Щогодини:"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8321,6 +8783,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Nem"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Вологість"
           }
         },
         "vi" : {
@@ -8429,6 +8897,12 @@
             "value" : "Simge ve hissedilen sıcaklık"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Значок і відчутна температура"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8533,6 +9007,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Simge ve sıcaklık"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Значок і температура"
           }
         },
         "vi" : {
@@ -8641,6 +9121,12 @@
             "value" : "Yalnızca simge"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Лише значок"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8745,6 +9231,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Simge, sıcaklık ve durum"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Значок, температура та стан"
           }
         },
         "vi" : {
@@ -8853,6 +9345,12 @@
             "value" : "İndeks"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Індекс"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8957,6 +9455,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Yoğunluk"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Інтенсивність"
           }
         },
         "vi" : {
@@ -9071,6 +9575,12 @@
             "value" : "%2$@'de %1$@."
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "У %2$@ зараз %1$@."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9175,6 +9685,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Girişte başlat"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Запускати під час входу"
           }
         },
         "vi" : {
@@ -9283,6 +9799,12 @@
             "value" : "Konumlandırılıyor…"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Визначення місця…"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9387,6 +9909,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Konum"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Місце"
           }
         },
         "vi" : {
@@ -9495,6 +10023,12 @@
             "value" : "Konum erişimi reddedildi"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Доступ до місцезнаходження заборонено"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9599,6 +10133,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Konum erişimi reddedildi. Sistem Ayarları > Gizlilik ve Güvenlik > Konum Servisleri’nde etkinleştirin."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Доступ до місцезнаходження заборонено. Увімкніть його в меню Системні параметри > Конфіденційність і безпека > Служби геолокації."
           }
         },
         "vi" : {
@@ -9707,6 +10247,12 @@
             "value" : "Konum kullanılamıyor."
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Місцезнаходження недоступне."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9811,6 +10357,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Konum: %@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Місце: %@"
           }
         },
         "vi" : {
@@ -9919,6 +10471,12 @@
             "value" : "Düşük"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Низький"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10023,6 +10581,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Çoğunlukla açık"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Переважно ясно"
           }
         },
         "vi" : {
@@ -10131,6 +10695,12 @@
             "value" : "Menü çubuğu görünümü"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Відображення в рядку меню"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10235,6 +10805,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Hafif"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Незначний"
           }
         },
         "vi" : {
@@ -10343,6 +10919,12 @@
             "value" : "Orta"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Помірний"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10447,6 +11029,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pelin"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Полин"
           }
         },
         "vi" : {
@@ -10555,6 +11143,12 @@
             "value" : "Pelin poleni"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пилок полину"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10659,6 +11253,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "K"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пн"
           }
         },
         "vi" : {
@@ -10767,6 +11367,12 @@
             "value" : "KD"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пн-Сх"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10871,6 +11477,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ağ hatası: %@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Помилка мережі: %@"
           }
         },
         "vi" : {
@@ -10979,6 +11591,12 @@
             "value" : "Yağış beklenmiyor"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Опадів не очікується"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11083,6 +11701,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Önümüzdeki saatlerde yağmur beklenmiyor."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Найближчими годинами дощу не очікується."
           }
         },
         "vi" : {
@@ -11191,6 +11815,12 @@
             "value" : "Sonuç bulunamadı"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Нічого не знайдено"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11295,6 +11925,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Hava durumu verisi yok. Önce Cirrus'u açın."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Немає даних про погоду. Спершу відкрийте Cirrus."
           }
         },
         "vi" : {
@@ -11403,6 +12039,12 @@
             "value" : "Bildirimler"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Сповіщення"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11507,6 +12149,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Şimdi"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Зараз"
           }
         },
         "vi" : {
@@ -11615,6 +12263,12 @@
             "value" : "KB"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пн-Зх"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11719,6 +12373,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Zeytin"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Олива"
           }
         },
         "vi" : {
@@ -11827,6 +12487,12 @@
             "value" : "Zeytin poleni"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пилок оливи"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11928,6 +12594,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Open-Meteo"
@@ -12039,6 +12711,12 @@
             "value" : "Open-Meteo, API anahtarı gerektirmeden ücretsiz hava durumu verileri sağlar. Veriler ulusal meteoroloji servislerinden alınır."
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo надає безкоштовні дані про погоду без потреби в ключі API. Дані надходять від національних метеорологічних служб."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12143,6 +12821,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ozon"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Озон"
           }
         },
         "vi" : {
@@ -12251,6 +12935,12 @@
             "value" : "Parçalı bulutlu"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Мінлива хмарність"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12357,6 +13047,12 @@
             "value" : "Sabitlenmiş konum"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Закріплене місце"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12458,6 +13154,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM2.5"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "PM2.5"
@@ -12569,6 +13271,12 @@
             "value" : "PM10"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM10"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12673,6 +13381,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Polen"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пилок"
           }
         },
         "vi" : {
@@ -12781,6 +13495,12 @@
             "value" : "Polen uyarısı"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Попередження про пилок"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12885,6 +13605,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Kötü"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Погана"
           }
         },
         "vi" : {
@@ -12993,6 +13719,12 @@
             "value" : "Önümüzdeki saat yağışı (mm/sa)"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Опади наступної години (мм/год)"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13097,6 +13829,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Basınç"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Тиск"
           }
         },
         "vi" : {
@@ -13205,6 +13943,12 @@
             "value" : "Sağlayıcı"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Постачальник"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13309,6 +14053,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus’tan Çık"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Вийти з Cirrus"
           }
         },
         "vi" : {
@@ -13417,6 +14167,12 @@
             "value" : "Ambrozya"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Амброзія"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13521,6 +14277,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ambrozya poleni"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пилок амброзії"
           }
         },
         "vi" : {
@@ -13629,6 +14391,12 @@
             "value" : "yağmur"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "дощ"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13733,6 +14501,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Yağmur"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Дощ"
           }
         },
         "vi" : {
@@ -13841,6 +14615,12 @@
             "value" : "Yağmur bekleniyor"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Очікується дощ"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13945,6 +14725,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%@ civarında yağmur bekleniyor"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Дощ очікується близько %@"
           }
         },
         "vi" : {
@@ -14053,6 +14839,12 @@
             "value" : "%@ civarında yağmur bekleniyor."
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Очікується дощ близько %@."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -14157,6 +14949,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Yenileme aralığı"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Інтервал оновлення"
           }
         },
         "vi" : {
@@ -14265,6 +15063,12 @@
             "value" : "Hava durumunu yenile"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Оновити погоду"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -14369,6 +15173,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Kaldır"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Видалити"
           }
         },
         "vi" : {
@@ -14477,6 +15287,12 @@
             "value" : "%@ favorilerden çıkar"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Видалити %@ з обраного"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -14581,6 +15397,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Favorilerden çıkar"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Видалити з обраного"
           }
         },
         "vi" : {
@@ -14689,6 +15511,12 @@
             "value" : "Yeniden dene"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Повторити"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -14793,6 +15621,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "G"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пд"
           }
         },
         "vi" : {
@@ -14901,6 +15735,12 @@
             "value" : "GD"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пд-Сх"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -15005,6 +15845,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Şehir ara…"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пошук міста…"
           }
         },
         "vi" : {
@@ -15113,6 +15959,12 @@
             "value" : "Konum ara"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пошук місця"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -15217,6 +16069,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ayarlar…"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Налаштування…"
           }
         },
         "vi" : {
@@ -15325,6 +16183,12 @@
             "value" : "Şiddetli"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Серйозний"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -15429,6 +16293,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Hava kalitesini göster"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Показувати якість повітря"
           }
         },
         "vi" : {
@@ -15537,6 +16407,12 @@
             "value" : "Sağanak"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Зливи"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -15641,6 +16517,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Karla karışık yağmur"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Мокрий сніг"
           }
         },
         "vi" : {
@@ -15749,6 +16631,12 @@
             "value" : "kar"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "сніг"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -15853,6 +16741,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Kar"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Сніг"
           }
         },
         "vi" : {
@@ -15961,6 +16855,12 @@
             "value" : "Kar kalınlığı"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Глибина снігу"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -16065,6 +16965,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Kar sağanağı"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Снігопади"
           }
         },
         "vi" : {
@@ -16173,6 +17079,12 @@
             "value" : "Gün doğumu"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Схід сонця"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -16277,6 +17189,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Gün batımı"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Захід сонця"
           }
         },
         "vi" : {
@@ -16385,6 +17303,12 @@
             "value" : "GB"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Пд-Зх"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -16489,6 +17413,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Sıcaklık"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Температура"
           }
         },
         "vi" : {
@@ -16873,6 +17803,12 @@
             }
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Імовірність дощу близько %2$@ становить %1$lld%%."
+          }
+        },
         "vi" : {
           "variations" : {
             "plural" : {
@@ -17003,6 +17939,12 @@
             "value" : "Gök gürültülü fırtına"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Гроза"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -17107,6 +18049,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Dolu ile gök gürültülü fırtına"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Гроза з градом"
           }
         },
         "vi" : {
@@ -17215,6 +18163,12 @@
             "value" : "Saat"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Час"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -17319,6 +18273,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Bugün"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Сьогодні"
           }
         },
         "vi" : {
@@ -17427,6 +18387,12 @@
             "value" : "Çok fazla istek. Lütfen biraz bekleyin."
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Забагато запитів. Зачекайте хвилинку."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -17531,6 +18497,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%@ kadar"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "До %@"
           }
         },
         "vi" : {
@@ -17639,6 +18611,12 @@
             "value" : "Mevcut konumu kullan"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Використати поточне місце"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -17743,6 +18721,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "UV indeksi"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "УФ-індекс"
           }
         },
         "vi" : {
@@ -17851,6 +18835,12 @@
             "value" : "Değer"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Значення"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -17955,6 +18945,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Çok yüksek"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Дуже високий"
           }
         },
         "vi" : {
@@ -18063,6 +19059,12 @@
             "value" : "Çok kötü"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Дуже погана"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -18167,6 +19169,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Görüş mesafesi"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Видимість"
           }
         },
         "vi" : {
@@ -18275,6 +19283,12 @@
             "value" : "B"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Зх"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -18379,6 +19393,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Hava durumu"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Погода"
           }
         },
         "vi" : {
@@ -18487,6 +19507,12 @@
             "value" : "Hava durumu sağlayıcısı"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Постачальник погоди"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -18591,6 +19617,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Yağmur Yağacak mı"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Чи буде дощ"
           }
         },
         "vi" : {
@@ -18699,6 +19731,12 @@
             "value" : "Rüzgar"
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Вітер"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -18805,6 +19843,12 @@
             "value" : "Evet, şu anda yağmur yağıyor."
           }
         },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Так, зараз іде дощ."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -18909,6 +19953,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Bir menü çubuğu uygulaması için kısa hava durumu özetleri yazıyorsun. Türkçe yaz. Konum adından söz etme. Koşulları “Bulutlu, 15.00 civarında açılıyor” veya “Sabah yağmurlu, öğleden sonra açılıyor” gibi doğal bir şekilde betimle. Neyin ne zaman değiştiğine odaklan. Tek cümle. Emoji yok. Yüzde yok. Polen veya hava kalitesinden yalnızca kötüyse söz et."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ви пишете короткі зведення погоди для застосунку в рядку меню. Пишіть українською. Не згадуйте назву місця. Описуйте умови природно, наприклад «Хмарно, проясниться близько 15:00» або «Дощ зранку, вдень розгодиниться». Зосередьтеся на тому, що змінюється і коли. Одне речення. Без емодзі. Без відсотків. Згадуйте пилок або якість повітря лише тоді, коли вони погані."
           }
         },
         "vi" : {
