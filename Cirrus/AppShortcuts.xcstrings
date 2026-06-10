@@ -193,6 +193,16 @@
               "查看 ${applicationName} 的天气预报"
             ]
           }
+        },
+        "zh-Hant" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "${applicationName} 的天氣預報如何",
+              "${applicationName} 今天的天氣怎麼樣",
+              "查看 ${applicationName} 的天氣預報"
+            ]
+          }
         }
       }
     },
@@ -386,6 +396,16 @@
               "现在 ${applicationName} 的气温是多少",
               "${applicationName} 现在有多热",
               "${applicationName} 现在有多冷"
+            ]
+          }
+        },
+        "zh-Hant" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "${applicationName} 現在的氣溫是多少",
+              "${applicationName} 現在有多熱",
+              "${applicationName} 現在有多冷"
             ]
           }
         }
@@ -583,6 +603,16 @@
               "${applicationName} 现在天气怎么样"
             ]
           }
+        },
+        "zh-Hant" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "${applicationName} 的天氣怎麼樣",
+              "${applicationName} 目前的天氣如何",
+              "${applicationName} 現在天氣怎麼樣"
+            ]
+          }
         }
       }
     },
@@ -776,6 +806,16 @@
               "${applicationName} 会下雨吗",
               "${applicationName} 今天会下雨吗",
               "${applicationName} 需要带伞吗"
+            ]
+          }
+        },
+        "zh-Hant" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "${applicationName} 會下雨嗎",
+              "${applicationName} 今天會下雨嗎",
+              "${applicationName} 需要帶僘嗎"
             ]
           }
         }

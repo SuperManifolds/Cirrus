@@ -110,6 +110,12 @@
             "state" : "machine_translated",
             "value" : ""
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
         }
       }
     },
@@ -222,6 +228,12 @@
             "state" : "machine_translated",
             "value" : " "
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " "
+          }
         }
       }
     },
@@ -330,6 +342,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " · "
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : " · "
@@ -452,6 +470,12 @@
             "state" : "machine_translated",
             "value" : "%1$@ %2$@"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ %2$@"
+          }
         }
       }
     },
@@ -569,6 +593,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@ 将持续到 %2$@ 之后"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ 將持續到 %2$@ 之後"
           }
         }
       }
@@ -688,6 +718,12 @@
             "state" : "machine_translated",
             "value" : "预计 %2$@ 左右有%1$@"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "預計 %2$@ 左右會有 %1$@"
+          }
         }
       }
     },
@@ -806,6 +842,12 @@
             "state" : "machine_translated",
             "value" : "%1$@将持续到%2$@左右"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@持續到 %2$@左右"
+          }
         }
       }
     },
@@ -920,6 +962,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@，%2$@"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@，%2$@"
@@ -1042,6 +1090,12 @@
             "state" : "machine_translated",
             "value" : "%1$@，%2$@，体感 %3$@"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@，%2$@，體感 %3$@"
+          }
         }
       }
     },
@@ -1156,6 +1210,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@：%2$@"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@：%2$@"
@@ -1278,6 +1338,12 @@
             "state" : "machine_translated",
             "value" : "%1$@：%2$@，%3$@。体感 %4$@。"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@：%2$@，%3$@。體感 %4$@。"
+          }
         }
       }
     },
@@ -1392,6 +1458,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@：%2$@，最高 %3$@，最低 %4$@。%5$@"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@：%2$@，最高 %3$@，最低 %4$@。%5$@"
@@ -1514,6 +1586,12 @@
             "state" : "machine_translated",
             "value" : "%1$@：当前 %2$@。"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@：目前 %2$@。"
+          }
         }
       }
     },
@@ -1622,6 +1700,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld%%"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%lld%%"
@@ -1738,6 +1822,12 @@
             "state" : "machine_translated",
             "value" : "5 分钟"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "5 分鐘"
+          }
         }
       }
     },
@@ -1849,6 +1939,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "10 分钟"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "10 分鐘"
           }
         }
       }
@@ -1962,6 +2058,12 @@
             "state" : "machine_translated",
             "value" : "15 分钟"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "15 分鐘"
+          }
         }
       }
     },
@@ -2073,6 +2175,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "30 分钟"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "30 分鐘"
           }
         }
       }
@@ -2186,6 +2294,12 @@
             "state" : "machine_translated",
             "value" : "添加到收藏"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "加入我的最愛"
+          }
         }
       }
     },
@@ -2297,6 +2411,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "AI 天气摘要"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AI 天氣摘要"
           }
         }
       }
@@ -2410,6 +2530,12 @@
             "state" : "machine_translated",
             "value" : "空气质量"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "空氣品質"
+          }
         }
       }
     },
@@ -2521,6 +2647,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "桤木"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "榿木"
           }
         }
       }
@@ -2634,6 +2766,12 @@
             "state" : "machine_translated",
             "value" : "桤木花粉"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "榿木花粉"
+          }
         }
       }
     },
@@ -2746,6 +2884,12 @@
             "state" : "machine_translated",
             "value" : "警报"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "警報"
+          }
         }
       }
     },
@@ -2854,6 +2998,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit"
@@ -2969,6 +3119,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit 需要 Apple Developer 会员资格。每月最多提供 500,000 次 API 调用。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit 需要 Apple Developer 會員資格。每月最多提供 500,000 次 API 呼叫。"
           }
         }
       }
@@ -3090,6 +3246,12 @@
             "state" : "machine_translated",
             "value" : "中等"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "中等"
+          }
         }
       }
     },
@@ -3201,6 +3363,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "桦树"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "樺樹"
           }
         }
       }
@@ -3314,6 +3482,12 @@
             "state" : "machine_translated",
             "value" : "桦树花粉"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "樺樹花粉"
+          }
         }
       }
     },
@@ -3422,6 +3596,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "卡片"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "卡片"
@@ -3538,6 +3718,12 @@
             "state" : "machine_translated",
             "value" : "摄氏度（°C）"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "攝氏（°C）"
+          }
         }
       }
     },
@@ -3649,6 +3835,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "检查更新…"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "檢查更新…"
           }
         }
       }
@@ -3762,6 +3954,12 @@
             "state" : "machine_translated",
             "value" : "检查是否会下雨。"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "檢查是否會下雨。"
+          }
         }
       }
     },
@@ -3870,6 +4068,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus"
@@ -3986,6 +4190,12 @@
             "state" : "machine_translated",
             "value" : "Cirrus 未在运行。"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus 未在執行。"
+          }
         }
       }
     },
@@ -4097,6 +4307,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus 天气"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus 天氣"
           }
         }
       }
@@ -4210,6 +4426,12 @@
             "state" : "machine_translated",
             "value" : "城市名称…"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "城市名稱…"
+          }
         }
       }
     },
@@ -4318,6 +4540,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "晴"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "晴"
@@ -4434,6 +4662,12 @@
             "state" : "machine_translated",
             "value" : "云量"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雲量"
+          }
         }
       }
     },
@@ -4545,6 +4779,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "多云"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "多雲"
           }
         }
       }
@@ -4658,6 +4898,12 @@
             "state" : "machine_translated",
             "value" : "彩色菜单栏图标"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "彩色選單列圖示"
+          }
         }
       }
     },
@@ -4769,6 +5015,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "当前位置"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "目前位置"
           }
         }
       }
@@ -4882,6 +5134,12 @@
             "state" : "machine_translated",
             "value" : "当前天气"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "目前天氣"
+          }
         }
       }
     },
@@ -4993,6 +5251,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "露点"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "露點"
           }
         }
       }
@@ -5106,6 +5370,12 @@
             "state" : "machine_translated",
             "value" : "双击以展开或收起"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "點兩下以展開或收合"
+          }
         }
       }
     },
@@ -5218,6 +5488,12 @@
             "state" : "machine_translated",
             "value" : "双击以搜索位置"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "點兩下以搜尋位置"
+          }
         }
       }
     },
@@ -5326,6 +5602,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "毛毛雨"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "毛毛雨"
@@ -5442,6 +5724,12 @@
             "state" : "machine_translated",
             "value" : "东"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "東"
+          }
         }
       }
     },
@@ -5553,6 +5841,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "在「系统设置」中启用，或在上方搜索城市。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "請在「系統設定」中啟用，或在上方搜尋城市。"
           }
         }
       }
@@ -5666,6 +5960,12 @@
             "state" : "machine_translated",
             "value" : "极端"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "極端"
+          }
         }
       }
     },
@@ -5777,6 +6077,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "华氏度（°F）"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "華氏（°F）"
           }
         }
       }
@@ -5890,6 +6196,12 @@
             "state" : "machine_translated",
             "value" : "无法解析天气数据。"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "無法解析天氣資料。"
+          }
         }
       }
     },
@@ -5998,6 +6310,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "尚可"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "尚可"
@@ -6114,6 +6432,12 @@
             "state" : "machine_translated",
             "value" : "体感 %@"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "體感 %@"
+          }
         }
       }
     },
@@ -6225,6 +6549,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "有雾"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "有霧"
           }
         }
       }
@@ -6338,6 +6668,12 @@
             "state" : "machine_translated",
             "value" : "预报"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "預報"
+          }
         }
       }
     },
@@ -6449,6 +6785,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "冻毛毛雨"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "凍毛毛雨"
           }
         }
       }
@@ -6562,6 +6904,12 @@
             "state" : "machine_translated",
             "value" : "冻雨"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "凍雨"
+          }
         }
       }
     },
@@ -6673,6 +7021,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "通用"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "一般"
           }
         }
       }
@@ -6786,6 +7140,12 @@
             "state" : "machine_translated",
             "value" : "获取当前天气"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "取得目前天氣"
+          }
         }
       }
     },
@@ -6897,6 +7257,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "获取预报"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "取得預報"
           }
         }
       }
@@ -7010,6 +7376,12 @@
             "state" : "machine_translated",
             "value" : "获取温度"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "取得溫度"
+          }
         }
       }
     },
@@ -7121,6 +7493,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "获取当前温度。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "取得目前的溫度。"
           }
         }
       }
@@ -7234,6 +7612,12 @@
             "state" : "machine_translated",
             "value" : "获取当前天气状况。"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "取得目前的天氣狀況。"
+          }
         }
       }
     },
@@ -7345,6 +7729,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "获取今天的天气预报。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "取得今天的天氣預報。"
           }
         }
       }
@@ -7458,6 +7848,12 @@
             "state" : "machine_translated",
             "value" : "正在获取您的位置…"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "正在取得您的位置…"
+          }
         }
       }
     },
@@ -7566,6 +7962,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "良好"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "良好"
@@ -7682,6 +8084,12 @@
             "state" : "machine_translated",
             "value" : "授予位置访问权限"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "授予位置存取權"
+          }
         }
       }
     },
@@ -7790,6 +8198,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "禾草"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "禾草"
@@ -7906,6 +8320,12 @@
             "state" : "machine_translated",
             "value" : "禾草花粉"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "禾草花粉"
+          }
         }
       }
     },
@@ -8018,6 +8438,12 @@
             "state" : "machine_translated",
             "value" : "有害"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "危險"
+          }
         }
       }
     },
@@ -8126,6 +8552,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "大雨"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "大雨"
@@ -8242,6 +8674,12 @@
             "state" : "machine_translated",
             "value" : "强阵雨"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "強陣雨"
+          }
         }
       }
     },
@@ -8350,6 +8788,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "大雪"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "大雪"
@@ -8466,6 +8910,12 @@
             "state" : "machine_translated",
             "value" : "即使有数据，已隐藏的卡片也不会显示。当卡片不相关时，仍会自动隐藏。"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "即使有資料，已隱藏的卡片也不會顯示。當卡片不相關時，仍會自動隱藏。"
+          }
         }
       }
     },
@@ -8574,6 +9024,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "高"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "高"
@@ -8690,6 +9146,12 @@
             "state" : "machine_translated",
             "value" : "每小时："
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "每小時："
+          }
         }
       }
     },
@@ -8801,6 +9263,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "湿度"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "濕度"
           }
         }
       }
@@ -8914,6 +9382,12 @@
             "state" : "machine_translated",
             "value" : "图标和体感温度"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "圖示與體感溫度"
+          }
         }
       }
     },
@@ -9025,6 +9499,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "图标和温度"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "圖示與溫度"
           }
         }
       }
@@ -9138,6 +9618,12 @@
             "state" : "machine_translated",
             "value" : "仅图标"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "僅圖示"
+          }
         }
       }
     },
@@ -9249,6 +9735,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "图标、温度和天气状况"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "圖示、溫度與天氣狀況"
           }
         }
       }
@@ -9362,6 +9854,12 @@
             "state" : "machine_translated",
             "value" : "指数"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "指數"
+          }
         }
       }
     },
@@ -9473,6 +9971,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "强度"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "強度"
           }
         }
       }
@@ -9592,6 +10096,12 @@
             "state" : "machine_translated",
             "value" : "%2$@ 当前气温为 %1$@。"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%2$@目前 %1$@。"
+          }
         }
       }
     },
@@ -9704,6 +10214,12 @@
             "state" : "machine_translated",
             "value" : "登录时启动"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "登入時啟動"
+          }
         }
       }
     },
@@ -9812,6 +10328,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "正在定位…"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "正在定位…"
@@ -9928,6 +10450,12 @@
             "state" : "machine_translated",
             "value" : "位置"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "位置"
+          }
         }
       }
     },
@@ -10039,6 +10567,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "位置访问被拒绝"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "位置存取遭拒"
           }
         }
       }
@@ -10152,6 +10686,12 @@
             "state" : "machine_translated",
             "value" : "位置访问被拒绝。请在「系统设置 > 隐私与安全性 > 定位服务」中启用。"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "位置存取遭拒。請在「系統設定 > 隱私權與安全性 > 定位服務」中啟用。"
+          }
         }
       }
     },
@@ -10264,6 +10804,12 @@
             "state" : "machine_translated",
             "value" : "位置不可用。"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "位置無法使用。"
+          }
         }
       }
     },
@@ -10372,6 +10918,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "位置：%@"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "位置：%@"
@@ -10488,6 +11040,12 @@
             "state" : "machine_translated",
             "value" : "低"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "低"
+          }
         }
       }
     },
@@ -10596,6 +11154,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "大致晴朗"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "大致晴朗"
@@ -10712,6 +11276,12 @@
             "state" : "machine_translated",
             "value" : "菜单栏显示"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "選單列顯示"
+          }
         }
       }
     },
@@ -10824,6 +11394,12 @@
             "state" : "machine_translated",
             "value" : "轻微"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "輕微"
+          }
         }
       }
     },
@@ -10932,6 +11508,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "中等"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "中等"
@@ -11048,6 +11630,12 @@
             "state" : "machine_translated",
             "value" : "艾蒿"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "艾草"
+          }
         }
       }
     },
@@ -11160,6 +11748,12 @@
             "state" : "machine_translated",
             "value" : "艾蒿花粉"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "艾草花粉"
+          }
         }
       }
     },
@@ -11268,6 +11862,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "北"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "北"
@@ -11384,6 +11984,12 @@
             "state" : "machine_translated",
             "value" : "东北"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "東北"
+          }
         }
       }
     },
@@ -11495,6 +12101,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "网络错误：%@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "網路錯誤：%@"
           }
         }
       }
@@ -11608,6 +12220,12 @@
             "state" : "machine_translated",
             "value" : "预计无降水"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "預計無降水"
+          }
         }
       }
     },
@@ -11719,6 +12337,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "未来几小时内预计无降雨。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "未來幾小時內預計不會下雨。"
           }
         }
       }
@@ -11832,6 +12456,12 @@
             "state" : "machine_translated",
             "value" : "未找到结果"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "找不到結果"
+          }
         }
       }
     },
@@ -11944,6 +12574,12 @@
             "state" : "machine_translated",
             "value" : "暂无天气数据。请先打开 Cirrus。"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "沒有可用的天氣資料。請先開啟 Cirrus。"
+          }
         }
       }
     },
@@ -12052,6 +12688,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "通知"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "通知"
@@ -12168,6 +12810,12 @@
             "state" : "machine_translated",
             "value" : "现在"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "現在"
+          }
         }
       }
     },
@@ -12276,6 +12924,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "西北"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "西北"
@@ -12392,6 +13046,12 @@
             "state" : "machine_translated",
             "value" : "橄榄"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "橄欖"
+          }
         }
       }
     },
@@ -12504,6 +13164,12 @@
             "state" : "machine_translated",
             "value" : "橄榄花粉"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "橄欖花粉"
+          }
         }
       }
     },
@@ -12612,6 +13278,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Open-Meteo"
@@ -12728,6 +13400,12 @@
             "state" : "machine_translated",
             "value" : "Open-Meteo 提供免费的天气数据，无需 API 密钥。数据来源于各国国家气象服务机构。"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo 提供免費的天氣資料，無需 API 金鑰。資料來自各國氣象機構。"
+          }
         }
       }
     },
@@ -12836,6 +13514,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "臭氧"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "臭氧"
@@ -12952,6 +13636,12 @@
             "state" : "machine_translated",
             "value" : "局部多云"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "局部多雲"
+          }
         }
       }
     },
@@ -13064,6 +13754,12 @@
             "state" : "machine_translated",
             "value" : "固定位置"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "釘選的位置"
+          }
         }
       }
     },
@@ -13172,6 +13868,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM2.5"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "PM2.5"
@@ -13288,6 +13990,12 @@
             "state" : "machine_translated",
             "value" : "PM10"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM10"
+          }
         }
       }
     },
@@ -13396,6 +14104,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "花粉"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "花粉"
@@ -13512,6 +14226,12 @@
             "state" : "machine_translated",
             "value" : "花粉警报"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "花粉警報"
+          }
         }
       }
     },
@@ -13623,6 +14343,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "较差"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "較差"
           }
         }
       }
@@ -13736,6 +14462,12 @@
             "state" : "machine_translated",
             "value" : "未来一小时降水量（毫米/小时）"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "未來一小時降水量（毫米/小時）"
+          }
         }
       }
     },
@@ -13847,6 +14579,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "气压"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "氣壓"
           }
         }
       }
@@ -13960,6 +14698,12 @@
             "state" : "machine_translated",
             "value" : "数据源"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "供應商"
+          }
         }
       }
     },
@@ -14072,6 +14816,12 @@
             "state" : "machine_translated",
             "value" : "退出 Cirrus"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "結束 Cirrus"
+          }
         }
       }
     },
@@ -14180,6 +14930,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "豚草"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "豚草"
@@ -14296,6 +15052,12 @@
             "state" : "machine_translated",
             "value" : "豚草花粉"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "豚草花粉"
+          }
         }
       }
     },
@@ -14404,6 +15166,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雨"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "雨"
@@ -14520,6 +15288,12 @@
             "state" : "machine_translated",
             "value" : "雨"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雨"
+          }
         }
       }
     },
@@ -14631,6 +15405,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "预计有雨"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "預計有雨"
           }
         }
       }
@@ -14744,6 +15524,12 @@
             "state" : "machine_translated",
             "value" : "预计 %@ 左右有雨"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "預計 %@ 左右會下雨"
+          }
         }
       }
     },
@@ -14855,6 +15641,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "预计 %@ 左右有雨。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "預計 %@ 左右會下雨。"
           }
         }
       }
@@ -14968,6 +15760,12 @@
             "state" : "machine_translated",
             "value" : "刷新间隔"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "重新整理間隔"
+          }
         }
       }
     },
@@ -15080,6 +15878,12 @@
             "state" : "machine_translated",
             "value" : "刷新天气"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "重新整理天氣"
+          }
         }
       }
     },
@@ -15188,6 +15992,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "移除"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "移除"
@@ -15304,6 +16114,12 @@
             "state" : "machine_translated",
             "value" : "从收藏中移除 %@"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "從我的最愛移除 %@"
+          }
         }
       }
     },
@@ -15415,6 +16231,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "从收藏中移除"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "從我的最愛移除"
           }
         }
       }
@@ -15528,6 +16350,12 @@
             "state" : "machine_translated",
             "value" : "重试"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "重試"
+          }
         }
       }
     },
@@ -15636,6 +16464,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "南"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "南"
@@ -15752,6 +16586,12 @@
             "state" : "machine_translated",
             "value" : "东南"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "東南"
+          }
         }
       }
     },
@@ -15863,6 +16703,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "搜索城市…"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "搜尋城市…"
           }
         }
       }
@@ -15976,6 +16822,12 @@
             "state" : "machine_translated",
             "value" : "搜索位置"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "搜尋位置"
+          }
         }
       }
     },
@@ -16087,6 +16939,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "设置…"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "設定…"
           }
         }
       }
@@ -16200,6 +17058,12 @@
             "state" : "machine_translated",
             "value" : "严重"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "嚴重"
+          }
         }
       }
     },
@@ -16311,6 +17175,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "显示空气质量"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "顯示空氣品質"
           }
         }
       }
@@ -16424,6 +17294,12 @@
             "state" : "machine_translated",
             "value" : "阵雨"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "陣雨"
+          }
         }
       }
     },
@@ -16536,6 +17412,12 @@
             "state" : "machine_translated",
             "value" : "雨夹雪"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雨夾雪"
+          }
         }
       }
     },
@@ -16644,6 +17526,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雪"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "雪"
@@ -16760,6 +17648,12 @@
             "state" : "machine_translated",
             "value" : "雪"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雪"
+          }
         }
       }
     },
@@ -16871,6 +17765,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "积雪深度"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "積雪深度"
           }
         }
       }
@@ -16984,6 +17884,12 @@
             "state" : "machine_translated",
             "value" : "阵雪"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "陣雪"
+          }
         }
       }
     },
@@ -17092,6 +17998,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "日出"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "日出"
@@ -17208,6 +18120,12 @@
             "state" : "machine_translated",
             "value" : "日落"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "日落"
+          }
         }
       }
     },
@@ -17316,6 +18234,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "西南"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "西南"
@@ -17431,6 +18355,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "温度"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "溫度"
           }
         }
       }
@@ -17844,6 +18774,24 @@
               }
             }
           }
+        },
+        "zh-Hant" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%2$@ 左右的降雨機率為 %1$lld%%。"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%2$@ 左右的降雨機率為 %1$lld%%。"
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -17955,6 +18903,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "雷暴"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雷雨"
           }
         }
       }
@@ -18068,6 +19022,12 @@
             "state" : "machine_translated",
             "value" : "雷暴伴冰雹"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雷雨伴隨冰雹"
+          }
         }
       }
     },
@@ -18180,6 +19140,12 @@
             "state" : "machine_translated",
             "value" : "时间"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "時間"
+          }
         }
       }
     },
@@ -18288,6 +19254,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "今天"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "今天"
@@ -18404,6 +19376,12 @@
             "state" : "machine_translated",
             "value" : "请求过多。请稍候。"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "要求過多。請稍候。"
+          }
         }
       }
     },
@@ -18512,6 +19490,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "直到 %@"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "直到 %@"
@@ -18628,6 +19612,12 @@
             "state" : "machine_translated",
             "value" : "使用当前位置"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "使用目前位置"
+          }
         }
       }
     },
@@ -18739,6 +19729,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "紫外线指数"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "紫外線指數"
           }
         }
       }
@@ -18852,6 +19848,12 @@
             "state" : "machine_translated",
             "value" : "数值"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "數值"
+          }
         }
       }
     },
@@ -18960,6 +19962,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "很高"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "很高"
@@ -19076,6 +20084,12 @@
             "state" : "machine_translated",
             "value" : "很差"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "很差"
+          }
         }
       }
     },
@@ -19188,6 +20202,12 @@
             "state" : "machine_translated",
             "value" : "能见度"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "能見度"
+          }
         }
       }
     },
@@ -19296,6 +20316,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "西"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "西"
@@ -19412,6 +20438,12 @@
             "state" : "machine_translated",
             "value" : "天气"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "天氣"
+          }
         }
       }
     },
@@ -19523,6 +20555,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "天气数据源"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "天氣供應商"
           }
         }
       }
@@ -19636,6 +20674,12 @@
             "state" : "machine_translated",
             "value" : "是否会下雨"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "會不會下雨"
+          }
         }
       }
     },
@@ -19747,6 +20791,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "风"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "風"
           }
         }
       }
@@ -19860,6 +20910,12 @@
             "state" : "machine_translated",
             "value" : "是的，现在正在下雨。"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "是的，目前正在下雨。"
+          }
         }
       }
     },
@@ -19971,6 +21027,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "你为菜单栏 App 撰写简短的天气摘要。请用简体中文撰写。不要提及地点名称。用自然的语言描述天气状况，例如「多云，15:00 左右转晴」或「上午有雨，午后转晴」。重点说明天气如何变化以及何时变化。只写一句话。不要使用表情符号。不要使用百分比。只有在花粉或空气质量较差时才提及。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "你為選單列 App 撰寫簡短的天氣摘要。請用繁體中文撰寫。不要提及地點名稱。用自然的語言描述天氣狀況，例如「多雲，15:00 左右轉晴」或「上午有雨，午後轉晴」。重點說明天氣如何變化以及何時變化。只寫一句話。不要使用表情符號。不要使用百分比。只有在花粉或空氣品質較差時才提及。"
           }
         }
       }

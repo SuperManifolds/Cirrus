@@ -118,6 +118,12 @@
             "state" : "machine_translated",
             "value" : "Cirrus"
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
         }
       }
     },
@@ -222,6 +228,12 @@
           }
         },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : ""
@@ -345,6 +357,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus 使用你的位置以显示当地天气状况。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus 會使用您的位置來顯示當地天氣狀況。"
           }
         }
       }
