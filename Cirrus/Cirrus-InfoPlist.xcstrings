@@ -11,6 +11,12 @@
             "value" : "Cirrus"
           }
         },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -119,6 +125,12 @@
             "value" : ""
           }
         },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
+        },
         "el" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -213,6 +225,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "يستخدم Cirrus موقعك لعرض أحوال الطقس المحلية."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus používá vaši polohu k zobrazení místních povětrnostních podmínek."
           }
         },
         "de" : {

@@ -14,6 +14,16 @@
             ]
           }
         },
+        "cs" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Jaká je předpověď v ${applicationName}",
+              "Počasí na dnes v ${applicationName}",
+              "Předpověď počasí v ${applicationName}"
+            ]
+          }
+        },
         "de" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -186,6 +196,16 @@
               "ما درجة الحرارة في ${applicationName}",
               "كم تبلغ شدة الحر في ${applicationName}",
               "كم تبلغ شدة البرد في ${applicationName}"
+            ]
+          }
+        },
+        "cs" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Jaká je teplota v ${applicationName}",
+              "Jak je teplo v ${applicationName}",
+              "Jak je zima v ${applicationName}"
             ]
           }
         },
@@ -364,6 +384,16 @@
             ]
           }
         },
+        "cs" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Jaké je počasí v ${applicationName}",
+              "Aktuální počasí v ${applicationName}",
+              "Jak je venku v ${applicationName}"
+            ]
+          }
+        },
         "de" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -536,6 +566,16 @@
               "هل ستمطر في ${applicationName}",
               "هل سيهطل المطر في ${applicationName}",
               "هل أحتاج مظلة في ${applicationName}"
+            ]
+          }
+        },
+        "cs" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Bude pršet v ${applicationName}",
+              "Bude dnes pršet v ${applicationName}",
+              "Budu potřebovat deštník v ${applicationName}"
             ]
           }
         },
