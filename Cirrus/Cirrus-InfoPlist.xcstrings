@@ -71,6 +71,12 @@
             "value" : "Cirrus"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -132,6 +138,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
+        },
+        "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : ""
@@ -213,6 +225,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus, yerel hava durumunu göstermek için konumunuzu kullanır."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus sử dụng vị trí của bạn để hiển thị điều kiện thời tiết địa phương."
           }
         },
         "zh-Hans" : {

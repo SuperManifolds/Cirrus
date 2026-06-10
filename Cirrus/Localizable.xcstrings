@@ -63,6 +63,12 @@
             "value" : ""
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -133,6 +139,12 @@
             "value" : " "
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " "
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -198,6 +210,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " · "
+          }
+        },
+        "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : " · "
@@ -279,6 +297,12 @@
             "value" : "%1$@ %2$@"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ %2$@"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -353,6 +377,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%2$@'den sonra da %1$@ devam ediyor"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ tiếp tục sau %2$@"
           }
         },
         "zh-Hans" : {
@@ -431,6 +461,12 @@
             "value" : "%2$@ civarında %1$@ bekleniyor"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dự kiến có %1$@ vào khoảng %2$@"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -507,6 +543,12 @@
             "value" : "%1$@, yaklaşık %2$@ kadar"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ đến khoảng %2$@"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -578,6 +620,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@, %2$@"
+          }
+        },
+        "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@, %2$@"
@@ -659,6 +707,12 @@
             "value" : "%1$@, %2$@, hissedilen %3$@"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@, %2$@, cảm giác như %3$@"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -730,6 +784,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@"
+          }
+        },
+        "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@: %2$@"
@@ -811,6 +871,12 @@
             "value" : "%1$@: %2$@, %3$@. Hissedilen %4$@."
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@, %3$@. Cảm giác như %4$@."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -885,6 +951,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@: %2$@, en yüksek %3$@, en düşük %4$@.%5$@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@, cao nhất %3$@, thấp nhất %4$@.%5$@"
           }
         },
         "zh-Hans" : {
@@ -963,6 +1035,12 @@
             "value" : "%1$@: Şu anda %2$@."
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: Hiện tại %2$@."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1028,6 +1106,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld%%"
+          }
+        },
+        "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%lld%%"
@@ -1103,6 +1187,12 @@
             "value" : "5 dakika"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "5 phút"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1171,6 +1261,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "10 dakika"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "10 phút"
           }
         },
         "zh-Hans" : {
@@ -1243,6 +1339,12 @@
             "value" : "15 dakika"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "15 phút"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1311,6 +1413,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "30 dakika"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "30 phút"
           }
         },
         "zh-Hans" : {
@@ -1383,6 +1491,12 @@
             "value" : "Favorilere ekle"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Thêm vào mục yêu thích"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1451,6 +1565,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Yapay Zekâ Hava Durumu Özeti"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tóm tắt thời tiết AI"
           }
         },
         "zh-Hans" : {
@@ -1523,6 +1643,12 @@
             "value" : "Hava kalitesi"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Chất lượng không khí"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1591,6 +1717,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Kızılağaç"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tống quán sủ"
           }
         },
         "zh-Hans" : {
@@ -1663,6 +1795,12 @@
             "value" : "Kızılağaç poleni"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Phấn hoa tống quán sủ"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1733,6 +1871,12 @@
             "value" : "Uyarı"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cảnh báo"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1798,6 +1942,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit"
+          }
+        },
+        "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit"
@@ -1871,6 +2021,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit, Apple Developer üyeliği gerektirir. Ayda en fazla 500.000 API çağrısı sağlar."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit yêu cầu tư cách thành viên Apple Developer. Cung cấp tối đa 500.000 lệnh gọi API mỗi tháng."
           }
         },
         "zh-Hans" : {
@@ -1951,6 +2107,12 @@
             "value" : "Orta"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Trung bình"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2019,6 +2181,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Huş"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bạch dương"
           }
         },
         "zh-Hans" : {
@@ -2091,6 +2259,12 @@
             "value" : "Huş poleni"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Phấn hoa bạch dương"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2159,6 +2333,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Kartlar"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Thẻ"
           }
         },
         "zh-Hans" : {
@@ -2231,6 +2411,12 @@
             "value" : "Santigrat (°C)"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Độ C (°C)"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2299,6 +2485,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Güncellemeleri Denetle…"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Kiểm tra cập nhật…"
           }
         },
         "zh-Hans" : {
@@ -2371,6 +2563,12 @@
             "value" : "Yağmur bekleniyor mu kontrol eder."
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Kiểm tra xem có mưa hay không."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2436,6 +2634,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
+        "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus"
@@ -2511,6 +2715,12 @@
             "value" : "Cirrus çalışmıyor."
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus chưa chạy."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2579,6 +2789,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus Hava Durumu"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus Thời tiết"
           }
         },
         "zh-Hans" : {
@@ -2651,6 +2867,12 @@
             "value" : "Şehir adı…"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tên thành phố…"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2719,6 +2941,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Açık"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Quang đãng"
           }
         },
         "zh-Hans" : {
@@ -2791,6 +3019,12 @@
             "value" : "Bulut örtüsü"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lượng mây"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2859,6 +3093,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Bulutlu"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nhiều mây"
           }
         },
         "zh-Hans" : {
@@ -2931,6 +3171,12 @@
             "value" : "Renkli menü çubuğu simgesi"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Biểu tượng thanh menu có màu"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2999,6 +3245,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Mevcut konum"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vị trí hiện tại"
           }
         },
         "zh-Hans" : {
@@ -3071,6 +3323,12 @@
             "value" : "Mevcut hava durumu"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Thời tiết hiện tại"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3139,6 +3397,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Çiy noktası"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Điểm sương"
           }
         },
         "zh-Hans" : {
@@ -3211,6 +3475,12 @@
             "value" : "Genişletmek veya daraltmak için çift dokunun"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Chạm hai lần để mở rộng hoặc thu gọn"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3279,6 +3549,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Konum aramak için çift dokunun"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Chạm hai lần để tìm vị trí"
           }
         },
         "zh-Hans" : {
@@ -3351,6 +3627,12 @@
             "value" : "Çiseleme"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mưa phùn"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3419,6 +3701,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "D"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Đ"
           }
         },
         "zh-Hans" : {
@@ -3491,6 +3779,12 @@
             "value" : "Sistem Ayarları’nda etkinleştirin veya yukarıdan bir şehir arayın."
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bật trong Cài đặt Hệ thống hoặc tìm thành phố ở trên."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3559,6 +3853,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Aşırı"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cực độ"
           }
         },
         "zh-Hans" : {
@@ -3631,6 +3931,12 @@
             "value" : "Fahrenhayt (°F)"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Độ F (°F)"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3699,6 +4005,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Hava durumu verileri ayrıştırılamadı."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Không thể phân tích dữ liệu thời tiết."
           }
         },
         "zh-Hans" : {
@@ -3771,6 +4083,12 @@
             "value" : "Makul"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Khá"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3839,6 +4157,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Hissedilen %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cảm giác như %@"
           }
         },
         "zh-Hans" : {
@@ -3911,6 +4235,12 @@
             "value" : "Sisli"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Có sương mù"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3979,6 +4309,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Tahmin"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dự báo"
           }
         },
         "zh-Hans" : {
@@ -4051,6 +4387,12 @@
             "value" : "Dondurucu çiseleme"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mưa phùn đóng băng"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4119,6 +4461,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Dondurucu yağmur"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mưa đóng băng"
           }
         },
         "zh-Hans" : {
@@ -4191,6 +4539,12 @@
             "value" : "Genel"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Chung"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4259,6 +4613,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Mevcut Hava Durumunu Al"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lấy thời tiết hiện tại"
           }
         },
         "zh-Hans" : {
@@ -4331,6 +4691,12 @@
             "value" : "Tahmini Al"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lấy dự báo"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4399,6 +4765,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Sıcaklığı Al"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lấy nhiệt độ"
           }
         },
         "zh-Hans" : {
@@ -4471,6 +4843,12 @@
             "value" : "Mevcut sıcaklığı alır."
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lấy nhiệt độ hiện tại."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4539,6 +4917,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Mevcut hava durumu koşullarını alır."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lấy điều kiện thời tiết hiện tại."
           }
         },
         "zh-Hans" : {
@@ -4611,6 +4995,12 @@
             "value" : "Bugünün hava durumu tahminini alır."
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lấy dự báo thời tiết hôm nay."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4679,6 +5069,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Konumunuz alınıyor…"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Đang lấy vị trí của bạn…"
           }
         },
         "zh-Hans" : {
@@ -4751,6 +5147,12 @@
             "value" : "İyi"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tốt"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4819,6 +5221,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Konum erişimine izin ver"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cấp quyền truy cập vị trí"
           }
         },
         "zh-Hans" : {
@@ -4891,6 +5299,12 @@
             "value" : "Çimen"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cỏ"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4959,6 +5373,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Çimen poleni"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Phấn hoa cỏ"
           }
         },
         "zh-Hans" : {
@@ -5031,6 +5451,12 @@
             "value" : "Tehlikeli"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nguy hại"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5099,6 +5525,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Şiddetli yağmur"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mưa to"
           }
         },
         "zh-Hans" : {
@@ -5171,6 +5603,12 @@
             "value" : "Şiddetli sağanak"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mưa rào nặng hạt"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5239,6 +5677,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Yoğun kar"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tuyết dày"
           }
         },
         "zh-Hans" : {
@@ -5311,6 +5755,12 @@
             "value" : "Gizlenen kartlar, veri olsa bile gösterilmez. Kartlar, ilgili olmadığında yine de otomatik olarak gizlenir."
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Các thẻ bị ẩn sẽ không hiển thị ngay cả khi có dữ liệu. Các thẻ vẫn tự động ẩn khi không liên quan."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5379,6 +5829,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Yüksek"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cao"
           }
         },
         "zh-Hans" : {
@@ -5451,6 +5907,12 @@
             "value" : "Saatlik:"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Theo giờ:"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5519,6 +5981,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Nem"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Độ ẩm"
           }
         },
         "zh-Hans" : {
@@ -5591,6 +6059,12 @@
             "value" : "Simge ve hissedilen sıcaklık"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Biểu tượng và cảm giác"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5659,6 +6133,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Simge ve sıcaklık"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Biểu tượng và nhiệt độ"
           }
         },
         "zh-Hans" : {
@@ -5731,6 +6211,12 @@
             "value" : "Yalnızca simge"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Chỉ biểu tượng"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5799,6 +6285,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Simge, sıcaklık ve durum"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Biểu tượng, nhiệt độ và tình trạng"
           }
         },
         "zh-Hans" : {
@@ -5871,6 +6363,12 @@
             "value" : "İndeks"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Chỉ số"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5939,6 +6437,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Yoğunluk"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cường độ"
           }
         },
         "zh-Hans" : {
@@ -6017,6 +6521,12 @@
             "value" : "%2$@'de %1$@."
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ở %2$@ là %1$@."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6085,6 +6595,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Girişte başlat"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Khởi chạy khi đăng nhập"
           }
         },
         "zh-Hans" : {
@@ -6157,6 +6673,12 @@
             "value" : "Konumlandırılıyor…"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Đang định vị…"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6225,6 +6747,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Konum"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vị trí"
           }
         },
         "zh-Hans" : {
@@ -6297,6 +6825,12 @@
             "value" : "Konum erişimi reddedildi"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Quyền truy cập vị trí bị từ chối"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6365,6 +6899,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Konum erişimi reddedildi. Sistem Ayarları > Gizlilik ve Güvenlik > Konum Servisleri’nde etkinleştirin."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Quyền truy cập vị trí bị từ chối. Hãy bật trong Cài đặt Hệ thống > Quyền riêng tư & Bảo mật > Dịch vụ định vị."
           }
         },
         "zh-Hans" : {
@@ -6437,6 +6977,12 @@
             "value" : "Konum kullanılamıyor."
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vị trí không khả dụng."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6505,6 +7051,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Konum: %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vị trí: %@"
           }
         },
         "zh-Hans" : {
@@ -6577,6 +7129,12 @@
             "value" : "Düşük"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Thấp"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6645,6 +7203,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Çoğunlukla açık"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Chủ yếu quang đãng"
           }
         },
         "zh-Hans" : {
@@ -6717,6 +7281,12 @@
             "value" : "Menü çubuğu görünümü"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hiển thị trên thanh menu"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6785,6 +7355,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Hafif"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nhẹ"
           }
         },
         "zh-Hans" : {
@@ -6857,6 +7433,12 @@
             "value" : "Orta"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Trung bình"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6925,6 +7507,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pelin"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ngải cứu"
           }
         },
         "zh-Hans" : {
@@ -6997,6 +7585,12 @@
             "value" : "Pelin poleni"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Phấn hoa ngải cứu"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7065,6 +7659,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "K"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "B"
           }
         },
         "zh-Hans" : {
@@ -7137,6 +7737,12 @@
             "value" : "KD"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ĐB"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7205,6 +7811,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ağ hatası: %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lỗi mạng: %@"
           }
         },
         "zh-Hans" : {
@@ -7277,6 +7889,12 @@
             "value" : "Yağış beklenmiyor"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Không có mưa dự kiến"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7345,6 +7963,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Önümüzdeki saatlerde yağmur beklenmiyor."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Không có mưa trong vài giờ tới."
           }
         },
         "zh-Hans" : {
@@ -7417,6 +8041,12 @@
             "value" : "Sonuç bulunamadı"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Không tìm thấy kết quả"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7485,6 +8115,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Hava durumu verisi yok. Önce Cirrus'u açın."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Không có dữ liệu thời tiết. Hãy mở Cirrus trước."
           }
         },
         "zh-Hans" : {
@@ -7557,6 +8193,12 @@
             "value" : "Bildirimler"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Thông báo"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7625,6 +8267,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Şimdi"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bây giờ"
           }
         },
         "zh-Hans" : {
@@ -7697,6 +8345,12 @@
             "value" : "KB"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "TB"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7765,6 +8419,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Zeytin"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ô liu"
           }
         },
         "zh-Hans" : {
@@ -7837,6 +8497,12 @@
             "value" : "Zeytin poleni"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Phấn hoa ô liu"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7902,6 +8568,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo"
+          }
+        },
+        "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Open-Meteo"
@@ -7977,6 +8649,12 @@
             "value" : "Open-Meteo, API anahtarı gerektirmeden ücretsiz hava durumu verileri sağlar. Veriler ulusal meteoroloji servislerinden alınır."
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo cung cấp dữ liệu thời tiết miễn phí mà không cần khóa API. Dữ liệu được lấy từ các dịch vụ khí tượng quốc gia."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8045,6 +8723,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ozon"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ôzôn"
           }
         },
         "zh-Hans" : {
@@ -8117,6 +8801,12 @@
             "value" : "Parçalı bulutlu"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Có mây rải rác"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8187,6 +8877,12 @@
             "value" : "Sabitlenmiş konum"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vị trí đã ghim"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8252,6 +8948,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM2.5"
+          }
+        },
+        "vi" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "PM2.5"
@@ -8327,6 +9029,12 @@
             "value" : "PM10"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM10"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8395,6 +9103,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Polen"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Phấn hoa"
           }
         },
         "zh-Hans" : {
@@ -8467,6 +9181,12 @@
             "value" : "Polen uyarısı"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cảnh báo phấn hoa"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8535,6 +9255,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Kötü"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Kém"
           }
         },
         "zh-Hans" : {
@@ -8607,6 +9333,12 @@
             "value" : "Önümüzdeki saat yağışı (mm/sa)"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lượng mưa giờ tới (mm/h)"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8675,6 +9407,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Basınç"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Áp suất"
           }
         },
         "zh-Hans" : {
@@ -8747,6 +9485,12 @@
             "value" : "Sağlayıcı"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nhà cung cấp"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8815,6 +9559,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus’tan Çık"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Thoát Cirrus"
           }
         },
         "zh-Hans" : {
@@ -8887,6 +9637,12 @@
             "value" : "Ambrozya"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cỏ phấn hương"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8955,6 +9711,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ambrozya poleni"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Phấn hoa cỏ phấn hương"
           }
         },
         "zh-Hans" : {
@@ -9027,6 +9789,12 @@
             "value" : "yağmur"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "mưa"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9095,6 +9863,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Yağmur"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mưa"
           }
         },
         "zh-Hans" : {
@@ -9167,6 +9941,12 @@
             "value" : "Yağmur bekleniyor"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dự kiến có mưa"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9235,6 +10015,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%@ civarında yağmur bekleniyor"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dự kiến có mưa vào khoảng %@"
           }
         },
         "zh-Hans" : {
@@ -9307,6 +10093,12 @@
             "value" : "%@ civarında yağmur bekleniyor."
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dự kiến có mưa vào khoảng %@."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9375,6 +10167,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Yenileme aralığı"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Khoảng thời gian làm mới"
           }
         },
         "zh-Hans" : {
@@ -9447,6 +10245,12 @@
             "value" : "Hava durumunu yenile"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Làm mới thời tiết"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9515,6 +10319,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Kaldır"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Xóa"
           }
         },
         "zh-Hans" : {
@@ -9587,6 +10397,12 @@
             "value" : "%@ favorilerden çıkar"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Xóa %@ khỏi mục yêu thích"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9655,6 +10471,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Favorilerden çıkar"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Xóa khỏi mục yêu thích"
           }
         },
         "zh-Hans" : {
@@ -9727,6 +10549,12 @@
             "value" : "Yeniden dene"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Thử lại"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9795,6 +10623,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "G"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "N"
           }
         },
         "zh-Hans" : {
@@ -9867,6 +10701,12 @@
             "value" : "GD"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ĐN"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9935,6 +10775,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Şehir ara…"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tìm thành phố…"
           }
         },
         "zh-Hans" : {
@@ -10007,6 +10853,12 @@
             "value" : "Konum ara"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tìm vị trí"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10075,6 +10927,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ayarlar…"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cài đặt…"
           }
         },
         "zh-Hans" : {
@@ -10147,6 +11005,12 @@
             "value" : "Şiddetli"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nghiêm trọng"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10215,6 +11079,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Hava kalitesini göster"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hiển thị chất lượng không khí"
           }
         },
         "zh-Hans" : {
@@ -10287,6 +11157,12 @@
             "value" : "Sağanak"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mưa rào"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10355,6 +11231,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Karla karışık yağmur"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mưa tuyết"
           }
         },
         "zh-Hans" : {
@@ -10427,6 +11309,12 @@
             "value" : "kar"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "tuyết"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10495,6 +11383,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Kar"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tuyết"
           }
         },
         "zh-Hans" : {
@@ -10567,6 +11461,12 @@
             "value" : "Kar kalınlığı"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Độ dày tuyết"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10635,6 +11535,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Kar sağanağı"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tuyết rơi từng đợt"
           }
         },
         "zh-Hans" : {
@@ -10707,6 +11613,12 @@
             "value" : "Gün doğumu"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bình minh"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10775,6 +11687,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Gün batımı"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hoàng hôn"
           }
         },
         "zh-Hans" : {
@@ -10847,6 +11765,12 @@
             "value" : "GB"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "TN"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10915,6 +11839,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Sıcaklık"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nhiệt độ"
           }
         },
         "zh-Hans" : {
@@ -11185,6 +12115,24 @@
             }
           }
         },
+        "vi" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Khả năng có mưa vào khoảng %2$@ là %1$lld%%."
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Khả năng có mưa vào khoảng %2$@ là %1$lld%%."
+                }
+              }
+            }
+          }
+        },
         "zh-Hans" : {
           "variations" : {
             "plural" : {
@@ -11267,6 +12215,12 @@
             "value" : "Gök gürültülü fırtına"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Giông bão"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11335,6 +12289,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Dolu ile gök gürültülü fırtına"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Giông bão kèm mưa đá"
           }
         },
         "zh-Hans" : {
@@ -11407,6 +12367,12 @@
             "value" : "Saat"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Giờ"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11475,6 +12441,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Bugün"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hôm nay"
           }
         },
         "zh-Hans" : {
@@ -11547,6 +12519,12 @@
             "value" : "Çok fazla istek. Lütfen biraz bekleyin."
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Quá nhiều yêu cầu. Vui lòng đợi một lát."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11615,6 +12593,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%@ kadar"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Đến %@"
           }
         },
         "zh-Hans" : {
@@ -11687,6 +12671,12 @@
             "value" : "Mevcut konumu kullan"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dùng vị trí hiện tại"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11755,6 +12745,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "UV indeksi"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Chỉ số UV"
           }
         },
         "zh-Hans" : {
@@ -11827,6 +12823,12 @@
             "value" : "Değer"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Giá trị"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11895,6 +12897,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Çok yüksek"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Rất cao"
           }
         },
         "zh-Hans" : {
@@ -11967,6 +12975,12 @@
             "value" : "Çok kötü"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Rất kém"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12035,6 +13049,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Görüş mesafesi"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tầm nhìn"
           }
         },
         "zh-Hans" : {
@@ -12107,6 +13127,12 @@
             "value" : "B"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "T"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12175,6 +13201,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Hava durumu"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Thời tiết"
           }
         },
         "zh-Hans" : {
@@ -12247,6 +13279,12 @@
             "value" : "Hava durumu sağlayıcısı"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nhà cung cấp thời tiết"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12315,6 +13353,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Yağmur Yağacak mı"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Trời có mưa không"
           }
         },
         "zh-Hans" : {
@@ -12387,6 +13431,12 @@
             "value" : "Rüzgar"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Gió"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12457,6 +13507,12 @@
             "value" : "Evet, şu anda yağmur yağıyor."
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vâng, trời đang mưa."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12525,6 +13581,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Bir menü çubuğu uygulaması için kısa hava durumu özetleri yazıyorsun. Türkçe yaz. Konum adından söz etme. Koşulları “Bulutlu, 15.00 civarında açılıyor” veya “Sabah yağmurlu, öğleden sonra açılıyor” gibi doğal bir şekilde betimle. Neyin ne zaman değiştiğine odaklan. Tek cümle. Emoji yok. Yüzde yok. Polen veya hava kalitesinden yalnızca kötüyse söz et."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Bạn viết các bản tóm tắt thời tiết ngắn gọn cho một ứng dụng thanh trình đơn. Hãy viết bằng tiếng Việt. Không nhắc đến tên vị trí. Mô tả điều kiện thời tiết một cách tự nhiên, chẳng hạn như “Nhiều mây, hửng nắng vào khoảng 15:00” hoặc “Mưa vào buổi sáng, tạnh vào buổi chiều”. Tập trung vào những gì thay đổi và khi nào. Một câu. Không emoji. Không phần trăm. Chỉ nhắc đến phấn hoa hoặc chất lượng không khí nếu kém."
           }
         },
         "zh-Hans" : {

@@ -114,6 +114,16 @@
             ]
           }
         },
+        "vi" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Dự báo thời tiết trong ${applicationName}",
+              "Thời tiết hôm nay trong ${applicationName}",
+              "Xem dự báo thời tiết trong ${applicationName}"
+            ]
+          }
+        },
         "zh-Hans" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -236,6 +246,16 @@
               "${applicationName} uygulamasında sıcaklık kaç derece",
               "${applicationName} uygulamasında hava ne kadar sıcak",
               "${applicationName} uygulamasında hava ne kadar soğuk"
+            ]
+          }
+        },
+        "vi" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Nhiệt độ trong ${applicationName} là bao nhiêu",
+              "Trời nóng bao nhiêu trong ${applicationName}",
+              "Trời lạnh bao nhiêu trong ${applicationName}"
             ]
           }
         },
@@ -364,6 +384,16 @@
             ]
           }
         },
+        "vi" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Thời tiết trong ${applicationName} thế nào",
+              "Thời tiết hiện tại trong ${applicationName}",
+              "Thời tiết trong ${applicationName} ra sao"
+            ]
+          }
+        },
         "zh-Hans" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -486,6 +516,16 @@
               "${applicationName} uygulamasında yağmur yağacak mı",
               "${applicationName} uygulamasında bugün yağmur yağacak mı",
               "${applicationName} uygulamasında şemsiye gerekli mi"
+            ]
+          }
+        },
+        "vi" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Trời có mưa không trong ${applicationName}",
+              "Hôm nay trời có mưa không trong ${applicationName}",
+              "Tôi có cần mang ô không trong ${applicationName}"
             ]
           }
         },
