@@ -74,6 +74,16 @@
             ]
           }
         },
+        "id" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Bagaimana prakiraan cuaca di ${applicationName}",
+              "Cuaca hari ini di ${applicationName}",
+              "Prakiraan cuaca ${applicationName}"
+            ]
+          }
+        },
         "it" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -286,6 +296,16 @@
               "Quelle est la température dans ${applicationName}",
               "Fait-il chaud dans ${applicationName}",
               "Fait-il froid dans ${applicationName}"
+            ]
+          }
+        },
+        "id" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Berapa suhu di ${applicationName}",
+              "Seberapa panas di ${applicationName}",
+              "Seberapa dingin di ${applicationName}"
             ]
           }
         },
@@ -504,6 +524,16 @@
             ]
           }
         },
+        "id" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Bagaimana cuaca di ${applicationName}",
+              "Cuaca saat ini di ${applicationName}",
+              "Bagaimana cuacanya ${applicationName}"
+            ]
+          }
+        },
         "it" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -716,6 +746,16 @@
               "Va-t-il pleuvoir dans ${applicationName}",
               "Est-ce qu’il va pleuvoir dans ${applicationName}",
               "Ai-je besoin d’un parapluie dans ${applicationName}"
+            ]
+          }
+        },
+        "id" : {
+          "stringSet" : {
+            "state" : "machine_translated",
+            "values" : [
+              "Apakah akan hujan ${applicationName}",
+              "Apakah hari ini akan hujan ${applicationName}",
+              "Apakah saya perlu membawa payung ${applicationName}"
             ]
           }
         },

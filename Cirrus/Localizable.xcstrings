@@ -39,6 +39,12 @@
             "value" : ""
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : ""
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -163,6 +169,12 @@
             "value" : " "
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " "
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -282,6 +294,12 @@
           }
         },
         "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : " · "
+          }
+        },
+        "id" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : " · "
@@ -417,6 +435,12 @@
             "value" : "%1$@ %2$@"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ %2$@"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -545,6 +569,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@ se poursuit au-delà de %2$@"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ berlanjut setelah %2$@"
           }
         },
         "it" : {
@@ -677,6 +707,12 @@
             "value" : "%1$@ prévu vers %2$@"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ diperkirakan sekitar %2$@"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -807,6 +843,12 @@
             "value" : "%1$@ jusqu’à environ %2$@"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ hingga sekitar %2$@"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -932,6 +974,12 @@
           }
         },
         "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@, %2$@"
+          }
+        },
+        "id" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@, %2$@"
@@ -1067,6 +1115,12 @@
             "value" : "%1$@, %2$@, ressenti %3$@"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@, %2$@, terasa seperti %3$@"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1195,6 +1249,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@ : %2$@"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@"
           }
         },
         "it" : {
@@ -1327,6 +1387,12 @@
             "value" : "%1$@ : %2$@, %3$@. Ressenti %4$@."
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@, %3$@. Terasa seperti %4$@."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1455,6 +1521,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%1$@ : %2$@, maximale de %3$@, minimale de %4$@.%5$@"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %2$@, maks. %3$@, min. %4$@.%5$@"
           }
         },
         "it" : {
@@ -1587,6 +1659,12 @@
             "value" : "%1$@ : actuellement %2$@."
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: Saat ini %2$@."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1706,6 +1784,12 @@
           }
         },
         "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld%%"
+          }
+        },
+        "id" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "%lld%%"
@@ -1835,6 +1919,12 @@
             "value" : "5 minutes"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "5 menit"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1957,6 +2047,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "10 minutes"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "10 menit"
           }
         },
         "it" : {
@@ -2083,6 +2179,12 @@
             "value" : "15 minutes"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "15 menit"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2205,6 +2307,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "30 minutes"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "30 menit"
           }
         },
         "it" : {
@@ -2331,6 +2439,12 @@
             "value" : "Ajouter aux favoris"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tambahkan ke favorit"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2453,6 +2567,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Résumé météo par IA"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ringkasan cuaca AI"
           }
         },
         "it" : {
@@ -2579,6 +2699,12 @@
             "value" : "Qualité de l’air"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Kualitas udara"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2701,6 +2827,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Aulne"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Alder"
           }
         },
         "it" : {
@@ -2827,6 +2959,12 @@
             "value" : "Pollen d’aulne"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Serbuk sari alder"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -2951,6 +3089,12 @@
             "value" : "Alerte"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Peringatan"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3070,6 +3214,12 @@
           }
         },
         "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit"
+          }
+        },
+        "id" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit"
@@ -3197,6 +3347,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Apple WeatherKit nécessite un abonnement Apple Developer. Fournit jusqu’à 500 000 appels d’API par mois."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Apple WeatherKit memerlukan keanggotaan Apple Developer. Menyediakan hingga 500.000 panggilan API per bulan."
           }
         },
         "it" : {
@@ -3331,6 +3487,12 @@
             "value" : "Dégradé"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sedang"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3453,6 +3615,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Bouleau"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Birch"
           }
         },
         "it" : {
@@ -3579,6 +3747,12 @@
             "value" : "Pollen de bouleau"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Serbuk sari birch"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3703,6 +3877,12 @@
             "value" : "Cartes"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Kartu"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3822,6 +4002,12 @@
           }
         },
         "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Celsius (°C)"
+          }
+        },
+        "id" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Celsius (°C)"
@@ -3951,6 +4137,12 @@
             "value" : "Rechercher des mises à jour…"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Periksa Pembaruan…"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4075,6 +4267,12 @@
             "value" : "Vérifie si de la pluie est prévue."
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Periksa apakah hujan diperkirakan."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4194,6 +4392,12 @@
           }
         },
         "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus"
+          }
+        },
+        "id" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus"
@@ -4323,6 +4527,12 @@
             "value" : "Cirrus n’est pas en cours d’exécution."
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus tidak berjalan."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4445,6 +4655,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Cirrus Météo"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cirrus Cuaca"
           }
         },
         "it" : {
@@ -4571,6 +4787,12 @@
             "value" : "Nom de la ville…"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nama kota…"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4693,6 +4915,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Dégagé"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cerah"
           }
         },
         "it" : {
@@ -4819,6 +5047,12 @@
             "value" : "Couverture nuageuse"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tutupan awan"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -4941,6 +5175,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Nuageux"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Berawan"
           }
         },
         "it" : {
@@ -5067,6 +5307,12 @@
             "value" : "Icône colorée dans la barre des menus"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ikon bilah menu berwarna"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5189,6 +5435,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Position actuelle"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lokasi saat ini"
           }
         },
         "it" : {
@@ -5315,6 +5567,12 @@
             "value" : "Météo actuelle"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cuaca saat ini"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5437,6 +5695,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Point de rosée"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Titik embun"
           }
         },
         "it" : {
@@ -5563,6 +5827,12 @@
             "value" : "Touchez deux fois pour développer ou réduire"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ketuk dua kali untuk membuka atau menutup"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5685,6 +5955,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Touchez deux fois pour rechercher un lieu"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ketuk dua kali untuk mencari lokasi"
           }
         },
         "it" : {
@@ -5811,6 +6087,12 @@
             "value" : "Bruine"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Gerimis"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -5933,6 +6215,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "E"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "T"
           }
         },
         "it" : {
@@ -6059,6 +6347,12 @@
             "value" : "Activez-le dans Réglages Système ou recherchez une ville ci-dessus."
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aktifkan di Pengaturan Sistem atau cari kota di atas."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6183,6 +6477,12 @@
             "value" : "Extrême"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ekstrem"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6302,6 +6602,12 @@
           }
         },
         "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fahrenheit (°F)"
+          }
+        },
+        "id" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Fahrenheit (°F)"
@@ -6431,6 +6737,12 @@
             "value" : "Impossible d’analyser les données météo."
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Gagal memproses data cuaca."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6553,6 +6865,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Moyen"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cukup"
           }
         },
         "it" : {
@@ -6679,6 +6997,12 @@
             "value" : "Ressenti %@"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Terasa seperti %@"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -6801,6 +7125,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Brumeux"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Berkabut"
           }
         },
         "it" : {
@@ -6927,6 +7257,12 @@
             "value" : "Prévisions"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Prakiraan"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7049,6 +7385,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Bruine verglaçante"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Gerimis beku"
           }
         },
         "it" : {
@@ -7175,6 +7517,12 @@
             "value" : "Pluie verglaçante"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hujan beku"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7297,6 +7645,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Général"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Umum"
           }
         },
         "it" : {
@@ -7423,6 +7777,12 @@
             "value" : "Obtenir la météo actuelle"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dapatkan cuaca saat ini"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7545,6 +7905,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Obtenir les prévisions"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dapatkan prakiraan"
           }
         },
         "it" : {
@@ -7671,6 +8037,12 @@
             "value" : "Obtenir la température"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dapatkan suhu"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -7793,6 +8165,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Obtenir la température actuelle."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dapatkan suhu saat ini."
           }
         },
         "it" : {
@@ -7919,6 +8297,12 @@
             "value" : "Obtenir les conditions météo actuelles."
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dapatkan kondisi cuaca saat ini."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8041,6 +8425,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Obtenir les prévisions météo du jour."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dapatkan prakiraan cuaca hari ini."
           }
         },
         "it" : {
@@ -8167,6 +8557,12 @@
             "value" : "Obtention de votre position…"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mendapatkan lokasi Anda…"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8289,6 +8685,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Bon"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Baik"
           }
         },
         "it" : {
@@ -8415,6 +8817,12 @@
             "value" : "Autoriser l’accès à la localisation"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Berikan akses lokasi"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8537,6 +8945,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Graminées"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Rumput"
           }
         },
         "it" : {
@@ -8663,6 +9077,12 @@
             "value" : "Pollen de graminées"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Serbuk sari rumput"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -8785,6 +9205,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Dangereux"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Berbahaya"
           }
         },
         "it" : {
@@ -8911,6 +9337,12 @@
             "value" : "Pluie forte"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hujan lebat"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9033,6 +9465,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Fortes averses"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hujan sesaat lebat"
           }
         },
         "it" : {
@@ -9159,6 +9597,12 @@
             "value" : "Neige forte"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Salju lebat"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9281,6 +9725,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Les cartes masquées ne s’affichent pas, même lorsque des données sont disponibles. Les cartes sont aussi masquées automatiquement lorsqu’elles ne sont pas pertinentes."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Kartu yang disembunyikan tidak akan ditampilkan meskipun datanya tersedia. Kartu tetap disembunyikan secara otomatis ketika tidak relevan."
           }
         },
         "it" : {
@@ -9407,6 +9857,12 @@
             "value" : "Élevé"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tinggi"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9529,6 +9985,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Par heure :"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Per jam:"
           }
         },
         "it" : {
@@ -9655,6 +10117,12 @@
             "value" : "Humidité"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Kelembapan"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -9777,6 +10245,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Icône et ressenti"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ikon & suhu terasa"
           }
         },
         "it" : {
@@ -9903,6 +10377,12 @@
             "value" : "Icône et température"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ikon & suhu"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10025,6 +10505,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Icône seule"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hanya ikon"
           }
         },
         "it" : {
@@ -10151,6 +10637,12 @@
             "value" : "Icône, température et état"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ikon, suhu & kondisi"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10275,6 +10767,12 @@
             "value" : "Indice"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Indeks"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10397,6 +10895,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Intensité"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Intensitas"
           }
         },
         "it" : {
@@ -10529,6 +11033,12 @@
             "value" : "Il fait %1$@ à %2$@."
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Di %2$@ %1$@."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10651,6 +11161,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ouvrir à la session"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Jalankan saat masuk"
           }
         },
         "it" : {
@@ -10777,6 +11293,12 @@
             "value" : "Localisation en cours…"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Menentukan lokasi…"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -10899,6 +11421,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Lieu"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lokasi"
           }
         },
         "it" : {
@@ -11025,6 +11553,12 @@
             "value" : "Accès à la localisation refusé"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Akses lokasi ditolak"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11147,6 +11681,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Accès à la localisation refusé. Activez-le dans Réglages Système > Confidentialité et sécurité > Service de localisation."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Akses lokasi ditolak. Aktifkan di Pengaturan Sistem > Privasi & Keamanan > Layanan Lokasi."
           }
         },
         "it" : {
@@ -11273,6 +11813,12 @@
             "value" : "Position non disponible."
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lokasi tidak tersedia."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11395,6 +11941,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Lieu : %@"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lokasi: %@"
           }
         },
         "it" : {
@@ -11521,6 +12073,12 @@
             "value" : "Faible"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Rendah"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11643,6 +12201,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Principalement dégagé"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sebagian besar cerah"
           }
         },
         "it" : {
@@ -11769,6 +12333,12 @@
             "value" : "Affichage dans la barre des menus"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tampilan bilah menu"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -11891,6 +12461,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Mineur"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ringan"
           }
         },
         "it" : {
@@ -12017,6 +12593,12 @@
             "value" : "Modéré"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sedang"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12139,6 +12721,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Armoise"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mugwort"
           }
         },
         "it" : {
@@ -12265,6 +12853,12 @@
             "value" : "Pollen d’armoise"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Serbuk sari mugwort"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12387,6 +12981,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "N"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "U"
           }
         },
         "it" : {
@@ -12513,6 +13113,12 @@
             "value" : "NE"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "TL"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12635,6 +13241,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Erreur réseau : %@"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Kesalahan jaringan: %@"
           }
         },
         "it" : {
@@ -12761,6 +13373,12 @@
             "value" : "Aucune précipitation prévue"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tidak ada presipitasi"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -12883,6 +13501,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Aucune pluie n’est prévue dans les prochaines heures."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tidak ada hujan dalam beberapa jam ke depan."
           }
         },
         "it" : {
@@ -13009,6 +13633,12 @@
             "value" : "Aucun résultat"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tidak ada hasil"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13131,6 +13761,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Aucune donnée météo disponible. Ouvrez d’abord Cirrus."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tidak ada data cuaca. Buka Cirrus terlebih dahulu."
           }
         },
         "it" : {
@@ -13257,6 +13893,12 @@
             "value" : "Notifications"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Notifikasi"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13379,6 +14021,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Maintenant"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sekarang"
           }
         },
         "it" : {
@@ -13505,6 +14153,12 @@
             "value" : "NO"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "BL"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13627,6 +14281,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Olivier"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Zaitun"
           }
         },
         "it" : {
@@ -13753,6 +14413,12 @@
             "value" : "Pollen d’olivier"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Serbuk sari zaitun"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -13872,6 +14538,12 @@
           }
         },
         "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo"
+          }
+        },
+        "id" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Open-Meteo"
@@ -14001,6 +14673,12 @@
             "value" : "Open-Meteo fournit des données météo gratuites, sans clé d’API requise. Les données proviennent de services météorologiques nationaux."
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open-Meteo menyediakan data cuaca gratis tanpa memerlukan kunci API. Data berasal dari layanan cuaca nasional."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -14123,6 +14801,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ozone"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ozon"
           }
         },
         "it" : {
@@ -14249,6 +14933,12 @@
             "value" : "Partiellement nuageux"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Berawan sebagian"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -14373,6 +15063,12 @@
             "value" : "Lieu épinglé"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Lokasi yang disematkan"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -14492,6 +15188,12 @@
           }
         },
         "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM2.5"
+          }
+        },
+        "id" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "PM2.5"
@@ -14621,6 +15323,12 @@
             "value" : "PM10"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "PM10"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -14743,6 +15451,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pollen"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Serbuk sari"
           }
         },
         "it" : {
@@ -14869,6 +15583,12 @@
             "value" : "Alerte pollen"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Peringatan serbuk sari"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -14991,6 +15711,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Mauvais"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Buruk"
           }
         },
         "it" : {
@@ -15117,6 +15843,12 @@
             "value" : "Précipitations dans l’heure (mm/h)"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Presipitasi jam berikutnya (mm/j)"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -15239,6 +15971,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pression"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tekanan"
           }
         },
         "it" : {
@@ -15365,6 +16103,12 @@
             "value" : "Fournisseur"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Penyedia"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -15487,6 +16231,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Quitter Cirrus"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Keluar dari Cirrus"
           }
         },
         "it" : {
@@ -15613,6 +16363,12 @@
             "value" : "Ambroisie"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ragweed"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -15735,6 +16491,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pollen d’ambroisie"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Serbuk sari ragweed"
           }
         },
         "it" : {
@@ -15861,6 +16623,12 @@
             "value" : "pluie"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "hujan"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -15983,6 +16751,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pluie"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hujan"
           }
         },
         "it" : {
@@ -16109,6 +16883,12 @@
             "value" : "Pluie prévue"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hujan diperkirakan"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -16231,6 +17011,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pluie prévue vers %@"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hujan diperkirakan sekitar %@"
           }
         },
         "it" : {
@@ -16357,6 +17143,12 @@
             "value" : "De la pluie est prévue vers %@."
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hujan diperkirakan sekitar %@."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -16479,6 +17271,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Intervalle d’actualisation"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Interval penyegaran"
           }
         },
         "it" : {
@@ -16605,6 +17403,12 @@
             "value" : "Actualiser la météo"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Segarkan cuaca"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -16727,6 +17531,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Retirer"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hapus"
           }
         },
         "it" : {
@@ -16853,6 +17663,12 @@
             "value" : "Retirer %@ des favoris"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hapus %@ dari favorit"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -16975,6 +17791,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Retirer des favoris"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hapus dari favorit"
           }
         },
         "it" : {
@@ -17101,6 +17923,12 @@
             "value" : "Réessayer"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Coba lagi"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -17220,6 +18048,12 @@
           }
         },
         "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "S"
+          }
+        },
+        "id" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "S"
@@ -17349,6 +18183,12 @@
             "value" : "SE"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tg"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -17471,6 +18311,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Rechercher une ville…"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cari kota…"
           }
         },
         "it" : {
@@ -17597,6 +18443,12 @@
             "value" : "Rechercher un lieu"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cari lokasi"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -17719,6 +18571,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Réglages…"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pengaturan…"
           }
         },
         "it" : {
@@ -17845,6 +18703,12 @@
             "value" : "Sévère"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Parah"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -17967,6 +18831,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Afficher la qualité de l’air"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tampilkan kualitas udara"
           }
         },
         "it" : {
@@ -18093,6 +18963,12 @@
             "value" : "Averses"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hujan sesaat"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -18215,6 +19091,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Grésil"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hujan bercampur salju"
           }
         },
         "it" : {
@@ -18341,6 +19223,12 @@
             "value" : "neige"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "salju"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -18463,6 +19351,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Neige"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Salju"
           }
         },
         "it" : {
@@ -18589,6 +19483,12 @@
             "value" : "Épaisseur de neige"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Kedalaman salju"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -18711,6 +19611,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Averses de neige"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Salju sesaat"
           }
         },
         "it" : {
@@ -18837,6 +19743,12 @@
             "value" : "Lever du soleil"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Matahari terbit"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -18959,6 +19871,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Coucher du soleil"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Matahari terbenam"
           }
         },
         "it" : {
@@ -19085,6 +20003,12 @@
             "value" : "SO"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "BD"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -19207,6 +20131,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Température"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Suhu"
           }
         },
         "it" : {
@@ -19436,6 +20366,24 @@
                 "stringUnit" : {
                   "state" : "machine_translated",
                   "value" : "Il y a %1$lld %% de risque de pluie vers %2$@."
+                }
+              }
+            }
+          }
+        },
+        "id" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Ada %1$lld%% kemungkinan hujan sekitar %2$@."
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Ada %1$lld%% kemungkinan hujan sekitar %2$@."
                 }
               }
             }
@@ -19787,6 +20735,12 @@
             "value" : "Orage"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Badai petir"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -19909,6 +20863,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Orage avec grêle"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Badai petir disertai hujan es"
           }
         },
         "it" : {
@@ -20035,6 +20995,12 @@
             "value" : "Heure"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Waktu"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -20157,6 +21123,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Aujourd’hui"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hari ini"
           }
         },
         "it" : {
@@ -20283,6 +21255,12 @@
             "value" : "Trop de requêtes. Veuillez patienter un instant."
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Terlalu banyak permintaan. Harap tunggu sebentar."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -20405,6 +21383,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Jusqu’à %@"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Hingga %@"
           }
         },
         "it" : {
@@ -20531,6 +21515,12 @@
             "value" : "Utiliser la position actuelle"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Gunakan lokasi saat ini"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -20653,6 +21643,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Indice UV"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Indeks UV"
           }
         },
         "it" : {
@@ -20779,6 +21775,12 @@
             "value" : "Valeur"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nilai"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -20901,6 +21903,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Très élevé"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sangat tinggi"
           }
         },
         "it" : {
@@ -21027,6 +22035,12 @@
             "value" : "Très mauvais"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sangat buruk"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -21149,6 +22163,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Visibilité"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Jarak pandang"
           }
         },
         "it" : {
@@ -21275,6 +22295,12 @@
             "value" : "O"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "B"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -21397,6 +22423,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Météo"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cuaca"
           }
         },
         "it" : {
@@ -21523,6 +22555,12 @@
             "value" : "Fournisseur météo"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Penyedia cuaca"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -21645,6 +22683,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Va-t-il pleuvoir ?"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Akan hujan"
           }
         },
         "it" : {
@@ -21771,6 +22815,12 @@
             "value" : "Vent"
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Angin"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -21895,6 +22945,12 @@
             "value" : "Oui, il pleut en ce moment."
           }
         },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ya, sekarang sedang hujan."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -22017,6 +23073,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Vous rédigez de brefs résumés météo pour une app de la barre des menus. Rédigez en français. Ne mentionnez pas le nom du lieu. Décrivez les conditions de façon naturelle, comme « Nuageux, éclaircies vers 15:00 » ou « Pluie en matinée, accalmie l’après-midi ». Concentrez-vous sur ce qui change et quand. Une seule phrase. Pas d’emoji. Pas de pourcentages. Ne mentionnez le pollen ou la qualité de l’air que s’ils sont mauvais."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Anda menulis ringkasan cuaca singkat untuk aplikasi bilah menu. Tulislah dalam bahasa Indonesia. Jangan sebutkan nama lokasi. Jelaskan kondisi secara alami, seperti «Berawan, cerah sekitar pukul 15:00» atau «Hujan sepanjang pagi, mereda menjelang siang». Fokuslah pada apa yang berubah dan kapan. Satu kalimat. Tanpa emoji. Tanpa persentase. Sebutkan serbuk sari atau kualitas udara hanya jika buruk."
           }
         },
         "it" : {
