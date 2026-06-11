@@ -220,6 +220,7 @@
 				"pt-BR",
 				id,
 				"en-US",
+				"es-419",
 			);
 			mainGroup = FA36AD462FABD87E00289C7E;
 			minimizedProjectReferenceProxies = 1;

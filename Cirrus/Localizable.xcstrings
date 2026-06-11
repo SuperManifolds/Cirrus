@@ -2439,6 +2439,12 @@
             "value" : "Añadir a favoritos"
           }
         },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Agregar a favoritos"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3485,6 +3491,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Regular"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Moderada"
           }
         },
         "fr" : {
@@ -6871,6 +6883,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Razonablemente buena"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aceptable"
           }
         },
         "fr" : {
@@ -15719,6 +15737,12 @@
             "value" : "Desfavorable"
           }
         },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mala"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -22051,6 +22075,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Muy desfavorable"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Muy mala"
           }
         },
         "fr" : {
