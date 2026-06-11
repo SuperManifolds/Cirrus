@@ -31,8 +31,8 @@ struct SearchDropdownRow: View {
             .buttonStyle(.plain)
             .accessibilityLabel(
                 isFavorite
-                    ? String(localized: "Remove from favorites")
-                    : String(localized: "Add to favorites")
+                    ? String(localized: "Remove from favourites")
+                    : String(localized: "Add to favourites")
             )
         }
         .padding(.vertical, LayoutConstants.Search.rowVerticalPadding)

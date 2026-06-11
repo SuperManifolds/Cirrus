@@ -2401,7 +2401,7 @@
         }
       }
     },
-    "Add to favorites" : {
+    "Add to favourites" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -2425,6 +2425,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Προσθήκη στα αγαπημένα"
+          }
+        },
+        "en-US" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Add to favorites"
           }
         },
         "es" : {
@@ -5269,7 +5275,7 @@
         }
       }
     },
-    "Colored Menu Bar Icon" : {
+    "Coloured Menu Bar Icon" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -5293,6 +5299,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Έγχρωμο εικονίδιο γραμμής μενού"
+          }
+        },
+        "en-US" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Colored Menu Bar Icon"
           }
         },
         "es" : {
@@ -17625,7 +17637,7 @@
         }
       }
     },
-    "Remove %@ from favorites" : {
+    "Remove %@ from favourites" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -17649,6 +17661,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Αφαίρεση του %@ από τα αγαπημένα"
+          }
+        },
+        "en-US" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Remove %@ from favorites"
           }
         },
         "es" : {
@@ -17755,7 +17773,7 @@
         }
       }
     },
-    "Remove from favorites" : {
+    "Remove from favourites" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -17779,6 +17797,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Αφαίρεση από τα αγαπημένα"
+          }
+        },
+        "en-US" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Remove from favorites"
           }
         },
         "es" : {

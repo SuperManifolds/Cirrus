@@ -23,7 +23,7 @@ struct FavoriteLocationRow: View {
                     .foregroundStyle(.tertiary)
             }
             .buttonStyle(.plain)
-            .accessibilityLabel(String(localized: "Remove \(location.name) from favorites"))
+            .accessibilityLabel(String(localized: "Remove \(location.name) from favourites"))
         }
         .padding(.vertical, LayoutConstants.Search.rowVerticalPadding)
         .padding(.horizontal, LayoutConstants.Search.rowHorizontalPadding)
