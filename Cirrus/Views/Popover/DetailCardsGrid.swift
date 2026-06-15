@@ -64,7 +64,7 @@ struct DetailCardsGrid: View {
     )
     let hourly = MockWeatherProvider.mockHourly()
     DetailCardsGrid(cards: [
-        WindCard(current: current, hourly: hourly),
+        WindCard(current: current, hourly: hourly, unit: .kilometersPerHour),
         HumidityCard(current: current, hourly: hourly),
         UVIndexCard(current: current, hourly: hourly),
         PressureCard(current: current, hourly: hourly),

@@ -3,6 +3,7 @@ import SwiftUI
 struct HourlyScrollView: View {
     let forecasts: [HourlyForecast]
     let unit: TemperatureUnit
+    let windUnit: WindSpeedUnit
     @State private var selectedForecast: HourlyForecast?
 
     var body: some View {
@@ -24,7 +25,7 @@ struct HourlyScrollView: View {
             .frame(height: LayoutConstants.Size.hourlyScrollHeight)
 
             if let selected = selectedForecast {
-                HourlyDetailRow(forecast: selected, unit: unit)
+                HourlyDetailRow(forecast: selected, unit: unit, windUnit: windUnit)
                     .transition(.opacity)
             }
         }
@@ -34,12 +35,13 @@ struct HourlyScrollView: View {
 struct HourlyDetailRow: View {
     let forecast: HourlyForecast
     let unit: TemperatureUnit
+    let windUnit: WindSpeedUnit
 
     var body: some View {
         HStack(spacing: LayoutConstants.Spacing.cardGrid) {
             detailItem(
                 icon: "wind",
-                value: forecast.windSpeed.formattedWindSpeed
+                value: forecast.windSpeed.formatted(as: windUnit)
             )
             if let cloud = forecast.cloudCover {
                 detailItem(icon: "cloud.fill", value: "\(Int(cloud))%")
@@ -69,7 +71,7 @@ struct HourlyDetailRow: View {
 #if DEBUG
 #Preview {
     let forecasts = MockWeatherProvider.mockHourly()
-    HourlyScrollView(forecasts: forecasts, unit: .celsius)
+    HourlyScrollView(forecasts: forecasts, unit: .celsius, windUnit: .kilometersPerHour)
         .frame(width: 320)
 }
 #endif

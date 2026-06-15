@@ -10,6 +10,10 @@ final class SettingsViewModel: ObservableObject {
         didSet { UserDefaults.standard.set(temperatureUnit.rawValue, forKey: Keys.temperatureUnit) }
     }
 
+    @Published var windSpeedUnit: WindSpeedUnit {
+        didSet { UserDefaults.standard.set(windSpeedUnit.rawValue, forKey: Keys.windSpeedUnit) }
+    }
+
     @Published var weatherProvider: WeatherProviderKind {
         didSet { UserDefaults.standard.set(weatherProvider.rawValue, forKey: Keys.weatherProvider) }
     }
@@ -80,6 +84,14 @@ final class SettingsViewModel: ObservableObject {
         temperatureUnit = TemperatureUnit(
             rawValue: defaults.string(forKey: Keys.temperatureUnit) ?? ""
         ) ?? systemDefault
+
+        let measurementSystem = Locale.current.measurementSystem
+        let systemWindDefault: WindSpeedUnit = measurementSystem == .us || measurementSystem == .uk
+            ? .milesPerHour
+            : .kilometersPerHour
+        windSpeedUnit = WindSpeedUnit(
+            rawValue: defaults.string(forKey: Keys.windSpeedUnit) ?? ""
+        ) ?? systemWindDefault
 
         weatherProvider = WeatherProviderKind(
             rawValue: defaults.string(forKey: Keys.weatherProvider) ?? ""
@@ -166,6 +178,7 @@ final class SettingsViewModel: ObservableObject {
 
     private enum Keys {
         static let temperatureUnit = "temperatureUnit"
+        static let windSpeedUnit = "windSpeedUnit"
         static let weatherProvider = "weatherProvider"
         static let menuBarDisplayMode = "menuBarDisplayMode"
         static let refreshInterval = "refreshInterval"

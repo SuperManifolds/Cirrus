@@ -52,6 +52,9 @@ struct CirrusApp: App {
         .onChange(of: settingsViewModel.temperatureUnit) { _, unit in
             weatherViewModel?.temperatureUnit = unit
         }
+        .onChange(of: settingsViewModel.windSpeedUnit) { _, unit in
+            weatherViewModel?.windSpeedUnit = unit
+        }
         .onChange(of: settingsViewModel.showNotifications) { _, enabled in
             weatherViewModel?.enableNotifications = enabled
         }
@@ -85,6 +88,7 @@ struct CirrusApp: App {
         weatherVM.enableAISummary = settings.showAISummary
         weatherVM.enableNotifications = settings.showNotifications
         weatherVM.temperatureUnit = settings.temperatureUnit
+        weatherVM.windSpeedUnit = settings.windSpeedUnit
         _weatherViewModel = State(wrappedValue: weatherVM)
         _locationSearchViewModel = State(wrappedValue: LocationSearchViewModel(locationProvider: locService))
 

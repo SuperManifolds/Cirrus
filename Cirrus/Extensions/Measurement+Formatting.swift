@@ -11,9 +11,12 @@ extension Measurement where UnitType == UnitTemperature {
 }
 
 extension Measurement where UnitType == UnitSpeed {
-    var formattedWindSpeed: String {
-        formatted(.measurement(width: .abbreviated, usage: .wind,
-                               numberFormatStyle: .number.precision(.fractionLength(0))))
+    func formatted(as unit: WindSpeedUnit) -> String {
+        let converted = self.converted(to: unit.unitSpeed)
+        return converted.formatted(
+            .measurement(width: .abbreviated, usage: .asProvided,
+                         numberFormatStyle: .number.precision(.fractionLength(0)))
+        )
     }
 }
 

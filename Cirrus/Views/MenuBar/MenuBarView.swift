@@ -27,6 +27,7 @@ struct MenuBarView: View {
                     pollen: settingsViewModel.showAirQuality ? weatherViewModel.pollen : nil,
                     summary: settingsViewModel.showAISummary ? weatherViewModel.summary : nil,
                     unit: settingsViewModel.temperatureUnit,
+                    windUnit: settingsViewModel.windSpeedUnit,
                     locationSearchViewModel: locationSearchViewModel,
                     settingsViewModel: settingsViewModel,
                     onLocationSelected: { location in
@@ -54,7 +55,8 @@ struct MenuBarView: View {
 
                 HourlyScrollView(
                     forecasts: snapshot.hourly,
-                    unit: settingsViewModel.temperatureUnit
+                    unit: settingsViewModel.temperatureUnit,
+                    windUnit: settingsViewModel.windSpeedUnit
                 )
 
                 Divider()

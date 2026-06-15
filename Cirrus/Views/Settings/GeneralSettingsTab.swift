@@ -13,6 +13,12 @@ struct GeneralSettingsTab: View {
                 }
             }
 
+            Picker(String(localized: "Wind Speed"), selection: $settingsViewModel.windSpeedUnit) {
+                ForEach(WindSpeedUnit.allCases) { unit in
+                    Text(unit.displayName).tag(unit)
+                }
+            }
+
             Picker(String(localized: "Menu Bar Display"), selection: $settingsViewModel.menuBarDisplayMode) {
                 ForEach(MenuBarDisplayMode.allCases) { mode in
                     Text(mode.displayName).tag(mode)

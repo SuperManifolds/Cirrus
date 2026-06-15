@@ -10,6 +10,7 @@ struct CurrentConditionsView: View {
     let pollen: Pollen?
     let summary: String?
     let unit: TemperatureUnit
+    let windUnit: WindSpeedUnit
     @ObservedObject var locationSearchViewModel: LocationSearchViewModel
     @ObservedObject var settingsViewModel: SettingsViewModel
     var onLocationSelected: (Location) -> Void
@@ -68,7 +69,7 @@ struct CurrentConditionsView: View {
             }
 
             DetailCardsGrid(cards: [
-                WindCard(current: current, hourly: hourly),
+                WindCard(current: current, hourly: hourly, unit: windUnit),
                 HumidityCard(current: current, hourly: hourly),
                 UVIndexCard(current: current, hourly: hourly),
                 PressureCard(current: current, hourly: hourly),
@@ -151,6 +152,7 @@ struct CurrentConditionsView: View {
         ),
         summary: "Partly cloudy this morning, clearing by afternoon with highs around 24°C.",
         unit: .celsius,
+        windUnit: .kilometersPerHour,
         locationSearchViewModel: LocationSearchViewModel.preview(),
         settingsViewModel: SettingsViewModel.preview(),
         onLocationSelected: { _ in },

@@ -12,6 +12,7 @@ final class WeatherViewModel: ObservableObject {
     var enableAISummary = true
     var enableNotifications = true
     var temperatureUnit: TemperatureUnit = .celsius
+    var windSpeedUnit: WindSpeedUnit = .kilometersPerHour
     @Published private(set) var error: String?
 
     private var weatherProvider: any WeatherProviding
@@ -103,7 +104,8 @@ final class WeatherViewModel: ObservableObject {
                         from: currentSnapshot,
                         airQuality: airQuality,
                         pollen: pollen,
-                        unit: temperatureUnit
+                        unit: temperatureUnit,
+                        windUnit: windSpeedUnit
                     )
                 }
 

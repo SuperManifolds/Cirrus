@@ -12,14 +12,15 @@ final class WeatherSummaryService {
         from snapshot: WeatherSnapshot,
         airQuality: AirQuality?,
         pollen: Pollen?,
-        unit: TemperatureUnit
+        unit: TemperatureUnit,
+        windUnit: WindSpeedUnit
     ) async -> String? {
         guard isAvailable else {
             Log.weather.debug("AI summary skipped: model not available")
             return nil
         }
 
-        let prompt = buildPrompt(from: snapshot, airQuality: airQuality, pollen: pollen, unit: unit)
+        let prompt = buildPrompt(from: snapshot, airQuality: airQuality, pollen: pollen, unit: unit, windUnit: windUnit)
         Log.weather.debug("AI summary prompt length: \(prompt.count) chars")
 
         do {
@@ -54,7 +55,8 @@ final class WeatherSummaryService {
         from snapshot: WeatherSnapshot,
         airQuality: AirQuality?,
         pollen: Pollen?,
-        unit: TemperatureUnit
+        unit: TemperatureUnit,
+        windUnit: WindSpeedUnit
     ) -> String {
         var lines: [String] = []
         let locationLabel = String(localized: "Location")
@@ -62,7 +64,7 @@ final class WeatherSummaryService {
 
         let current = snapshot.current
         let temp = current.temperature.formatted(as: unit)
-        let wind = current.windSpeed.formattedWindSpeed
+        let wind = current.windSpeed.formatted(as: windUnit)
         let nowLabel = String(localized: "Now")
         let windLabel = String(localized: "Wind")
         lines.append("\(nowLabel): \(temp), \(current.condition.displayName), \(windLabel) \(wind)")

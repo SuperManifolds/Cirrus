@@ -47,14 +47,22 @@ struct MeasurementFormattingTests {
 
     @Test func windSpeedFormattedNotEmpty() {
         let speed = Measurement(value: 12, unit: UnitSpeed.kilometersPerHour)
-        let result = speed.formattedWindSpeed
-        #expect(!result.isEmpty)
+        let result = speed.formatted(as: .kilometersPerHour)
+        #expect(result.contains("12"))
     }
 
-    @Test func windSpeedConvertedNotEmpty() {
-        let speed = Measurement(value: 10, unit: UnitSpeed.metersPerSecond)
-        let result = speed.formattedWindSpeed
-        #expect(!result.isEmpty)
+    @Test func windSpeedConvertedToMilesPerHour() {
+        let speed = Measurement(value: 100, unit: UnitSpeed.kilometersPerHour)
+        let result = speed.formatted(as: .milesPerHour)
+        // 100 km/h ≈ 62 mph
+        #expect(result.contains("62"))
+    }
+
+    @Test func windSpeedConvertedToMetersPerSecond() {
+        let speed = Measurement(value: 36, unit: UnitSpeed.kilometersPerHour)
+        let result = speed.formatted(as: .metersPerSecond)
+        // 36 km/h = 10 m/s
+        #expect(result.contains("10"))
     }
 
     // MARK: - Pressure Formatting
