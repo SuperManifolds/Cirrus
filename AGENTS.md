@@ -49,6 +49,7 @@
 ## Localization
 
 - All user-facing strings must use `String(localized:)` — never hardcoded English in views
+- After any change that adds or modifies user-facing strings, do a localization pass before committing: build to extract new keys into the String Catalogs, then translate them into every locale the app already ships. Use the `xcode-integration:translation-coordinator` skill for this. The base/source language is British English.
 
 ## Preview Data
 
