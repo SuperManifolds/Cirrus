@@ -24,3 +24,6 @@ DerivedData/
 
 # Build output
 build/
+
+# Research scratch (web scrape artifacts)
+.firecrawl/
