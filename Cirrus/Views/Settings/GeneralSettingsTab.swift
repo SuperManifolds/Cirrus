@@ -31,7 +31,7 @@ struct GeneralSettingsTab: View {
                 }
             }
 
-            Toggle(String(localized: "Colored Menu Bar Icon"), isOn: $settingsViewModel.coloredMenuBarIcon)
+            Toggle(String(localized: "Coloured Menu Bar Icon"), isOn: $settingsViewModel.coloredMenuBarIcon)
 
             Toggle(String(localized: "Show Air Quality"), isOn: $settingsViewModel.showAirQuality)
 
