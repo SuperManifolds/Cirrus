@@ -1,3 +1,7 @@
+> **Cirrus has moved to Tangled:** https://tangled.org/alex.sorlie.io/Cirrus
+> Downloads and updates: https://updates.sorlie.io/cirrus/Cirrus.dmg
+> This GitHub repository is archived and no longer updated.
+
 <p align="center">
   <img src="icon.png" width="128" height="128" alt="Cirrus icon">
 </p>
